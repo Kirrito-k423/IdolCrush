@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-11-29T12:19:54+08:00",
+  "updatedAt": "2026-11-29T21:16:25+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-29T12:19:47+08:00",
+      "checkedAt": "2026-11-29T21:16:17+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T12:19:47+08:00",
+      "lastSuccessAt": "2026-11-29T21:16:17+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-29T12:19:48+08:00",
+      "checkedAt": "2026-11-29T21:16:18+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T12:19:48+08:00",
+      "lastSuccessAt": "2026-11-29T21:16:18+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-29T12:19:49+08:00",
+      "checkedAt": "2026-11-29T21:16:19+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T12:19:49+08:00",
+      "lastSuccessAt": "2026-11-29T21:16:19+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-29T12:19:49+08:00",
+      "checkedAt": "2026-11-29T21:16:20+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T12:19:50+08:00",
+      "lastSuccessAt": "2026-11-29T21:16:20+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-29T12:19:50+08:00",
+      "checkedAt": "2026-11-29T21:16:21+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T12:19:50+08:00",
+      "lastSuccessAt": "2026-11-29T21:16:21+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-29T12:19:51+08:00",
+      "checkedAt": "2026-11-29T21:16:22+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T12:19:51+08:00",
+      "lastSuccessAt": "2026-11-29T21:16:22+08:00",
       "recentCount": 12
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-29T12:19:52+08:00",
+      "checkedAt": "2026-11-29T21:16:23+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T12:19:52+08:00",
+      "lastSuccessAt": "2026-11-29T21:16:23+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-29T12:19:53+08:00",
+      "checkedAt": "2026-11-29T21:16:24+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T12:19:53+08:00",
+      "lastSuccessAt": "2026-11-29T21:16:24+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-11-29T12:19:54+08:00",
+      "checkedAt": "2026-11-29T21:16:25+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T12:19:54+08:00",
+      "lastSuccessAt": "2026-11-29T21:16:25+08:00",
       "recentCount": 15
     }
   ],
@@ -136,9 +136,86 @@ window.IC_YOUTUBE = {
       "date": "2026-11-29",
       "publisher": "RESCENE · YouTube",
       "source": "https://www.youtube.com/watch?v=yEljrN2x5iM",
-      "description": "(제목)\n4th Mini Album [PULSE]  http://rescene.lnk.to/PULSE\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ\n#PULSE",
+      "description": "RESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
       "sources": [
         "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "viAjL-So2T4",
+      "title": "hellooooo",
+      "date": "2026-11-29",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=viAjL-So2T4",
+      "description": "hellooooo\n\n#MEOVV #미야오\n#GAWON #가원 #ANNA #안나 \n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "sylzcnRs8-8",
+      "title": "MMA2026 4관왕한 사람?🏆 It’s Me l MMA2026 비하인드",
+      "date": "2026-11-29",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=sylzcnRs8-8",
+      "description": "#ILLIT #아일릿 \n\n한국어 자막은 나중에 제공될 예정입니다. 양해 부탁 드립니다.\nEnglish subtitle will be provided later. We ask for your generous understanding.\n日本語の字幕は後日サポートされる予定です。あらかじめご了承ください。\n中文字幕待日后添加。望大家谅解。\nEstarán disponibles más adelante los subtítulos en español.\nTakarir Indonesia akan tersedia segera. Terima kasih atas pengertian dan kesabaran Anda.\nซับไตเติลภาษาไทยจะถูกเพิ่มเข้ามาในภายหลัง\n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "lupFCDs0K5I",
+      "title": "#체포하겠어 🚨 with #CHUU #You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-11-29",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=lupFCDs0K5I",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "fBXu9uERsHY",
+      "title": "뿌리지마앙 #Hearts2Hearts #하츠투하츠 #CARMEN #JIWOO #YUHA",
+      "date": "2026-11-29",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=fBXu9uERsHY",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "_KgkeQTP_U8",
+      "title": "😤",
+      "date": "2026-11-29",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=_KgkeQTP_U8",
+      "description": "😤\n\n#MEOVV #미야오\n#ANNA #안나 #NARIN #나린 \n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "Yk6qAZnJjMk",
+      "title": "make a wish 🎂😎",
+      "date": "2026-11-29",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=Yk6qAZnJjMk",
+      "description": "#HAPPY_MINAMI_DAY\n#MINAMI #미나미 #ミナミ",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "OyvZXwhBUvw",
+      "title": "올겨울은 어그녕과 따뜻하게➿❄️｜[IVE ON] JANGWONYOUNG X UGG BEHIND PREVIEW #Shorts",
+      "date": "2026-11-29",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=OyvZXwhBUvw",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
       ]
     },
     {
@@ -213,7 +290,7 @@ window.IC_YOUTUBE = {
       "date": "2026-11-28",
       "publisher": "RESCENE · YouTube",
       "source": "https://www.youtube.com/watch?v=8mPNjs6M_9o",
-      "description": "4th Mini Album [PULSE]  http://rescene.lnk.to/PULSE\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ\n#PULSE",
+      "description": "RESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
       "sources": [
         "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
       ]
@@ -312,7 +389,7 @@ window.IC_YOUTUBE = {
       "date": "2026-11-27",
       "publisher": "RESCENE · YouTube",
       "source": "https://www.youtube.com/watch?v=Mpo3ewHttyQ",
-      "description": "(제목)\n4th Mini Album [PULSE]  http://rescene.lnk.to/PULSE\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ\n#PULSE",
+      "description": "RESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
       "sources": [
         "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
       ]
@@ -554,7 +631,7 @@ window.IC_YOUTUBE = {
       "date": "2026-11-25",
       "publisher": "RESCENE · YouTube",
       "source": "https://www.youtube.com/watch?v=YFc7d_J1uvI",
-      "description": "(제목)\n4th Mini Album [PULSE]  http://rescene.lnk.to/PULSE\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ\n#PULSE",
+      "description": "RESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
       "sources": [
         "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
       ]
