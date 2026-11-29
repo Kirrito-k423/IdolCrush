@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-11-29T05:31:16+08:00",
+  "updatedAt": "2026-11-29T12:21:26+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -8,11 +8,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "ok",
-      "checkedAt": "2026-11-29T05:29:11+08:00",
+      "checkedAt": "2026-11-29T12:19:50+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:29:01+08:00",
-        "lastSuccessAt": "2026-11-29T05:29:05+08:00",
+        "checkedAt": "2026-11-29T12:19:47+08:00",
+        "lastSuccessAt": "2026-11-29T12:19:48+08:00",
         "headBvids": [
           "BV1kB1NzDE2M",
           "BV1o61HzWENg",
@@ -56,10 +56,10 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:29:05+08:00",
-        "lastSuccessAt": "2026-11-29T05:29:11+08:00",
+        "checkedAt": "2026-11-29T12:19:48+08:00",
+        "lastSuccessAt": "2026-11-29T12:19:50+08:00",
         "headId": "1275674869691842563",
-        "historyOffset": "1196703306061185093",
+        "historyOffset": "1193324884734771251",
         "historyComplete": false,
         "pending": [],
         "pagesFetched": 2,
@@ -73,11 +73,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-29T05:29:27+08:00",
+      "checkedAt": "2026-11-29T12:20:04+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-11-29T05:29:11+08:00",
-        "lastSuccessAt": "2026-11-28T22:05:47+08:00",
+        "status": "ok",
+        "checkedAt": "2026-11-29T12:19:50+08:00",
+        "lastSuccessAt": "2026-11-29T12:19:58+08:00",
         "headBvids": [
           "BV1zD1TznEeZ",
           "BV1N514zmETa",
@@ -111,15 +111,20 @@ window.IC_BILIBILI = {
           "BV1PaWM6oEm1"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 64,
         "total": 2183,
-        "pagesFetched": []
+        "pagesFetched": [
+          1,
+          63,
+          64,
+          65
+        ],
+        "nextPage": 66,
+        "complete": false
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-11-29T05:29:18+08:00",
-        "lastSuccessAt": "2026-11-29T05:29:27+08:00",
+        "checkedAt": "2026-11-29T12:19:58+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:04+08:00",
         "headId": "1275676390156402712",
         "historyOffset": "1138759399731363848",
         "historyComplete": false,
@@ -136,11 +141,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "ok",
-      "checkedAt": "2026-11-29T05:29:40+08:00",
+      "checkedAt": "2026-11-29T12:20:07+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:29:27+08:00",
-        "lastSuccessAt": "2026-11-29T05:29:31+08:00",
+        "checkedAt": "2026-11-29T12:20:04+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:06+08:00",
         "headBvids": [
           "BV1WG1PzSEDA",
           "BV1Sw14zREzT",
@@ -184,10 +189,10 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:29:31+08:00",
-        "lastSuccessAt": "2026-11-29T05:29:40+08:00",
+        "checkedAt": "2026-11-29T12:20:06+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:07+08:00",
         "headId": "1275590293213675528",
-        "historyOffset": "1207503937594195977",
+        "historyOffset": "1206038340159143954",
         "historyComplete": false,
         "pending": [],
         "pagesFetched": 2,
@@ -201,11 +206,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-29T05:29:56+08:00",
+      "checkedAt": "2026-11-29T12:20:15+08:00",
       "uploads": {
-        "status": "partial",
-        "checkedAt": "2026-11-29T05:29:40+08:00",
-        "lastSuccessAt": "2026-11-29T05:29:48+08:00",
+        "status": "ok",
+        "checkedAt": "2026-11-29T12:20:07+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:09+08:00",
         "headBvids": [
           "BV1QQySzdEXb",
           "BV1CJyezYE2M",
@@ -239,17 +244,18 @@ window.IC_BILIBILI = {
           "BV1dhVo6sEBq"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 22,
         "total": 624,
         "pagesFetched": [
-          1
-        ]
+          1,
+          21
+        ],
+        "nextPage": 22,
+        "complete": true
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-11-29T05:29:48+08:00",
-        "lastSuccessAt": "2026-11-29T05:29:56+08:00",
+        "checkedAt": "2026-11-29T12:20:09+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:15+08:00",
         "headId": "1273891414608969745",
         "historyOffset": "1116576924478472212",
         "historyComplete": false,
@@ -266,11 +272,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "ok",
-      "checkedAt": "2026-11-29T05:30:02+08:00",
+      "checkedAt": "2026-11-29T12:20:21+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:29:56+08:00",
-        "lastSuccessAt": "2026-11-29T05:30:00+08:00",
+        "checkedAt": "2026-11-29T12:20:15+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:19+08:00",
         "headBvids": [
           "BV1mz13z5EzB",
           "BV1dH13zdEdt",
@@ -314,10 +320,10 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:30:00+08:00",
-        "lastSuccessAt": "2026-11-29T05:30:02+08:00",
+        "checkedAt": "2026-11-29T12:20:19+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:21+08:00",
         "headId": "1275809521239851044",
-        "historyOffset": "1158528090535624709",
+        "historyOffset": "1155212998544982023",
         "historyComplete": false,
         "pending": [],
         "pagesFetched": 2,
@@ -334,11 +340,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-29T05:30:16+08:00",
+      "checkedAt": "2026-11-29T12:20:35+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:30:02+08:00",
-        "lastSuccessAt": "2026-11-29T05:30:06+08:00",
+        "checkedAt": "2026-11-29T12:20:21+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:29+08:00",
         "headBvids": [
           "BV1QR1WzQEEk",
           "BV1kbyfzYEF7",
@@ -382,8 +388,8 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-11-29T05:30:06+08:00",
-        "lastSuccessAt": "2026-11-29T05:30:16+08:00",
+        "checkedAt": "2026-11-29T12:20:29+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:35+08:00",
         "headId": "1275759910079954948",
         "historyOffset": "1132754249497706519",
         "historyComplete": false,
@@ -402,11 +408,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-29T05:30:28+08:00",
+      "checkedAt": "2026-11-29T12:20:45+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:30:16+08:00",
-        "lastSuccessAt": "2026-11-29T05:30:23+08:00",
+        "checkedAt": "2026-11-29T12:20:35+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:39+08:00",
         "headBvids": [
           "BV1cGyUzvEAf",
           "BV1RayrzBER3",
@@ -449,15 +455,15 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-11-29T05:30:23+08:00",
-        "lastSuccessAt": "2026-11-28T22:06:44+08:00",
+        "status": "partial",
+        "checkedAt": "2026-11-29T12:20:39+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:45+08:00",
         "headId": "1274971397013110921",
         "historyOffset": "1135753854631018533",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -470,11 +476,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-29T05:30:44+08:00",
+      "checkedAt": "2026-11-29T12:20:55+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-11-29T05:30:28+08:00",
-        "lastSuccessAt": "2026-11-28T22:08:52+08:00",
+        "status": "ok",
+        "checkedAt": "2026-11-29T12:20:45+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:47+08:00",
         "headBvids": [
           "BV11314zUENV",
           "BV13HyHzCEBC",
@@ -508,15 +514,18 @@ window.IC_BILIBILI = {
           "BV1MhHe6iE65"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 11,
         "total": 273,
-        "pagesFetched": []
+        "pagesFetched": [
+          1,
+          10
+        ],
+        "nextPage": 11,
+        "complete": true
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-11-29T05:30:35+08:00",
-        "lastSuccessAt": "2026-11-29T05:30:44+08:00",
+        "checkedAt": "2026-11-29T12:20:47+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:55+08:00",
         "headId": "1275327162025508882",
         "historyOffset": "1132065113411420160",
         "historyComplete": false,
@@ -535,11 +544,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-29T05:30:56+08:00",
+      "checkedAt": "2026-11-29T12:21:06+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:30:44+08:00",
-        "lastSuccessAt": "2026-11-29T05:30:51+08:00",
+        "checkedAt": "2026-11-29T12:20:55+08:00",
+        "lastSuccessAt": "2026-11-29T12:20:57+08:00",
         "headBvids": [
           "BV1Dc14zxEoL",
           "BV1qSyhzLEm9",
@@ -582,15 +591,15 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-11-29T05:30:51+08:00",
-        "lastSuccessAt": "2026-11-28T22:07:21+08:00",
+        "status": "partial",
+        "checkedAt": "2026-11-29T12:20:57+08:00",
+        "lastSuccessAt": "2026-11-29T12:21:06+08:00",
         "headId": "1275336988913827856",
         "historyOffset": "1136927755083972646",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -603,11 +612,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-29T05:31:12+08:00",
+      "checkedAt": "2026-11-29T12:21:25+08:00",
       "uploads": {
-        "status": "ok",
-        "checkedAt": "2026-11-29T05:30:56+08:00",
-        "lastSuccessAt": "2026-11-29T05:31:04+08:00",
+        "status": "partial",
+        "checkedAt": "2026-11-29T12:21:06+08:00",
+        "lastSuccessAt": "2026-11-29T12:21:14+08:00",
         "headBvids": [
           "BV1dU1xzeEyS",
           "BV11R17ztEzB",
@@ -641,18 +650,17 @@ window.IC_BILIBILI = {
           "BV1G74J62E6F"
         ],
         "pending": [],
+        "error": "HTTP 412",
+        "nextPage": 24,
         "total": 668,
         "pagesFetched": [
-          1,
-          23
-        ],
-        "nextPage": 24,
-        "complete": true
+          1
+        ]
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-11-29T05:31:04+08:00",
-        "lastSuccessAt": "2026-11-29T05:31:12+08:00",
+        "checkedAt": "2026-11-29T12:21:14+08:00",
+        "lastSuccessAt": "2026-11-29T12:21:25+08:00",
         "headId": "1275328858577436696",
         "historyOffset": "1136216456991604770",
         "historyComplete": false,
@@ -671,11 +679,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "ok",
-      "checkedAt": "2026-11-29T05:31:16+08:00",
+      "checkedAt": "2026-11-29T12:21:26+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:31:12+08:00",
-        "lastSuccessAt": "2026-11-29T05:31:16+08:00",
+        "checkedAt": "2026-11-29T12:21:25+08:00",
+        "lastSuccessAt": "2026-11-29T12:21:25+08:00",
         "headBvids": [
           "BV1vGykzgEyP",
           "BV1BxWe6dE2E",
@@ -698,8 +706,8 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "ok",
-        "checkedAt": "2026-11-29T05:31:16+08:00",
-        "lastSuccessAt": "2026-11-29T05:31:16+08:00",
+        "checkedAt": "2026-11-29T12:21:25+08:00",
+        "lastSuccessAt": "2026-11-29T12:21:26+08:00",
         "headId": "1274629521938579472",
         "historyOffset": "",
         "historyComplete": true,
@@ -42246,6 +42254,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1207442124461572133"
         }
       ]
     },
@@ -42553,6 +42566,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1206399383669571623"
         }
       ]
     },
@@ -46649,6 +46667,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1196633723278196757"
         }
       ]
     },
@@ -46913,6 +46936,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1196301370141966375"
         }
       ]
     },
@@ -46932,6 +46960,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1196270407691272213"
         }
       ]
     },
@@ -47090,6 +47123,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1195528241657413634"
         }
       ]
     },
@@ -47109,6 +47147,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1195559126766190601"
         }
       ]
     },
@@ -47152,6 +47195,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1195451005268918275"
         }
       ]
     },
@@ -47219,6 +47267,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1195064385155891249"
         }
       ]
     },
@@ -47521,6 +47574,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1194407212204687396"
         }
       ]
     },
@@ -47636,6 +47694,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1194036127064915986"
         }
       ]
     },
@@ -47775,6 +47838,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1193703735250911269"
         }
       ]
     },
@@ -47794,6 +47862,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1193665046193897472"
         }
       ]
     },
@@ -47933,6 +48006,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1193324884734771251"
         }
       ]
     },
@@ -64555,6 +64633,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1158510661546803223"
         }
       ]
     },
@@ -64617,6 +64700,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1158508196206215171"
         }
       ]
     },
@@ -64655,6 +64743,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1158517619365511170"
         }
       ]
     },
@@ -64674,6 +64767,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1158469313883013121"
         }
       ]
     },
@@ -64693,6 +64791,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1158525947344846868"
         }
       ]
     },
@@ -64755,6 +64858,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1158507513314803736"
         }
       ]
     },
@@ -64774,6 +64882,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1158474747019788292"
         }
       ]
     },
@@ -65022,6 +65135,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1157381639214465063"
         }
       ]
     },
@@ -65285,6 +65403,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1156988778519199746"
         }
       ]
     },
@@ -65788,6 +65911,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1155212998544982023"
         }
       ]
     },
@@ -93473,6 +93601,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1206713315749789715"
         }
       ]
     },
@@ -168044,6 +168177,11 @@ window.IC_BILIBILI = {
           "uid": "17379944",
           "kind": "dynamic",
           "url": "https://t.bilibili.com/1227538126119895076"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1207130550334128153"
         }
       ]
     },
@@ -173644,6 +173782,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1ng411D7yq",
+      "title": "【张元英】5分超长怼脸直拍？No 是怼胎毛直拍！超清超近感受张元英的吸粉点—崔弟刘海~ 《After LIK》 4K横版直拍 220825 MCD",
+      "date": "2022-08-26",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ng411D7yq/",
+      "cover": "https://i2.hdslb.com/bfs/archive/2e4f53f466e8a44f2ba0b1c98d30ee7b109b79d8.jpg",
+      "duration": "6:00",
+      "description": "After LIKE直拍合集BV1Rd4y1d7Qw",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1eD4y167WC",
       "title": "【张元英】五分半钟怼脸欣赏圆宝 MCD打歌初舞台横屏直拍 (含现场版)",
       "date": "2022-08-26",
@@ -173772,6 +173929,63 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "1495917219",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Rg411r7tW",
+      "title": "【张元英】EIDER秋季画报拍摄预告cut",
+      "date": "2022-08-25",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Rg411r7tW/",
+      "cover": "https://i2.hdslb.com/bfs/archive/5065b8588764c508f95ca5c77ee478f8c9f33fa2.jpg",
+      "duration": "0:48",
+      "description": "EIDER® 2022 Fall Lookbook Making Film",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Rd4y1d7Qw",
+      "title": "【张元英】【直拍合集】IVE 张元英《After LIKE》4K直拍合集 (持续更新)",
+      "date": "2022-08-25",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Rd4y1d7Qw/",
+      "cover": "https://i1.hdslb.com/bfs/archive/6ba68894163544fcb47796f3ebb216b0c8caa5e8.jpg",
+      "duration": "1:34:12",
+      "description": "IVE 张元英《After LIKE》4K直拍合集",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Q14y1x7ey",
+      "title": "可爱崔弟胎毛刘海！张元英秒变混血 After LIKE 张元英4K直拍 MCD 8.25",
+      "date": "2022-08-25",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Q14y1x7ey/",
+      "cover": "https://i0.hdslb.com/bfs/archive/76c7910fa8b779862e4a7203722d2a4ced4b3c48.jpg",
+      "duration": "3:18",
+      "description": "After LIKE直拍合集BV1Rd4y1d7Qw",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -173986,6 +174200,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV14Y4y1F7sz",
+      "title": "【三站联合中字】220819 MB 张元英&朴成训 cut 第40期 多种多样的音乐 醇香美味的咖啡 什么？这里就是MB咖啡厅吗！",
+      "date": "2022-08-22",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV14Y4y1F7sz/",
+      "cover": "https://i0.hdslb.com/bfs/archive/dd4af8453e3e13e91d5c0e609c22ea9f17540687.jpg",
+      "duration": "14:41",
+      "description": "本视频由\r张元英_ForeverYoung\rENHYPEN_连接手册\r朴成训_Snowland\r联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1bN4y1F7k7",
       "title": "【张元英】美出新高度! 认识的哥哥 预告CUT",
       "date": "2022-08-20",
@@ -174138,6 +174371,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1FU4y1y7BM",
+      "title": "【张元英】【CF】SK Telecom X 三星 Galaxy Z Flip4 TV广告视频",
+      "date": "2022-08-16",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1FU4y1y7BM/",
+      "cover": "https://i0.hdslb.com/bfs/archive/ab2d801dad6d155dbb74dbbb0bcea129b9a8c3c1.jpg",
+      "duration": "1:10",
+      "description": "What a wonderFlip ? 让你成为最完美的一瞬间⏰",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV19t4y1g7QJ",
       "title": "【ITZY? ITZY!】EP.102 大型社死现场 (ﾟДﾟ) 成员自曝误乘前辈保姆车",
       "date": "2022-08-16",
@@ -174152,6 +174404,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "1185017133",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV18a411V7Fc",
+      "title": "【三站联合中字】220812 MB 张元英&朴成训 cut 第39期 在最近最火热的水果美食店MB闪亮登场 今天是超绝可爱的两颗樱桃’淘气’z",
+      "date": "2022-08-15",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV18a411V7Fc/",
+      "cover": "https://i1.hdslb.com/bfs/archive/1f46a9e35b259b9acbd7abe3d33af9eaf94b591a.jpg",
+      "duration": "18:26",
+      "description": "本视频由\r张元英_ForeverYoung\rENHYPEN_连接手册\r朴成训_Snowland\r联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -174366,6 +174637,44 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1g14y1b783",
+      "title": "【张元英】Hapa Kristin Secretive Kristin Beige 画报视频",
+      "date": "2022-08-08",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1g14y1b783/",
+      "cover": "https://i1.hdslb.com/bfs/archive/3f93b7b9144b3099e2edd9af3265ad8de5c01e93.jpg",
+      "duration": "1:47",
+      "description": "220808 Hapa Kristin Secretive Kristin Beige with Jang Won Young",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Ne4y1Q7jA",
+      "title": "【二站联合中字】【张元英】220802 VLIVE直播 - 我们日本roommates来啦><",
+      "date": "2022-08-06",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Ne4y1Q7jA/",
+      "cover": "https://i2.hdslb.com/bfs/archive/7eab6420e0227f5e3c0bccb13b3dd63e9971721f.jpg",
+      "duration": "6:51",
+      "description": "【二站联合中字】220802 Vlive直播 我们日本roommates来啦><",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1yW4y1a7Ud",
       "title": "【塔塔中字】金枪鱼rap重出江湖 IVE 安宥真直播 220804",
       "date": "2022-08-04",
@@ -174461,6 +174770,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV12t4y1V7cp",
+      "title": "【三站联合中字】220729 MB 张元英&朴成训 cut 第38期 注意! 已超过清新限度! 今天是甜度200%的两颗清爽橙子",
+      "date": "2022-07-31",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV12t4y1V7cp/",
+      "cover": "https://i2.hdslb.com/bfs/archive/c9d14cc5e7e56b8eb73cc8d04be977577a3fbe53.jpg",
+      "duration": "14:15",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1Ga411S7sY",
       "title": "【塔塔中字】圆怜上学记 IVE团综<123ive>第一季 ep.4",
       "date": "2022-07-30",
@@ -174518,6 +174846,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV13t4y1V7Qq",
+      "title": "【张元英】220728 [IVE ON] 百事可乐 'BLUE & BLACK' MV BEHIND 元英CUT [官方中字]",
+      "date": "2022-07-28",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV13t4y1V7Qq/",
+      "cover": "https://i0.hdslb.com/bfs/archive/2708b55a3758b7f365528fa6c83ff6c039ece805.jpg",
+      "duration": "3:02",
+      "description": "-",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV13B4y1b7xL",
       "title": "【ITZY】 \"SNEAKERS\" 第二周活动幕后花絮",
       "date": "2022-07-28",
@@ -174551,6 +174898,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "1185017133",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1hG4y1i7gf",
+      "title": "【三站联合中字】220722 MB 张元英&朴成训 cut 第37期 想要一起去海边的爱豆1位原来是化身清凉水手的'淘气'z",
+      "date": "2022-07-24",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1hG4y1i7gf/",
+      "cover": "https://i0.hdslb.com/bfs/archive/5a36c76616c64132e3d5ff2794c49621fa3c6876.jpg",
+      "duration": "17:33",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -174594,6 +174960,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1AB4y1h7Pa",
+      "title": "【张元英】220723 'HAVE WHAT WE WANT' - Behind The Scenes 元英CUT [官方中字]",
+      "date": "2022-07-23",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1AB4y1h7Pa/",
+      "cover": "https://i1.hdslb.com/bfs/archive/1df43e9eb01e1a7051e2c70985c77e8472a3d3ab.jpg",
+      "duration": "3:54",
+      "description": "220723 'HAVE WHAT WE WANT' - Behind The Scenes 元英CUT [官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1594y1X7VB",
       "title": "爱丁堡留学Vlog | Sca’s Vlog —— Fly to Edinburgh",
       "date": "2022-07-23",
@@ -174632,6 +175017,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1PB4y1e736",
+      "title": "【张元英】Hapa Kristin 美瞳广告 Secretive Kristin Olive 画报视频合集",
+      "date": "2022-07-21",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1PB4y1e736/",
+      "cover": "https://i2.hdslb.com/bfs/archive/cb0a8c2897ab6b8421e5cb68e10582d17b814796.jpg",
+      "duration": "2:03",
+      "description": "张元英代言 Hapa Kristin美瞳广告短片合集",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1DB4y187hq",
       "title": "【张元英】Hapa Kristin美瞳 视频合集 Part.1 (已更至260628 allurekorea ins)",
       "date": "2022-07-20",
@@ -174647,6 +175051,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1206380103550894088"
         }
       ]
     },
@@ -174670,6 +175079,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1b34y1J79M",
+      "title": "【张元英】220718 团综第二季 1,2,3 IVE 2 EP.6 元英CUT+完整版 [官方中字]",
+      "date": "2022-07-19",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1b34y1J79M/",
+      "cover": "https://i2.hdslb.com/bfs/archive/2802fc0aacba6f1ec3b06722b172917c92c47c23.jpg",
+      "duration": "34:47",
+      "description": "圆圆",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV15e4y197kn",
       "title": "【ITZY】 \"SNEAKERS\" M/V 幕后花絮 #1",
       "date": "2022-07-19",
@@ -174684,6 +175112,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "1185017133",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1CY4y1L7Qu",
+      "title": "【三站联合中字】220715 MB 张元英&朴成训 cut 第36期 出现在MB高中的樱桃兔子学生会长和冰雪王子舞神舞王",
+      "date": "2022-07-17",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1CY4y1L7Qu/",
+      "cover": "https://i1.hdslb.com/bfs/archive/b46663742d410cbec410b68bec0e322f9e510531.jpg",
+      "duration": "21:36",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -174860,6 +175307,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1WN4y1u7EH",
+      "title": "【张元英】220712 strawberry moon (草莓月亮) Covered by IVE JANGWONYOUNG & LEESEO",
+      "date": "2022-07-12",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1WN4y1u7EH/",
+      "cover": "https://i0.hdslb.com/bfs/archive/fa58363b6d1cce87149df20324458ecdde8d6ab2.jpg",
+      "duration": "4:01",
+      "description": "【张元英】220712 strawberry moon (草莓月亮) Covered by IVE JANGWONYOUNG & LEESEO",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1Kf4y1o7cu",
       "title": "【ITZY】\"SNEAKERS\" M/V 预告 2",
       "date": "2022-07-12",
@@ -174917,6 +175383,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1pa411n7JS",
+      "title": "【张元英】220711 团综第二季 1,2,3 IVE 2 EP.5 元英CUT+完整版 [官方中字]",
+      "date": "2022-07-11",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1pa411n7JS/",
+      "cover": "https://i2.hdslb.com/bfs/archive/10de4d3e8eb1599cc514dd77fa5323924d28b9cd.jpg",
+      "duration": "39:39",
+      "description": "【张元英】220711 团综第二季 1,2,3 IVE 2 EP.5 元英CUT+完整版 [官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV18a411n7UH",
       "title": "【ITZY】\"SNEAKERS\" M/V 预告 1",
       "date": "2022-07-11",
@@ -174931,6 +175416,44 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "1185017133",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Yr4y1E7Vo",
+      "title": "【三站联合中字】220708 MB 张元英&朴成训 cut 第35期 过去也完美 现在也完美 未来也完美 本周是比完美还要完美的银行长们",
+      "date": "2022-07-10",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Yr4y1E7Vo/",
+      "cover": "https://i1.hdslb.com/bfs/archive/988711cce8b5dd430a4f4a3b12fb5fcdcb33903f.jpg",
+      "duration": "14:42",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1W94y197v6",
+      "title": "【张元英】220710 [IVE ON] 音乐银行年中结算BEHIND 元英CUT [官方中字]",
+      "date": "2022-07-10",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1W94y197v6/",
+      "cover": "https://i1.hdslb.com/bfs/archive/7fd167205a1961d1e9035e9b918244da59eaa89f.jpg",
+      "duration": "3:34",
+      "description": "【张元英】220709 [IVE ON] 音乐银行年中结算BEHIND 元英CUT [官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -175031,6 +175554,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1ZU4y1S71q",
+      "title": "【张元英】220704 团综第二季 1,2,3 IVE 2 EP.4 元英CUT+完整版 [官方中字]",
+      "date": "2022-07-05",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ZU4y1S71q/",
+      "cover": "https://i2.hdslb.com/bfs/archive/1ae3ff4a68bf3407653f573e317f58f34dbe93e3.jpg",
+      "duration": "53:39",
+      "description": "【张元英】220704 团综第二季 1,2,3 IVE 2 EP.3 元英CUT+完整版 [官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1Da411H7ru",
       "title": "【塔塔中字】观看本集注意保护耳朵 456 ive ep.4 220704",
       "date": "2022-07-05",
@@ -175107,6 +175649,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1ZN4y1g72o",
+      "title": "【三站联合中字】220701 MB 张元英&朴成训 cut 第34期 火热+清爽+帅气+可爱+迷人全都做到了的夏威夷风银行长们",
+      "date": "2022-07-03",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ZN4y1g72o/",
+      "cover": "https://i1.hdslb.com/bfs/archive/b7a07de8c9bcc6b7cc8b24aaf4909f9ad2acb0c1.jpg",
+      "duration": "18:31",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1E34y1p7Tk",
       "title": "【张元英】梦想演唱会 幕后花絮 张元英CUT",
       "date": "2022-07-03",
@@ -175121,6 +175682,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1634y1p77d",
+      "title": "【张元英】220703 [IVE ON] IVE的第一个棒球场 BEHIND 元英CUT [官方中字]",
+      "date": "2022-07-03",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1634y1p77d/",
+      "cover": "https://i0.hdslb.com/bfs/archive/0ce13690250d234a31897d02552e1d3bd63afa8e.jpg",
+      "duration": "4:27",
+      "description": "【张元英】220703 [IVE ON] IVE的第一个棒球场 BEHIND 元英CUT [官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -175221,6 +175801,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1er4y1M7Ln",
+      "title": "【张元英】220629 [IVE ON] DREAM CONCERT BEHIND 元英CUT [官方中字]",
+      "date": "2022-06-29",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1er4y1M7Ln/",
+      "cover": "https://i0.hdslb.com/bfs/archive/8aa99f7836bef7aca4d399397da6ff1c6b73baf6.jpg",
+      "duration": "1:57",
+      "description": "-",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1UG411s7Es",
       "title": "【张元英】百事可乐2022合作曲MV 张元英CUT",
       "date": "2022-06-28",
@@ -175240,6 +175839,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1Mt4y187fZ",
+      "title": "【张元英】220627 团综第二季 1,2,3 IVE 2 EP.3 元英CUT+完整版 [官方中字]",
+      "date": "2022-06-27",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Mt4y187fZ/",
+      "cover": "https://i0.hdslb.com/bfs/archive/b162afc72cec346d2a564bd224a1e6db23a19b29.jpg",
+      "duration": "39:00",
+      "description": "【张元英】220627 团综第二季 1,2,3 IVE 2 EP.3 元英CUT+完整版 [官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV16f4y1f7Yp",
       "title": "【张元英】久违百事可乐合作曲MV Teaser 张元英CUT",
       "date": "2022-06-27",
@@ -175254,6 +175872,44 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1wv4y1u7L3",
+      "title": "【三站联合中字】220624 MB 张元英&朴成训 cut 第33期 装点了上半期结算特辑夏日workshop的蓝色精灵们 '哇 是夏天啦'",
+      "date": "2022-06-26",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1wv4y1u7L3/",
+      "cover": "https://i1.hdslb.com/bfs/archive/9c8b26964a05737736342f6cdef2540a852cf402.jpg",
+      "duration": "19:23",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1d3411c7xH",
+      "title": "【张元英】220626 [IVE ON] JANGWONYOUNG x W Korea 6月号 [官方中字]",
+      "date": "2022-06-26",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1d3411c7xH/",
+      "cover": "https://i2.hdslb.com/bfs/archive/8448976ec9642e4bcf75c557eba02b1ec1ce9429.jpg",
+      "duration": "4:14",
+      "description": "【张元英】220626 [IVE ON] JANGWONYOUNG x W Korea 6月号 [官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -175354,6 +176010,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1Kt4y187CY",
+      "title": "【张元英】【直拍合集】220624 \"海边的女人+ ELEVEN +LOVE DIVE \"音银年中结算特辑 张元英直拍合集",
+      "date": "2022-06-24",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Kt4y187CY/",
+      "cover": "https://i1.hdslb.com/bfs/archive/6afc20a5c69bc3e8537f08141c9c957341c46cf2.jpg",
+      "duration": "21:18",
+      "description": "-",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1JZ4y1i7SH",
       "title": "【张元英】220624 音银年中结算 上班路 饭拍&新闻合集 (已更至10P)",
       "date": "2022-06-24",
@@ -175411,6 +176086,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1Zr4y1u7zf",
+      "title": "【张元英】220622 [IVE ON] 启明大学庆典 BEHIND [官方中字]",
+      "date": "2022-06-23",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Zr4y1u7zf/",
+      "cover": "https://i0.hdslb.com/bfs/archive/1f545cd538a06a80c66b6303eb86bf4472be4b4a.jpg",
+      "duration": "1:07",
+      "description": "【张元英】220622 [IVE ON] 启明大学庆典 BEHIND [官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1KB4y1q73b",
       "title": "【张元英】IVE首次校庆幕后花絮 张元英CUT",
       "date": "2022-06-23",
@@ -175449,6 +176143,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1TT411V73x",
+      "title": "【张元英】220620 团综第二季 1,2,3 IVE 2 EP.2 元英CUT+完整版 [官方中字]",
+      "date": "2022-06-20",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1TT411V73x/",
+      "cover": "https://i1.hdslb.com/bfs/archive/0d0516dab2ff595bf03d32d82de322168659ffb2.jpg",
+      "duration": "37:07",
+      "description": "-",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1AB4y1q7sP",
       "title": "【张元英】棒球圆圆LOVE DIVE表演饭拍直拍合集 | 220619 斗山熊队开球式 (已更至36p)",
       "date": "2022-06-20",
@@ -175482,6 +176195,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Ha411s7e9",
+      "title": "【三站联合中字】220617 MB 张元英&朴成训 cut 第32期 和无疑问拿下第一名的最棒赛车手们 一起飞驰向下周的特别舞台吧",
+      "date": "2022-06-19",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Ha411s7e9/",
+      "cover": "https://i0.hdslb.com/bfs/archive/4d6e373bffcaa5a4140051a22198927f4c02d718.jpg",
+      "duration": "12:30",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -175582,6 +176314,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1zL4y1N7P6",
+      "title": "【圆首中字】【张元英】220608 T宇宙广告花絮 - 如果好奇汪汪铲屎官张元英的balance game！？",
+      "date": "2022-06-16",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1zL4y1N7P6/",
+      "cover": "https://i2.hdslb.com/bfs/archive/c655e43bb9db805fa30728fd9c46cd87c41d6570.jpg",
+      "duration": "1:23",
+      "description": "【中字】220608 T宇宙采访 - 如果好奇汪汪铲屎官张元英的balance game！？",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1wr4y1G7aC",
       "title": "【张元英】僵尸片存活女主 1theK舞蹈拍摄幕后花絮 张元英CUT",
       "date": "2022-06-16",
@@ -175596,6 +176347,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1qY4y1g725",
+      "title": "【张元英】220616 [IVE ON] JANGWONYOUNG x T宇宙 BEHIND 🪐[官方中字]",
+      "date": "2022-06-16",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1qY4y1g725/",
+      "cover": "https://i2.hdslb.com/bfs/archive/5d8b11ee05b6bd64ebcb651b0125b7ba7dffc9f2.jpg",
+      "duration": "5:01",
+      "description": "【张元英】220616 [IVE ON] JANGWONYOUNG x T宇宙 BEHIND ?[官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -175620,6 +176390,63 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1N34y157nD",
+      "title": "【张元英】220613 团综第二季 1,2,3 IVE 2 EP.1 元英CUT+完整版 [官方中字]",
+      "date": "2022-06-14",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1N34y157nD/",
+      "cover": "https://i0.hdslb.com/bfs/archive/5fd31bcf95a00f9324565fc5faecab5075e65ae2.jpg",
+      "duration": "29:46",
+      "description": "【张元英】220613 团综第二季 1,2,3 IVE 2 EP.1 元英CUT+完整版  [官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1qA4y1R7j4",
+      "title": "【三站联合中字】220610 MB 张元英&朴成训 cut 第31期 耀眼且清凉感爆棚的网球选手们",
+      "date": "2022-06-12",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1qA4y1R7j4/",
+      "cover": "https://i1.hdslb.com/bfs/archive/4bde3575895ea0fca579abe52c8735f337d125de.jpg",
+      "duration": "22:35",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1jv4y1G7q1",
+      "title": "【张元英】220611 [IVE ON] 1theK STAGE BREAK BEHIND 🧟‍♀️ 元英CUT [官方中字]",
+      "date": "2022-06-11",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1jv4y1G7q1/",
+      "cover": "https://i0.hdslb.com/bfs/archive/abf85afae0efa49a12757cf72593c7513e4ad2bb.jpg",
+      "duration": "2:33",
+      "description": "220611 [IVE ON] 1theK STAGE BREAK BEHIND ?‍♀️ 元英cut[官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1VT41157no",
       "title": "【张元英】淡妆元英德国之行幕后花絮 Part.2 张元英CUT",
       "date": "2022-06-11",
@@ -175639,6 +176466,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1ua411s7zB",
+      "title": "【圆首中字】【张元英】220529  <资本主义学校> 张元英CUT",
+      "date": "2022-06-10",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ua411s7zB/",
+      "cover": "https://i2.hdslb.com/bfs/archive/799e054b1b85877e717e9a37560efc1c2474b2a9.jpg",
+      "duration": "8:33",
+      "description": "【圆首中字】【张元英】220529  <资本主义学校> 张元英CUT\n\n翻译：nini 瓜瓜\r时间轴：久仔 Hoonie\r压制：Hoonie",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1dY4y1W7Up",
       "title": "【张元英】SK Telecom 相关视频合集 (已更至230414 for_everyoung10 ins I AM wonyoung @samsungmob)",
       "date": "2022-06-10",
@@ -175653,6 +176499,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1cZ4y1q7vS",
+      "title": "【圆首中字】220602 张元英美貌的秘诀是这副美瞳？'（让人）突然兴奋的豆奶' 爱用品盘点\"WonYoung, In My Bag” W Korea",
+      "date": "2022-06-10",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1cZ4y1q7vS/",
+      "cover": "https://i1.hdslb.com/bfs/archive/7c9d11e507e0282f1bf666a518dacd4baf15812c.jpg",
+      "duration": "5:02",
+      "description": "翻译：粉椒 koko \n时间轴：Hoonie asu白羊 \n压制：Hoonie",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -175691,6 +176556,44 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "1495917219",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1h3411G7sa",
+      "title": "【三站联合中字】220603 MB 张元英&朴成训 cut 第30期 身着白色套装 变得更加全球化的银行长们",
+      "date": "2022-06-07",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1h3411G7sa/",
+      "cover": "https://i0.hdslb.com/bfs/archive/9d8cf7106f81f37f0a42315236dfb3b5700b4d55.jpg",
+      "duration": "21:06",
+      "description": "本视频由\r张元英_ForeverYoung\rENHYPEN_连接手册\r朴成训_Snowland\r联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1jL4y1T73K",
+      "title": "【张元英】220606 [IVE ON] KPOP.FLEX BEHIND Part.2 元英CUT [官方中字]",
+      "date": "2022-06-06",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1jL4y1T73K/",
+      "cover": "https://i0.hdslb.com/bfs/archive/a12b26fc81af94b2e527df123e50e5297900473e.jpg",
+      "duration": "4:28",
+      "description": "【张元英】220606 [IVE ON] KPOP.FLEX BEHIND Part.2 元英CUT [官方中字]",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -175772,6 +176675,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1tY411g73U",
+      "title": "【张元英】220601 [IVE ON] KPOP.FLEX BEHIND Part.1 元英CUT [官方中字]",
+      "date": "2022-06-01",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1tY411g73U/",
+      "cover": "https://i0.hdslb.com/bfs/archive/6920812d2f3c8c475a1ba228ecfdb16185b7275d.jpg",
+      "duration": "3:02",
+      "description": "圆圆满满",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV19Y411u7Cr",
       "title": "【塔塔中字】怜大师亲手教你画一个小圆 IVE rei 直播 220531",
       "date": "2022-06-01",
@@ -175805,6 +176727,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "1495917219",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Yr4y1x7cc",
+      "title": "【三站联合中字】220527 MB 张元英&朴成训 cut 第29期 出现在游乐场里的小狮子和小老虎",
+      "date": "2022-05-29",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Yr4y1x7cc/",
+      "cover": "https://i0.hdslb.com/bfs/archive/f226eb240f58145b7afe8740c2ae5e7ce9bd891d.jpg",
+      "duration": "19:02",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -175924,6 +176865,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1W5411X7Qt",
+      "title": "【三站联合中字】220520 MB 张元英&朴成训 cut 第28期 在高尔夫球场大放光彩的菜鸟高尔夫球手和高尔夫天才",
+      "date": "2022-05-23",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1W5411X7Qt/",
+      "cover": "https://i2.hdslb.com/bfs/archive/f2034ac59ec1a2497aef998ca2f2c972bd2d51a0.jpg",
+      "duration": "19:51",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1cY4y1L7yR",
       "title": "【渡边麻友】2014 东蛋 近景CUT (自马)",
       "date": "2022-05-22",
@@ -175938,6 +176898,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1jY4y1t7Zr",
+      "title": "【张元英】【CF】SK Telecom T宇宙 TV广告视频合集",
+      "date": "2022-05-19",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1jY4y1t7Zr/",
+      "cover": "https://i1.hdslb.com/bfs/archive/3eedd03514558e3c85205a726df5893a8042a2a0.jpg",
+      "duration": "7:39",
+      "description": "[T宇宙] 成为优秀的萌执事？ 一个T宇宙通行证就可以！",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -175981,6 +176960,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1pB4y197Fx",
+      "title": "【张元英】220517 [IVE ON] 张元英 x 悦诗风吟 幕后花絮🌱[官方中字]",
+      "date": "2022-05-17",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1pB4y197Fx/",
+      "cover": "https://i2.hdslb.com/bfs/archive/1e3ba2bf155d4f9ac0794e4d6a6169a000ba2140.jpg",
+      "duration": "4:11",
+      "description": "220517 [IVE ON] JANGWONYOUNG x innisfree BEHIND ?",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1mt4y1x7Tf",
       "title": "【张元英】悦诗风吟拍摄幕后花絮",
       "date": "2022-05-17",
@@ -176014,6 +177012,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "1495917219",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1UB4y1y7os",
+      "title": "【三站联合中字】220513 MB 张元英&朴成训 cut 第27期 在绿色的五月来看看超清新的真正的调皮鬼们吧",
+      "date": "2022-05-16",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1UB4y1y7os/",
+      "cover": "https://i2.hdslb.com/bfs/archive/ff884497859372212aa76e943fdf362fa754bfe6.jpg",
+      "duration": "18:01",
+      "description": "-",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -176152,6 +177169,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV113411A7RC",
+      "title": "【七站联合】220421 idol radio 第二季 EP74 IVE",
+      "date": "2022-05-14",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV113411A7RC/",
+      "cover": "https://i2.hdslb.com/bfs/archive/2869f784eaa4f4baca812f84d66be93f3a6a1f79.jpg",
+      "duration": "1:16:54",
+      "description": "本字幕由 @蔡亨源H·ONE_115Pulse  & @HoneyLandJH_李周宪  &  @IVE_Egeria    & @安宥真_AnYuJin0901   &@张元英_ForeverYoung  &@Liz_Catmilk1121   &@李瑞Dear-Leeseo     七站联合制作\n本视频来源网络，仅供学习交流用，禁止一切商业用途。如发生纠纷，与本字幕组无关。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1xr4y1b7u3",
       "title": "【塔塔中字】IVE 憨憨的韩语教学 日本某采访 220512",
       "date": "2022-05-13",
@@ -176228,6 +177264,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1aS4y1b7j8",
+      "title": "【三站联合中字】220506 MB 张元英&朴成训 cut 第26期 为了时隔2年零3个月再次进行的公开放送 精心打扮了一番的银行长们",
+      "date": "2022-05-08",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1aS4y1b7j8/",
+      "cover": "https://i2.hdslb.com/bfs/archive/c98d26560d9d702f3f511db6c5a1166e1838d741.jpg",
+      "duration": "13:46",
+      "description": "本视频由\n@张元英_ForeverYoung\n@ENHYPEN_连接手册\n@朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1VS4y1b7RS",
       "title": "【张元英】常服LOVE DIVE怼脸直拍! 久违的签售会舞台",
       "date": "2022-05-08",
@@ -176299,6 +177354,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1gU4y1U7x9",
+      "title": "【三站联合中字】220429 MB 张元英&朴成训 cut 第25期 砰砰 本周是狙击各位储户心脏的西部牛仔'淘气'z",
+      "date": "2022-05-02",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1gU4y1U7x9/",
+      "cover": "https://i1.hdslb.com/bfs/archive/70e7c546ab2ff6415ca12ac41e2c6ebf3fbd5831.jpg",
+      "duration": "17:07",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -176546,6 +177620,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1mB4y127fG",
+      "title": "【三站联合中字】220422 MB 张元英&朴成训 cut 第24期 祝贺'新芽淘气'z担任MC 200天快乐",
+      "date": "2022-04-24",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1mB4y127fG/",
+      "cover": "https://i0.hdslb.com/bfs/archive/0a907b722c70e130379a477d7291d5233829bb46.jpg",
+      "duration": "17:01",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -176912,6 +178005,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1XS4y1Y7Gw",
+      "title": "【三站联合中字】220415 MB 张元英&朴成训 cut 第23期 在充满音乐的王国里格外耀眼的银行长们",
+      "date": "2022-04-17",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1XS4y1Y7Gw/",
+      "cover": "https://i0.hdslb.com/bfs/archive/0643c8731504c828b230092a8570b9f2d8cb59aa.jpg",
+      "duration": "18:32",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1MY41177Qb",
       "title": "【塔塔中字】IVE 电台 got7崔荣宰的好朋友 FM4U 220414",
       "date": "2022-04-17",
@@ -177140,6 +178252,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1mS4y1w7eJ",
+      "title": "【七站联合】220405 IVE [LOVE DIVE] SHOWCASE中字",
+      "date": "2022-04-13",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1mS4y1w7eJ/",
+      "cover": "https://i0.hdslb.com/bfs/archive/e9a67579e635cbeb2a68946fc563856eca67e6b2.jpg",
+      "duration": "1:26:50",
+      "description": "本中字由 @IVE-Egeria资源站 @安宥真_AnYuJin0901 @秋天GAEUL·FM0924  @rei_ReiingCall直井怜 @张元英_ForeverYoung  @Liz_Catmilk1121 @李瑞Dear-Leeseo \n联合制作发布，此字幕仅作为学习与参考，视频禁二改二传及商用，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1LY411j7gB",
       "title": "【张元英】女王圆圆冠军秀LOVE DIVE直拍 (含现场版)",
       "date": "2022-04-13",
@@ -177254,6 +178385,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1HY4y1e7qP",
+      "title": "【中字】220408 Y magazine 保证时间转瞬即逝！软萌宝宝IVE张元英N秒采访",
+      "date": "2022-04-11",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1HY4y1e7qP/",
+      "cover": "https://i0.hdslb.com/bfs/archive/ea5db97a693f8ae8bcc240aa2eb674906191a4cf.jpg",
+      "duration": "8:32",
+      "description": "【中字】220408 Y magazine 保证时间转瞬即逝！软萌宝宝IVE张元英N秒采访\n\n翻译：koko Hoonie\n时间轴：久仔 Hoonie\n压制：Hoonie\n校准：粉椒\n\n本视频来源网络，仅供学习交流用，禁止一切商业用途。如发生纠纷，与本字幕组无关。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1ES4y127Ji",
       "title": "【塔塔中字】IVE 电台直播 张圣圭FM4U 220411",
       "date": "2022-04-11",
@@ -177325,6 +178475,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1ZY4y1H74E",
+      "title": "【三站联合中字】220408 MB 张元英&朴成训 cut 第22期 春风吹拂的温暖春天来临啦",
+      "date": "2022-04-10",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ZY4y1H74E/",
+      "cover": "https://i1.hdslb.com/bfs/archive/e5d070ea9f18c4345ae905340565a3b504b46672.jpg",
+      "duration": "20:10",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训_Snowland\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -177539,6 +178708,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1Vu411e7nL",
+      "title": "【张元英】【直拍合集】IVE 张元英《LOVE DIVE》4K直拍合集 (更新至220501人歌)",
+      "date": "2022-04-07",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Vu411e7nL/",
+      "cover": "https://i0.hdslb.com/bfs/archive/0b017104bb0a7fb85f82222b67257c2eba84a413.jpg",
+      "duration": "1:21:41",
+      "description": "【张元英】【直拍合集】IVE 张元英《LOVE DIVE》4K直拍合集 (持续更新)",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1R3411H73J",
       "title": "【张元英】人鱼公主LOVE DIVE直拍! MCD首场打歌舞台 (含4K现场版)",
       "date": "2022-04-07",
@@ -177653,6 +178841,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV19i4y1Q7Ve",
+      "title": "【两站联合中字】220401 MB 张元英&朴成训 cut 第21期 被证实为最适合棒球制服的人共同一位的终场投手和4号击球手",
+      "date": "2022-04-03",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV19i4y1Q7Ve/",
+      "cover": "https://i2.hdslb.com/bfs/archive/25f1bd14eaab65553b5d3a0ad40e3c1464775cd3.jpg",
+      "duration": "19:14",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV18S4y1m7Ft",
       "title": "【张元英】LOVE DIVE 预告 张元英CUT",
       "date": "2022-04-03",
@@ -177691,6 +178898,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1YY4y1p78T",
+      "title": "【七站联合】220328 IVE 周刊偶像 突袭直播中字",
+      "date": "2022-03-30",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1YY4y1p78T/",
+      "cover": "https://i2.hdslb.com/bfs/archive/ccc5122d3a984488a9cf4101df6071cd449c4ef4.jpg",
+      "duration": "6:25",
+      "description": "本中字由 @IVE-Egeria资源站 @安宥真_AnYuJin0901 @秋天GAEUL·FM0924  @rei_ReiingCall直井怜 @张元英_ForeverYoung  @Liz_Catmilk1121 @李瑞Dear-Leeseo 联合制作发布，此字幕仅作为学习与参考，视频禁二改二传及商用，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1ru411v7em",
       "title": "【张元英】新的AAA花絮",
       "date": "2022-03-28",
@@ -177705,6 +178931,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1fY411E7C4",
+      "title": "【三站联合中字】220325 MB 张元英&朴成训 cut 第20期 和樱花一起绽放的全世界最适合蓝色的'淘气'z",
+      "date": "2022-03-28",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1fY411E7C4/",
+      "cover": "https://i2.hdslb.com/bfs/archive/71fbec2ff14317da97dd2df38d297d480cd3929a.jpg",
+      "duration": "18:07",
+      "description": "【三站联合中字】220325 MB 张元英&朴成训 cut 第19期 和樱花一起绽放的全世界最适合蓝色的'淘气'z\n本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训SungHoon_EN-\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -177824,6 +179069,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1wR4y1c7fQ",
+      "title": "【三站联合中字】220318 MB 张元英&朴成训 cut 第19期 和各位储户一起迎接湿漉漉的春雨",
+      "date": "2022-03-20",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1wR4y1c7fQ/",
+      "cover": "https://i0.hdslb.com/bfs/archive/1f8c2bc663a804bd206d124846a57221fe4de351.jpg",
+      "duration": "17:27",
+      "description": "本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训SungHoon_EN-\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1uS4y1U7Fk",
       "title": "【张元英】新品上市便利餐厅.E118.220311 张元英CUT",
       "date": "2022-03-19",
@@ -177857,6 +179121,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1KS4y1D7wG",
+      "title": "【三站联合中字】220311 MB 张元英&朴成训 cut 第18期 给各位储户送上丰盛的糖果礼物set的'淘气'z",
+      "date": "2022-03-13",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1KS4y1D7wG/",
+      "cover": "https://i1.hdslb.com/bfs/archive/7179c0da348206a2326bbc1d471becedbb96b4e1.jpg",
+      "duration": "15:54",
+      "description": "【三站联合中字】220311 MB 元英&成训 cut 第17期 给各位储户送上丰盛的糖果礼物set的'淘气'z\n\n本视频由\n张元英_ForeverYoung\nENHYPEN_连接手册\n朴成训SungHoon_EN-\n联合翻译制作，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
