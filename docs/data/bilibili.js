@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-11-30T05:34:08+08:00",
+  "updatedAt": "2026-11-30T12:21:54+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -8,11 +8,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-30T05:32:09+08:00",
+      "checkedAt": "2026-11-30T12:19:41+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-30T05:31:48+08:00",
-        "lastSuccessAt": "2026-11-30T05:32:03+08:00",
+        "checkedAt": "2026-11-30T12:19:34+08:00",
+        "lastSuccessAt": "2026-11-30T12:19:36+08:00",
         "headBvids": [
           "BV1ZH11z9EuL",
           "BV1kB1NzDE2M",
@@ -55,15 +55,15 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "partial",
-        "checkedAt": "2026-11-30T05:32:03+08:00",
+        "status": "error",
+        "checkedAt": "2026-11-30T12:19:36+08:00",
         "lastSuccessAt": "2026-11-30T05:32:09+08:00",
         "headId": "1276107802396328007",
         "historyOffset": "1187024245024096281",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 1,
+        "pagesFetched": 0,
         "videosAdded": 0
       }
     },
@@ -74,11 +74,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-30T05:32:34+08:00",
+      "checkedAt": "2026-11-30T12:19:53+08:00",
       "uploads": {
-        "status": "partial",
-        "checkedAt": "2026-11-30T05:32:09+08:00",
-        "lastSuccessAt": "2026-11-30T05:32:23+08:00",
+        "status": "ok",
+        "checkedAt": "2026-11-30T12:19:41+08:00",
+        "lastSuccessAt": "2026-11-30T12:19:44+08:00",
         "headBvids": [
           "BV17c1yznE6B",
           "BV1wV11zcEoz",
@@ -112,19 +112,20 @@ window.IC_BILIBILI = {
           "BV1twsV61EHi"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 69,
         "total": 2185,
         "pagesFetched": [
           1,
-          67,
-          68
-        ]
+          68,
+          69,
+          70
+        ],
+        "nextPage": 71,
+        "complete": false
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-11-30T05:32:23+08:00",
-        "lastSuccessAt": "2026-11-30T05:32:34+08:00",
+        "checkedAt": "2026-11-30T12:19:44+08:00",
+        "lastSuccessAt": "2026-11-30T12:19:53+08:00",
         "headId": "1276134993856299026",
         "historyOffset": "1138759399731363848",
         "historyComplete": false,
@@ -141,11 +142,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-30T05:32:44+08:00",
+      "checkedAt": "2026-11-30T12:20:14+08:00",
       "uploads": {
-        "status": "ok",
-        "checkedAt": "2026-11-30T05:32:34+08:00",
-        "lastSuccessAt": "2026-11-30T05:32:38+08:00",
+        "status": "partial",
+        "checkedAt": "2026-11-30T12:19:53+08:00",
+        "lastSuccessAt": "2026-11-30T12:20:08+08:00",
         "headBvids": [
           "BV1WG1PzSEDA",
           "BV1Sw14zREzT",
@@ -179,24 +180,22 @@ window.IC_BILIBILI = {
           "BV1Vyxt6TEuP"
         ],
         "pending": [],
+        "error": "HTTP 412",
+        "nextPage": 69,
         "total": 2031,
         "pagesFetched": [
-          1,
-          68
-        ],
-        "nextPage": 69,
-        "complete": true
+          1
+        ]
       },
       "dynamic": {
-        "status": "partial",
-        "checkedAt": "2026-11-30T05:32:38+08:00",
-        "lastSuccessAt": "2026-11-30T05:32:44+08:00",
+        "status": "ok",
+        "checkedAt": "2026-11-30T12:20:08+08:00",
+        "lastSuccessAt": "2026-11-30T12:20:14+08:00",
         "headId": "1275590293213675528",
-        "historyOffset": "1204533654171156484",
+        "historyOffset": "1204506054757449762",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 1,
+        "pagesFetched": 2,
         "videosAdded": 0
       }
     },
@@ -207,11 +206,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-30T05:32:57+08:00",
+      "checkedAt": "2026-11-30T12:20:33+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-30T05:32:44+08:00",
-        "lastSuccessAt": "2026-11-30T05:32:48+08:00",
+        "checkedAt": "2026-11-30T12:20:14+08:00",
+        "lastSuccessAt": "2026-11-30T12:20:22+08:00",
         "headBvids": [
           "BV1QQySzdEXb",
           "BV1CJyezYE2M",
@@ -255,8 +254,8 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-11-30T05:32:48+08:00",
-        "lastSuccessAt": "2026-11-30T05:32:57+08:00",
+        "checkedAt": "2026-11-30T12:20:22+08:00",
+        "lastSuccessAt": "2026-11-30T12:20:33+08:00",
         "headId": "1273891414608969745",
         "historyOffset": "1116576924478472212",
         "historyComplete": false,
@@ -273,11 +272,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "ok",
-      "checkedAt": "2026-11-30T05:33:04+08:00",
+      "checkedAt": "2026-11-30T12:20:41+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-30T05:32:57+08:00",
-        "lastSuccessAt": "2026-11-30T05:32:58+08:00",
+        "checkedAt": "2026-11-30T12:20:33+08:00",
+        "lastSuccessAt": "2026-11-30T12:20:35+08:00",
         "headBvids": [
           "BV1mz13z5EzB",
           "BV1dH13zdEdt",
@@ -321,10 +320,10 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "ok",
-        "checkedAt": "2026-11-30T05:32:58+08:00",
-        "lastSuccessAt": "2026-11-30T05:33:04+08:00",
+        "checkedAt": "2026-11-30T12:20:35+08:00",
+        "lastSuccessAt": "2026-11-30T12:20:41+08:00",
         "headId": "1275809521239851044",
-        "historyOffset": "1148157471105220613",
+        "historyOffset": "1143685624150097925",
         "historyComplete": false,
         "pending": [],
         "pagesFetched": 2,
@@ -341,11 +340,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-30T05:33:19+08:00",
+      "checkedAt": "2026-11-30T12:20:51+08:00",
       "uploads": {
-        "status": "partial",
-        "checkedAt": "2026-11-30T05:33:04+08:00",
-        "lastSuccessAt": "2026-11-30T05:33:12+08:00",
+        "status": "ok",
+        "checkedAt": "2026-11-30T12:20:41+08:00",
+        "lastSuccessAt": "2026-11-30T12:20:42+08:00",
         "headBvids": [
           "BV1C9yrzpEkv",
           "BV1QR1WzQEEk",
@@ -379,17 +378,18 @@ window.IC_BILIBILI = {
           "BV1fMJ96KE9R"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 11,
         "total": 293,
         "pagesFetched": [
-          1
-        ]
+          1,
+          10
+        ],
+        "nextPage": 11,
+        "complete": true
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-11-30T05:33:12+08:00",
-        "lastSuccessAt": "2026-11-30T05:33:19+08:00",
+        "checkedAt": "2026-11-30T12:20:42+08:00",
+        "lastSuccessAt": "2026-11-30T12:20:51+08:00",
         "headId": "1276130990964604965",
         "historyOffset": "1132754249497706519",
         "historyComplete": false,
@@ -408,10 +408,10 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-30T05:33:33+08:00",
+      "checkedAt": "2026-11-30T12:21:04+08:00",
       "uploads": {
-        "status": "partial",
-        "checkedAt": "2026-11-30T05:33:19+08:00",
+        "status": "error",
+        "checkedAt": "2026-11-30T12:20:51+08:00",
         "lastSuccessAt": "2026-11-30T05:33:27+08:00",
         "headBvids": [
           "BV1ZY1MzQEz9",
@@ -449,14 +449,12 @@ window.IC_BILIBILI = {
         "error": "HTTP 412",
         "nextPage": 17,
         "total": 478,
-        "pagesFetched": [
-          1
-        ]
+        "pagesFetched": []
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-11-30T05:33:27+08:00",
-        "lastSuccessAt": "2026-11-30T05:33:33+08:00",
+        "checkedAt": "2026-11-30T12:20:58+08:00",
+        "lastSuccessAt": "2026-11-30T12:21:04+08:00",
         "headId": "1276069199270117430",
         "historyOffset": "1135753854631018533",
         "historyComplete": false,
@@ -475,10 +473,10 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-30T05:33:42+08:00",
+      "checkedAt": "2026-11-30T12:21:20+08:00",
       "uploads": {
-        "status": "ok",
-        "checkedAt": "2026-11-30T05:33:33+08:00",
+        "status": "error",
+        "checkedAt": "2026-11-30T12:21:04+08:00",
         "lastSuccessAt": "2026-11-30T05:33:37+08:00",
         "headBvids": [
           "BV11314zUENV",
@@ -513,24 +511,21 @@ window.IC_BILIBILI = {
           "BV1MhHe6iE65"
         ],
         "pending": [],
-        "total": 273,
-        "pagesFetched": [
-          1,
-          10
-        ],
+        "error": "HTTP 412",
         "nextPage": 11,
-        "complete": true
+        "total": 273,
+        "pagesFetched": []
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-11-30T05:33:37+08:00",
-        "lastSuccessAt": "2026-11-29T22:06:41+08:00",
+        "status": "partial",
+        "checkedAt": "2026-11-30T12:21:12+08:00",
+        "lastSuccessAt": "2026-11-30T12:21:20+08:00",
         "headId": "1275327162025508882",
         "historyOffset": "1132065113411420160",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -543,11 +538,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-30T05:33:50+08:00",
+      "checkedAt": "2026-11-30T12:21:28+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-30T05:33:42+08:00",
-        "lastSuccessAt": "2026-11-30T05:33:44+08:00",
+        "checkedAt": "2026-11-30T12:21:20+08:00",
+        "lastSuccessAt": "2026-11-30T12:21:22+08:00",
         "headBvids": [
           "BV1Dc14zxEoL",
           "BV1qSyhzLEm9",
@@ -591,8 +586,8 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-11-30T05:33:44+08:00",
-        "lastSuccessAt": "2026-11-30T05:33:50+08:00",
+        "checkedAt": "2026-11-30T12:21:22+08:00",
+        "lastSuccessAt": "2026-11-30T12:21:28+08:00",
         "headId": "1275336988913827856",
         "historyOffset": "1136927755083972646",
         "historyComplete": false,
@@ -611,11 +606,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-11-30T05:34:01+08:00",
+      "checkedAt": "2026-11-30T12:21:45+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-30T05:33:50+08:00",
-        "lastSuccessAt": "2026-11-30T05:33:56+08:00",
+        "checkedAt": "2026-11-30T12:21:28+08:00",
+        "lastSuccessAt": "2026-11-30T12:21:39+08:00",
         "headBvids": [
           "BV1dU1xzeEyS",
           "BV11R17ztEzB",
@@ -658,15 +653,15 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-11-30T05:33:56+08:00",
-        "lastSuccessAt": "2026-11-29T22:06:59+08:00",
+        "status": "partial",
+        "checkedAt": "2026-11-30T12:21:39+08:00",
+        "lastSuccessAt": "2026-11-30T12:21:45+08:00",
         "headId": "1275328858577436696",
         "historyOffset": "1136216456991604770",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -678,12 +673,12 @@ window.IC_BILIBILI = {
         "oa"
       ],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-11-30T05:34:08+08:00",
+      "status": "ok",
+      "checkedAt": "2026-11-30T12:21:54+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-11-30T05:34:01+08:00",
-        "lastSuccessAt": "2026-11-30T05:34:02+08:00",
+        "checkedAt": "2026-11-30T12:21:45+08:00",
+        "lastSuccessAt": "2026-11-30T12:21:48+08:00",
         "headBvids": [
           "BV1vGykzgEyP",
           "BV1BxWe6dE2E",
@@ -705,15 +700,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-11-30T05:34:02+08:00",
-        "lastSuccessAt": "2026-11-29T22:07:05+08:00",
+        "status": "ok",
+        "checkedAt": "2026-11-30T12:21:48+08:00",
+        "lastSuccessAt": "2026-11-30T12:21:54+08:00",
         "headId": "1274629521938579472",
         "historyOffset": "",
         "historyComplete": true,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     }
@@ -43820,6 +43814,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1204526404304109573"
         }
       ]
     },
@@ -69030,6 +69029,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1148154791046676481"
         }
       ]
     },
@@ -69734,6 +69738,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1147364048918020114"
         }
       ]
     },
@@ -69777,6 +69786,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1147367003854471187"
         }
       ]
     },
@@ -70203,6 +70217,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1146218280477786167"
         }
       ]
     },
@@ -70241,6 +70260,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1146219440077013011"
         }
       ]
     },
@@ -70260,6 +70284,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1146229370051887122"
         }
       ]
     },
@@ -70279,6 +70308,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1146224087247355941"
         }
       ]
     },
@@ -70322,6 +70356,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1145844545269792791"
         }
       ]
     },
@@ -70360,6 +70399,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1145855596259442688"
         }
       ]
     },
@@ -71002,6 +71046,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1143686109449945105"
         }
       ]
     },
@@ -71021,6 +71070,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1143686307025780761"
         }
       ]
     },
@@ -71040,6 +71094,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1143685624150097925"
         }
       ]
     },
@@ -186773,6 +186832,82 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1ip4y1x7UH",
+      "title": "【两站联合中字】210118 ELLE Cover Star Interview + ELLE KOREA广告",
+      "date": "2021-01-20",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ip4y1x7UH/",
+      "cover": "https://i2.hdslb.com/bfs/archive/65a38be1af9e7ecebe3361f615544f08d266c3c7.jpg",
+      "duration": "6:12",
+      "description": "本视频中字字幕由@张元英中文首站 @金珉周吧-MinJuBar 联合制作。\n本作品仅供学习交流之用，任何组织和个人不得用于任何商业盈利用途，转载请注明出处。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Rv411x7so",
+      "title": "【圆首中字】210111 ENOZI Cam EP.83 张元英cut",
+      "date": "2021-01-11",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Rv411x7so/",
+      "cover": "https://i2.hdslb.com/bfs/archive/054971cf1742ca7752952e52dda4ac3d05f2ba03.jpg",
+      "duration": "2:39",
+      "description": "制作：微博@张元英中文首站\n翻译&时间轴&压制：药药",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1nv411x712",
+      "title": "【圆首中字】210104 ENOZI Cam EP.82 张元英cut",
+      "date": "2021-01-09",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1nv411x712/",
+      "cover": "https://i1.hdslb.com/bfs/archive/80cd627bac6906fab6ab574e369b0e736834aaf4.jpg",
+      "duration": "3:23",
+      "description": "制作：微博@张元英中文首站\n翻译：樱桃\n时间轴&压制：李境界",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1ey4y127wZ",
+      "title": "【张元英直拍】210109 MBC音乐中心  合作舞台 - Beach Again 张元英直拍",
+      "date": "2021-01-09",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ey4y127wZ/",
+      "cover": "https://i2.hdslb.com/bfs/archive/70f04f44bc32c4cfa782b47ff42bca174b74c925.jpg",
+      "duration": "5:04",
+      "description": "【张元英直拍】210109 MBC音乐中心  合作舞台 - Beach Again 张元英个人直拍\nhttps://youtu.be/Ox7jL_HcqzE\nhttps://youtu.be/FAbpamao6HE",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1Jv411x7Ro",
       "title": "【张元英】音中再打歌~来看小圆合作舞台现场！黄铉辰 X 张元英 X 李贤在 - Beach Again(SSAK3)",
       "date": "2021-01-09",
@@ -186887,6 +187022,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1do4y1Z7Xx",
+      "title": "【张元英直拍】201225 SBS歌谣大战《Festival +幻想童话 + Panorama》IZ*ONE张元英4K直拍合集",
+      "date": "2021-01-02",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1do4y1Z7Xx/",
+      "cover": "https://i1.hdslb.com/bfs/archive/a975709c5195072674a1520f9394e733f6d5163c.jpg",
+      "duration": "16:23",
+      "description": "https://youtu.be/8MJLSlYLk3Y\nhttps://youtu.be/Y8OLd87cs5M\nhttps://youtu.be/XbU7eZNrxA8\nhttps://youtu.be/O1DcZpyElP4",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1GT4y1T7wd",
       "title": "【张元英】SBS歌谣大战华丽红裙幻想童话+Panorama竖屏直拍来啦！",
       "date": "2021-01-02",
@@ -186906,6 +187060,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1zX4y1T7P2",
+      "title": "【十六站联合】IZ*ONE Eat-ing Trip第二季合集(全10集)",
+      "date": "2020-12-31",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1zX4y1T7P2/",
+      "cover": "https://i1.hdslb.com/bfs/archive/45d4156466d5f9cd395d1b19029d95523ddc6b63.jpg",
+      "duration": "2:42:56",
+      "description": "本中字由十六站联合制作发布\n视频禁止二改二传，禁止商用。转发请注明出处并携带海报。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1ez4y1z7Ux",
       "title": "【张元英】来看小圆MBC歌谣大祝祭合作舞台4K现场！黄铉辰 X 张元英 X 李贤在 - Beach Again(SSAK3)",
       "date": "2020-12-31",
@@ -186920,6 +187093,63 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Pa4y1n7a4",
+      "title": "【IZ*ONE张元英】201231 MBC歌谣大祭典 张元英X黄铉辰X李贤在 合作舞台 - Beach Again",
+      "date": "2020-12-31",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Pa4y1n7a4/",
+      "cover": "https://i1.hdslb.com/bfs/archive/47397fa6c4ce722cf26862a94ec36ec3fe72f9e3.jpg",
+      "duration": "3:01",
+      "description": "【IZ*ONE张元英】201231 MBC歌谣大祭典 元英X铉辰X贤在 合作舞台 - Beach Again",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1N64y1Z7Ay",
+      "title": "【圆首中字】201221 ENOZI Cam EP.80 张元英cut",
+      "date": "2020-12-28",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1N64y1Z7Ay/",
+      "cover": "https://i2.hdslb.com/bfs/archive/830fd82d7094d7fcae2fb2cb11ccecf7ed650331.jpg",
+      "duration": "1:12",
+      "description": "翻译：樱桃\n时间轴&压制：小叉",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV18z4y1r7nW",
+      "title": "【圆首中字】201228 ENOZI Cam EP.81 张元英cut",
+      "date": "2020-12-28",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV18z4y1r7nW/",
+      "cover": "https://i1.hdslb.com/bfs/archive/deb208711bc94668023234640fa4882c77744643.jpg",
+      "duration": "3:04",
+      "description": "翻译&时间轴&压制：药药",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -186982,6 +187212,63 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1yT4y1M7QJ",
+      "title": "【张元英focus】《Sequence》舞蹈练习室 个人直拍",
+      "date": "2020-12-19",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1yT4y1M7QJ/",
+      "cover": "https://i0.hdslb.com/bfs/archive/530adedc5c3dfdf36de5aefda17fb8af4437591a.jpg",
+      "duration": "3:23",
+      "description": "视频：kana酱拌麻辣酱",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1op4y1z7B4",
+      "title": "【张元英直拍】 花朵的拟人化《不知道》忙内合作舞台 201218歌谣大祝祭-张元英个人直拍 1080p60帧",
+      "date": "2020-12-19",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1op4y1z7B4/",
+      "cover": "https://i1.hdslb.com/bfs/archive/08c32c2fc026d5eb0a8c07e63b347ea4cb47f28d.jpg",
+      "duration": "7:04",
+      "description": "201218 KBS歌谣大祝祭 忙内's合作舞台《I don't know》张元英竖版直拍",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1ZK411u7TK",
+      "title": "【张元英focus】《Panorama》舞蹈练习室 个人直拍",
+      "date": "2020-12-19",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ZK411u7TK/",
+      "cover": "https://i2.hdslb.com/bfs/archive/54ce371b72f91158c4b3924f4358c39ea08f20f1.jpg",
+      "duration": "3:48",
+      "description": "视频：kana酱拌麻辣酱",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1Vp4y167BR",
       "title": "【张元英】K/B/S歌/谣/大/祝/祭冷艳黑裙FIESTA + Panorama竖屏直拍来啦！",
       "date": "2020-12-19",
@@ -187034,6 +187321,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1N54y1t74e",
+      "title": "当油画美人成为现实——张元英《不知道》忙内合作舞台 201218歌谣大祝祭",
+      "date": "2020-12-18",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1N54y1t74e/",
+      "cover": "https://i1.hdslb.com/bfs/archive/f58bd73a115d1cc9496faf44a82b25e31f386c02.jpg",
+      "duration": "5:44",
+      "description": "Arin X 舒华 X 元英 X 有娜 - 不知道 (原唱_ Apink _2020 KBS 歌谣大祝祭_ 20201218 ( 1080 X 1920 )",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -187115,6 +187421,44 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1mv41147d9",
+      "title": "【圆首中字】201214 ENOZI Cam EP.79 张元英cut",
+      "date": "2020-12-16",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1mv41147d9/",
+      "cover": "https://i1.hdslb.com/bfs/archive/86d8bb7f0f61971fd261426706c0dd5a2f824477.jpg",
+      "duration": "1:19",
+      "description": "制作：@张元英中文首站\n翻译：AD\n时间轴&压制：小叉",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1ki4y1c7CU",
+      "title": "【两站联合】201210 张元英VLIVE直播中字",
+      "date": "2020-12-16",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ki4y1c7CU/",
+      "cover": "https://i2.hdslb.com/bfs/archive/ad595f5f51470ef4783453ea4cff371d3dfbd9cc.jpg",
+      "duration": "53:05",
+      "description": "【两站联合】\n201210元英vlive直播全场中字\n\n本中字由\n@With12_IZONE中文首站 \n@张元英中文首站 \n联合制作。\n\n视频禁止二改二传，禁止商用。\n转发请注明出处并携带海报。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1iX4y1u71U",
       "title": "【张元英】束腰白裙横屏直拍Panorama来啦~",
       "date": "2020-12-16",
@@ -187186,6 +187530,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Pz4y1r7i9",
+      "title": "【广告】张元英和Miu Miu的可爱瞬间 | ELLE KOREA",
+      "date": "2020-12-15",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Pz4y1r7i9/",
+      "cover": "https://i0.hdslb.com/bfs/archive/3ff2a395b1efae0ce69a8bd871375634d8c94331.jpg",
+      "duration": "0:48",
+      "description": "【广告】张元英和Miu Miu的可爱瞬间 | ELLE KOREA\n\n成为MiuMiu Girl的张元英充满着可爱的魅力。充盈着少女感性的夜晚，阳光明媚的温暖午后，邀请大家走进虽然缓慢但每个瞬间都美丽地流逝的张元英的时间里。\n\nJang WonYoung meets MiuMiu world in the Sunday afternoon. What happened with her?",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -187324,6 +187687,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV18p4y1z7E4",
+      "title": "【4K直拍】IZ*ONE 张元英《Panorama》个人直拍合集(持续更新)",
+      "date": "2020-12-09",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV18p4y1z7E4/",
+      "cover": "https://i0.hdslb.com/bfs/archive/c0fcf8bb0d36bc766fd3144d29a926b6a524cc9f.jpg",
+      "duration": "48:02",
+      "description": "",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1ki4y157Ac",
       "title": "【张元英】IZONE One-reeler Premiere 张元英CUT(Panorama+Sequence)",
       "date": "2020-12-08",
@@ -187438,6 +187820,63 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1X54y1z7o1",
+      "title": "【圆首中字】201116 ENOZI Cam EP.78 张元英cut",
+      "date": "2020-11-23",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1X54y1z7o1/",
+      "cover": "https://i2.hdslb.com/bfs/archive/dbfb8ad600a546fee9bd5c8219c42f5e52b5b1df.jpg",
+      "duration": "1:35",
+      "description": "制作：微博@张元英中文首站\n翻译：樱桃\n时间轴&压制：李境界",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1xv411r7wx",
+      "title": "【圆首中字】201109 ENOZI Cam EP.77 张元英cut",
+      "date": "2020-11-14",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1xv411r7wx/",
+      "cover": "https://i0.hdslb.com/bfs/archive/62fb4859ccbf9ca723d1d807430eab454f030926.jpg",
+      "duration": "3:09",
+      "description": "制作：微博@张元英中文首站\n翻译：樱桃\n时间轴&压制：小叉",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1ap4y167rV",
+      "title": "【圆首中字】201102 ENOZI Cam EP.76 张元英cut",
+      "date": "2020-11-06",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ap4y167rV/",
+      "cover": "https://i0.hdslb.com/bfs/archive/5f59c93ceb82ce8db8192ab4e3d52eb49e24acf1.jpg",
+      "duration": "1:02",
+      "description": "制作：微博@张元英中文首站\n翻译：AD\n时间轴&压制：李境界",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1xK411G7g8",
       "title": "【张元英】Quiz上的Idol.E15.201031 张元英CUT",
       "date": "2020-11-02",
@@ -187476,6 +187915,63 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1cr4y1A7yW",
+      "title": "201031 OK Beauty油管VLOG元英CUT.中字",
+      "date": "2020-11-02",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1cr4y1A7yW/",
+      "cover": "https://i0.hdslb.com/bfs/archive/974715b040e6daa7a3a7b4e89ea17ea6f2ef7cb8.jpg",
+      "duration": "1:09",
+      "description": "制作：微博@张元英中文首站\n翻译：樱桃\n后期：奶瓶",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV175411V7CY",
+      "title": "【圆首中字】201026 ENOZI Cam EP.75 张元英cut",
+      "date": "2020-11-02",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV175411V7CY/",
+      "cover": "https://i2.hdslb.com/bfs/archive/6f0b2f8c7cfb3649084bf7726be7d70603d973d5.jpg",
+      "duration": "0:14",
+      "description": "制作：微博@张元英中文首站\n把自己比作“葡萄”的元英，详情https://b23.tv/BV1P54y1r7y2/p1",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV16Z4y1V7WX",
+      "title": "【圆首中字】201019 ENOZI Cam EP.74 张元英cut",
+      "date": "2020-11-02",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV16Z4y1V7WX/",
+      "cover": "https://i1.hdslb.com/bfs/archive/efc9035fc85bb41ceb8375cb526fce9f947ae50f.jpg",
+      "duration": "7:42",
+      "description": "制作：微博@张元英中文首站\n翻译：樱桃\n时间轴&压制：李境界\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1AD4y197vY",
       "title": "【来看C位的SWAN圆】东童神起 IZONE - 幻想童话",
       "date": "2020-10-29",
@@ -187490,6 +187986,139 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1KD4y197GC",
+      "title": "【十六站联合】201021 SHOWROOM日一专发售纪念见面会.中字",
+      "date": "2020-10-28",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1KD4y197GC/",
+      "cover": "https://i1.hdslb.com/bfs/archive/6f50a04dc2a9de030d41b108c977fc6b00a48522.jpg",
+      "duration": "46:10",
+      "description": "本中字由With12_IZONE中文首站 Macaron权恩妃个人应援站 樱绽_宮脇咲良个站 Fireflies_宮脇咲良个站 姜惠元中文首站 崔叡娜_Yenald字幕组 CYo_李彩演中文首站 金采源吧_ChaeWonBar 金采源中文首站 金珉周吧-MinJuBar 矢吹奈子中文首站 DiarioSecreto·本田仁美翻译站 曺柔理中文首站 PIKAJO_曺柔理发电站 安宥真吧_AnYuJinBar 张元英中文首站 联合制作。\n视频禁止二改二传，禁止商用。转发请注明出处并携带海报。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1P54y1r7y2",
+      "title": "【十六站联合】201017 KCON IZ*ONE全场中字（BREAKING LIVE+MEET&GREET+CONCERT）",
+      "date": "2020-10-23",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1P54y1r7y2/",
+      "cover": "https://i2.hdslb.com/bfs/archive/23fa65be558098dd1f45b773f236ae870f852e6f.jpg",
+      "duration": "1:18:27",
+      "description": "本中字由\nWith12_IZONE中文首站 Macaron权恩妃个人应援站 樱绽_宮脇咲良个站 Fireflies_宮脇咲良个站 姜惠元中文首站 崔叡娜_Yenald字幕组 CYo_李彩演中文首站 金采源吧_ChaeWonBar\n金采源中文首站 金珉周吧-MinJuBar 矢吹奈子中文首站 DiarioSecreto·本田仁美翻译站 曺柔理中文首站 PIKAJO_曺柔理发电站 安宥真吧_AnYuJinBar 张元英中文首站 联合制作。\n视频禁止二改二传，禁止商用。转发请注明出处并携带海报。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV16f4y1B7Ei",
+      "title": "【圆首中字】201012 ENOZI Cam EP.73 张元英cut",
+      "date": "2020-10-18",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV16f4y1B7Ei/",
+      "cover": "https://i1.hdslb.com/bfs/archive/192e3a4c6276d0e448c956ea619c874b2be6c5e9.jpg",
+      "duration": "5:14",
+      "description": "制作：微博@张元英中文首站\n翻译：樱桃\n时间轴：李境界\n特效&压制：CupX\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1mr4y1c7FT",
+      "title": "【圆首中字】201005 ENOZI Cam EP.72 张元英cut",
+      "date": "2020-10-17",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1mr4y1c7FT/",
+      "cover": "https://i2.hdslb.com/bfs/archive/a2a70d97cd69f3693d88fd7d1cfd0085863905ce.jpg",
+      "duration": "2:36",
+      "description": "制作：微博@张元英中文首站\n翻译：樱桃\n时间轴：李境界\n特效&压制：小叉\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1sy4y1C73d",
+      "title": "【三站联合】201010 VOGUE KOREA拍摄花絮 张元英&金珉周 漂亮的孩子包包里有什么 -MYVOGUE 中字",
+      "date": "2020-10-11",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1sy4y1C73d/",
+      "cover": "https://i0.hdslb.com/bfs/archive/7330e0b2f5594f7caee7afd724d6774c06902070.jpg",
+      "duration": "15:20",
+      "description": "",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Tz4y1o7cc",
+      "title": "【七站联合】201004 vlive直播中字 张元英CUT",
+      "date": "2020-10-11",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Tz4y1o7cc/",
+      "cover": "https://i1.hdslb.com/bfs/archive/431931458160378df853046af3e9c2767c0b3182.jpg",
+      "duration": "12:24",
+      "description": "本中字由\n@With12_IZONE中文首站\n@Macaron权恩妃个人应援站\n@姜惠元中文首站\n@金采源中文首站\n@金采源吧_ChaeWonBar\n@金珉周吧-MinJuBar\n@张元英中文首站 联合制作。\n视频禁止二改二传，禁止商用。转载请注明出处并携带海报。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1YK4y1h72Z",
+      "title": "【圆首中字】200928 ENOZI Cam EP.71 张元英cut",
+      "date": "2020-10-09",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1YK4y1h72Z/",
+      "cover": "https://i2.hdslb.com/bfs/archive/a129778f06720c8ca81c2b9ae2bc4b7b886aafda.jpg",
+      "duration": "7:17",
+      "description": "制作：微博@张元英中文首站\n翻译：外援\n打轴：李境界\n特效&压制：小叉\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -187533,6 +188162,44 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1Nk4y117UK",
+      "title": "【圆首中字】200921 ENOZI Cam EP.70 张元英cut_精效中字",
+      "date": "2020-09-23",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Nk4y117UK/",
+      "cover": "https://i2.hdslb.com/bfs/archive/0cf0032401f9e284d20bd521f559058de5470650.jpg",
+      "duration": "1:10",
+      "description": "制作：微博@张元英中文首站\n翻译：AD\n时间轴：李境界\n压制：小粉刷\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV17t4y1q7vQ",
+      "title": "【圆首中字】200914 ENOZI Cam EP.69 张元英cut",
+      "date": "2020-09-19",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV17t4y1q7vQ/",
+      "cover": "https://i2.hdslb.com/bfs/archive/25a7ce3b497eb0c52d1779016c953d431e4ea9d9.jpg",
+      "duration": "0:50",
+      "description": "制作：微博@张元英中文首站\n翻译：AD\n时间轴：李境界\n压制：小粉刷\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1Ek4y117G1",
       "title": "【张元英】IZONE JAPAN 1st ALBUM [Twelve] - Beware MV 预告 张元英CUT",
       "date": "2020-09-18",
@@ -187547,6 +188214,158 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1u54y1m7Gm",
+      "title": "【圆首中字】200907 ENOZI Cam EP.68 张元英cut",
+      "date": "2020-09-12",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1u54y1m7Gm/",
+      "cover": "https://i2.hdslb.com/bfs/archive/1fefc5e4913e000ec6bdd3909b315d51038bbf3c.jpg",
+      "duration": "8:46",
+      "description": "制作：微博@张元英中文首站\n翻译：CupX\n时间轴：小叉\n压制：小粉刷\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1wt4y1S7nz",
+      "title": "【圆首中字】200831 ENOZI Cam EP.67 张元英cut_精效中字",
+      "date": "2020-08-31",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1wt4y1S7nz/",
+      "cover": "https://i1.hdslb.com/bfs/archive/fb73e4a55bc5509e9a097ba3e4ca1b499fb0b320.jpg",
+      "duration": "4:25",
+      "description": "制作：微博@张元英中文首站\n所有：CupX\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1zz4y1f7uL",
+      "title": "【圆首中字】200824 ENOZI Cam EP.66 张元英cut_精效中字",
+      "date": "2020-08-27",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1zz4y1f7uL/",
+      "cover": "https://i2.hdslb.com/bfs/archive/5905638f137ac03f2239e9632cd265eec02729e3.jpg",
+      "duration": "2:15",
+      "description": "制作：微博@张元英中文首站\n翻译：CupX\n时间轴：李境界\n特效/压制：CupX\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1AK411M7zS",
+      "title": "【圆首中字】200820 日本官咖更新#最近感到吃惊的事情(划掉)最近吃的好吃的东西",
+      "date": "2020-08-22",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1AK411M7zS/",
+      "cover": "https://i1.hdslb.com/bfs/archive/621dd393951f5c0ce47aff77afd33e37813e1ee8.jpg",
+      "duration": "4:42",
+      "description": "制作：微博@张元英中文首站\n翻译：Hakurin\n打轴/压制：soyou\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV12C4y1t7aj",
+      "title": "【圆首中字】200817 ENOZI Cam EP.65 张元英cut_精效中字",
+      "date": "2020-08-21",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV12C4y1t7aj/",
+      "cover": "https://i0.hdslb.com/bfs/archive/07aeb6aeb1b9f9cb3b027e92330902217b2981c7.jpg",
+      "duration": "4:37",
+      "description": "制作：微博@张元英中文首站\n翻译：Avenoir\n打轴/压制：CupX\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1dK4y1Y7DL",
+      "title": "【圆首中字】200813 VLIVE直播 元英的深夜烦恼相谈所",
+      "date": "2020-08-17",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1dK4y1Y7DL/",
+      "cover": "https://i0.hdslb.com/bfs/archive/84df9bb599b240e193a8ae9526d4fd80f7112688.jpg",
+      "duration": "51:19",
+      "description": "制作：微博@张元英中文首站\n片源：奶瓶 \n友情翻译：\n被抓来肝直播后更想炸洋芋多几个韩翻妈妈的fmj \n苦等韩翻圆爸圆妈的PU \n时间轴：\n李境界 \nsoyou \n想要韩翻和时间轴加入的小粉刷 \n合轴压制：小粉刷\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1XV411z71J",
+      "title": "【圆首中字】200810 ENOZI Cam EP.64 张元英cut",
+      "date": "2020-08-13",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1XV411z71J/",
+      "cover": "https://i2.hdslb.com/bfs/archive/3ea9de90e8f47f80076e0a524a315477cda2e5b6.jpg",
+      "duration": "1:59",
+      "description": "制作：微博@张元英中文首站\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1nK4y1v7dK",
+      "title": "【圆首中字】200727 ENOZI Cam EP.62 张元英cut",
+      "date": "2020-07-30",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1nK4y1v7dK/",
+      "cover": "https://i2.hdslb.com/bfs/archive/30ab9e151d4efb20abae828e15a6ba6f6232ef4d.jpg",
+      "duration": "5:02",
+      "description": "制作：微博@张元英中文首站\n翻译：饼干\n轴压：小叉\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -187571,6 +188390,63 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1fz4y1D7S5",
+      "title": "【十五站联合】200711 IZONE 幻想日记 日本线上SHOWCASE 完整版中字",
+      "date": "2020-07-24",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1fz4y1D7S5/",
+      "cover": "https://i1.hdslb.com/bfs/archive/282f7f4103e5e8c4dacbb7481aa3994c7738ee6b.jpg",
+      "duration": "1:30:21",
+      "description": "本视频中文字幕由 @张元英中文首站 @樱绽_宮脇咲良个站 @Fireflies_宮脇咲良个站 @曺柔理中文首站 @PIKAJO_曺柔理发电站 @崔叡娜_Yenald字幕组 @安宥真幼犬手帐字幕组 @矢吹奈子中文首站 @姜惠元中文首站  @Macaron权恩妃个人应援站 @DiarioSecreto·本田仁美翻译站 @金采源中文首站 @金采源吧_ChaeWonBar @金珉周吧-MinJuBar @CYo_李彩演中文首站 联合制作",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1K54y1B7cv",
+      "title": "【圆首中字】200720 ENOZI Cam EP.61 张元英cut",
+      "date": "2020-07-23",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1K54y1B7cv/",
+      "cover": "https://i0.hdslb.com/bfs/archive/adf61be3d22c2242389119322eb438582d967ff0.jpg",
+      "duration": "4:51",
+      "description": "制作：微博@张元英中文首站\n打轴：李境界\n压制：CupX\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Lk4y1B7gY",
+      "title": "【圆首中字】200713 ENOZI Cam EP.60 张元英cut",
+      "date": "2020-07-13",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Lk4y1B7gY/",
+      "cover": "https://i0.hdslb.com/bfs/archive/157a92bf4016d5012403a72bd9dd3fb7a6f46764.jpg",
+      "duration": "0:56",
+      "description": "制作：微博@张元英中文首站\n剪辑：发布中字也不忘招新的瓶子\n翻译/打轴：药药\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1JK411H7Ng",
       "title": "【张元英】Dispatch [DICON]“无论何时 Pretty so Sweety” (IZ*ONE) 张元英CUT",
       "date": "2020-07-13",
@@ -187590,6 +188466,82 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1ui4y137za",
+      "title": "【十站联合】200704 IZ*ONE VLive直播中字-张元英cut",
+      "date": "2020-07-12",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1ui4y137za/",
+      "cover": "https://i2.hdslb.com/bfs/archive/78e696f475871d3f327bb7aa7dafaa1725846a60.jpg",
+      "duration": "41:43",
+      "description": "本中字由@With12_IZONE中文首站 @张元英中文首站 @樱绽_宮脇咲良个站 @Fireflies_宮脇咲良个站 @曺柔理中文首站 @PIKAJO_曺柔理发电站 @矢吹奈子中文首站 @姜惠元中文首站 @DiarioSecreto·本田仁美翻译站 @CYo_李彩演中文首站 联合制作。视频禁止二改二传，禁止商用。转载请注明出处并携带海报。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1jk4y1B76U",
+      "title": "【十六站联合】默契房中字 EP1+EP2",
+      "date": "2020-07-12",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1jk4y1B76U/",
+      "cover": "https://i1.hdslb.com/bfs/archive/06c52cd396e072c340eff15cac556b43fd3ec9bd.jpg",
+      "duration": "53:17",
+      "description": "本中字由@With12_IZONE中文首站 @张元英中文首站 @Fireflies_宮脇咲良个站 @樱绽_宮脇咲良个站 @曺柔理中文首站 @PIKAJO_曺柔理发电站 @崔叡娜_Yenald字幕组 @安宥真幼犬手帐字幕组 @矢吹奈子中文首站 @Macaron权恩妃个人应援站  @姜惠元中文首站 @DiarioSecreto·本田仁美翻译博 @金采源吧_ChaeWonBar @金采源中文首站 @金珉周吧-MinJuBar @CYo_李彩演中文首站 联合制作。视频禁止二改二传，禁止商用。转载请注明出",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Hk4y1B7Lj",
+      "title": "【十五站联合】200622 AU 5G Special Event with IZ*ONE.中字",
+      "date": "2020-07-11",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Hk4y1B7Lj/",
+      "cover": "https://i1.hdslb.com/bfs/archive/ac3c372f8ee85e14d9cb1ae26d2156bc11e8bc1e.jpg",
+      "duration": "1:06:38",
+      "description": "本中字由@张元英中文首站 @樱绽_宮脇咲良个站 @Fireflies_宮脇咲良个站 @曺柔理中文首站 @PIKAJO_曺柔理发电站 @崔叡娜_Yenald字幕组 @安宥真幼犬手帐字幕组 @矢吹奈子中文首站 @Macaron权恩妃个人应援站 @姜惠元中文首站 @DiarioSecreto·本田仁美翻译站 @金采源吧_ChaeWonBar @金采源中文首站 @金珉周吧-MinJuBar @CYo_李彩演中文首站 联合制作。 视频禁止二改二传，禁止商用。转载请注明出处并携带海报。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV19t4y197ur",
+      "title": "【圆首中字】200706 ENOZI Cam EP.59 张元英cut",
+      "date": "2020-07-08",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV19t4y197ur/",
+      "cover": "https://i0.hdslb.com/bfs/archive/956bab7236b4cfee585829590423c53317abb34b.jpg",
+      "duration": "3:26",
+      "description": "制作：微博@张元英中文首站\n剪辑：兼职当剪刀手的微管阔落\n翻译：因缺韩翻而想罢工的协调\n打轴：招打轴压制急在线等小叉\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1eK4y1s7o3",
       "title": "【张元英】[DICON] look at my iZ 相关视频合集 (更新至11P-含幕后花絮)",
       "date": "2020-07-07",
@@ -187604,6 +188556,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Cv411i7dm",
+      "title": "【圆首中字】200629 ENOZI Cam EP.58 张元英cut",
+      "date": "2020-07-06",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Cv411i7dm/",
+      "cover": "https://i1.hdslb.com/bfs/archive/9a5e83cca50e5fd4787e76f7134a6d046d5587c3.jpg",
+      "duration": "2:34",
+      "description": "制作：微博@张元英中文首站\n翻译：急招韩翻/打轴\n打轴/特效/压制：李境界/AD\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -187642,6 +188613,63 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1JA411i71H",
+      "title": "【张元英focus】 200623《幻想童话(Secret Story of the Swan)》舞蹈练习室 个人直拍",
+      "date": "2020-06-24",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1JA411i71H/",
+      "cover": "https://i2.hdslb.com/bfs/archive/20137283c8a12c58b1f162f69a992a2dab047b15.jpg",
+      "duration": "3:20",
+      "description": "制作：苒苒\n禁二传二改",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Hg4y1v7WR",
+      "title": "【十六站联合】200615.Twitter Blueroom LIVE Q&A with IZONE.中字",
+      "date": "2020-06-24",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Hg4y1v7WR/",
+      "cover": "https://i1.hdslb.com/bfs/archive/67daaaed27353509cb9c0c73a084190955bc95ec.jpg",
+      "duration": "1:09:17",
+      "description": "本中字由@With12_IZONE中文首站 @张元英中文首站 @Fireflies_宮脇咲良个站 @樱绽_宮脇咲良个站 @曺柔理中文首站 @PIKAJO_曺柔理发电站 @崔叡娜_Yenald字幕组 @安宥真幼犬手帐字幕组 @矢吹奈子中文首站 @Macaron权恩妃个人应援站 @姜惠元中文首站 @DiarioSecreto·本田仁美翻译站 @金采源吧_ChaeWonBar @金采源中文首站 @金珉周吧-MinJuBar @CYo_李彩演中文首站 联合制作。视频禁止二改二传，禁止商用。转载请注明出处",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1hV411k7K7",
+      "title": "【圆首中字】200622 ENOZI Cam EP.57 张元英cut",
+      "date": "2020-06-22",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1hV411k7K7/",
+      "cover": "https://i0.hdslb.com/bfs/archive/ad90892cb2f10e325bdcb40332c81a5c694ce172.jpg",
+      "duration": "0:26",
+      "description": "制作：微博@张元英中文首站\n所有：苒苒\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -187704,6 +188732,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1XK4y1x7EH",
+      "title": "IZ*ONE《幻想日记》张元英4K直拍合集(更新至P24)",
+      "date": "2020-06-20",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1XK4y1x7EH/",
+      "cover": "https://i1.hdslb.com/bfs/archive/cf91e4b0ba92e22f74edcc02d2ee928c510d601d.jpg",
+      "duration": "1:27:07",
+      "description": "-",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1HA411i7y7",
       "title": "【张元英】Pretty 张元英官方直拍合集 (含团体直拍)(共9P-已更至200624 Show Champion Pretty Rehearsal)",
       "date": "2020-06-20",
@@ -187742,6 +188789,25 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV17K4y147si",
+      "title": "【圆首中字】200619 GQKorea - 和IZ*ONE张元英一起的TMI采访",
+      "date": "2020-06-20",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV17K4y147si/",
+      "cover": "https://i1.hdslb.com/bfs/archive/074e851bf4081c98583bd55f9c557bffce83426f.jpg",
+      "duration": "4:39",
+      "description": "-",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1dK411p7ET",
       "title": "【张元英】IZ*ONE COMEBACK SHOW: ONEIRIC DIARY 张元英官方直拍合集 (含团体直拍)(共9P)",
       "date": "2020-06-19",
@@ -187775,6 +188841,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Dz411i7xd",
+      "title": "【十六站联合】[V LIVE] 200614 IZONE X LieV 睡衣躺播.中字",
+      "date": "2020-06-17",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Dz411i7xd/",
+      "cover": "https://i2.hdslb.com/bfs/archive/e3544e721abd31930165b1579ce60ac71a158fcc.jpg",
+      "duration": "1:06:17",
+      "description": "本中字由@With12_IZONE中文首站 @张元英中文首站 @Fireflies_宮脇咲良个站 @樱绽_宮脇咲良个站 @曺柔理中文首站 @PIKAJO_曺柔理发电站 @崔叡娜_Yenald字幕组 @安宥真幼犬手帐字幕组 @矢吹奈子中文首站 @Macaron权恩妃个人应援站  @姜惠元中文首站 @DiarioSecreto·本田仁美翻译博 @金采源吧_ChaeWonBar @金采源中文首站 @金珉周吧-MinJuBar @CYo_李彩演中文首站联合制作。视频禁止二改二传，禁止商用。转载请注明出处",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
@@ -187913,6 +188998,44 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1VK411s7pC",
+      "title": "【联合中字】 IZ*ONE Eat-ing Trip 中字合集(全10集)",
+      "date": "2020-05-29",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1VK411s7pC/",
+      "cover": "https://i0.hdslb.com/bfs/archive/353d9ad05731947226bd762716bb17cf51c90a5a.jpg",
+      "duration": "2:44:15",
+      "description": "本中字由@With12_IZONE中文首站 @张元英中文首站 @樱绽_宮脇咲良个站 @Fireflies_宮脇咲良个站 @曺柔理中文首站 @PIKAJO_曺柔理发电站 @崔叡娜_Yenald字幕组 @安宥真幼犬手帐字幕组 @矢吹奈子中文首站 @Macaron权恩妃个人应援站 @姜惠元中文首站 @DiarioSecreto·本田仁美翻译博 @金采源吧_ChaeWonBar @金采源中文首站 @金珉周吧-MinJuBar @CYo_李彩演中文首站 联合制作。\n视频禁止二改二传禁止商用。转载请注明出处",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1xK4y1t7YM",
+      "title": "【圆首中字】200527 美丽佳人vlog 张元英cut",
+      "date": "2020-05-28",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1xK4y1t7YM/",
+      "cover": "https://i0.hdslb.com/bfs/archive/d3f5b727552a56c4aafc5c0dad8c388571f8ea6c.jpg",
+      "duration": "1:43",
+      "description": "制作：微博@张元英中文首站\n片源 剪辑：奶瓶\n其他：苒苒\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1Vk4y1r7bM",
       "title": "【张元英】FIESTA(BLOOM*IZ)时期 张元英官方直拍合集 (含团体直拍)(共60P)",
       "date": "2020-05-26",
@@ -187946,6 +189069,82 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "17379944",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1bK4y187pQ",
+      "title": "【圆首中字】200518 ENOZI Cam EP.55  张元英cut",
+      "date": "2020-05-18",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1bK4y187pQ/",
+      "cover": "https://i1.hdslb.com/bfs/archive/ec160d725e11763995c71aea8c9f8802a9fd01bd.jpg",
+      "duration": "4:47",
+      "description": "制作：微博@张元英中文首站\n所有：苒苒\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1hf4y1U7oe",
+      "title": "【圆首中字】200511 ENOZI Cam EP.54 张元英cut",
+      "date": "2020-05-16",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1hf4y1U7oe/",
+      "cover": "https://i0.hdslb.com/bfs/archive/4d9e6ba71850a5e1223e1f9a96bc8c9959e51cd8.jpg",
+      "duration": "4:27",
+      "description": "制作：微博@张元英中文首站\n剪辑：肉鸡\n后期：苒苒\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Ge411W7TX",
+      "title": "【十一站联合】200508 ARCADE 第二季 EP.02 Wish List_1",
+      "date": "2020-05-14",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV1Ge411W7TX/",
+      "cover": "https://i1.hdslb.com/bfs/archive/9c429e0ce032640fbb9c0d2400bc7acc583f726e.jpg",
+      "duration": "27:41",
+      "description": "本中字由@张元英中文首站 @Fireflies_宮脇咲良个站 @曺柔理中文首站 @安宥真幼犬手帐字幕组 @矢吹奈子中文首站 @Macaron权恩妃个人应援站 @姜惠元中文首站 @金采源吧_ChaeWonBar @金采源中文首站 @金珉周吧-MinJuBar @樱绽_宮脇咲良个站 联合制作。\n视频禁止二改二传及商用，转载请注明出处并携带海报。",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV13T4y137D2",
+      "title": "【圆首中字】200427 ENOZI Cam + 张元英cut",
+      "date": "2020-04-29",
+      "publisher": "张元英_ForeverYoung",
+      "source": "https://www.bilibili.com/video/BV13T4y137D2/",
+      "cover": "https://i2.hdslb.com/bfs/archive/61bf6e1f67e2dd0a3fd88a32c0bb9563c61a2958.jpg",
+      "duration": "4:50",
+      "description": "制作：微博@张元英中文首站\n剪辑：Yoko\n翻译：Avenoir\n后期：CupX\n禁二改二传",
+      "sources": [
+        "15774483"
+      ],
+      "provenance": [
+        {
+          "uid": "15774483",
           "kind": "upload"
         }
       ]
