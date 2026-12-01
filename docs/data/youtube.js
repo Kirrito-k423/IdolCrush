@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-01T12:22:36+08:00",
+  "updatedAt": "2026-12-01T22:05:51+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-01T12:22:27+08:00",
+      "checkedAt": "2026-12-01T22:05:43+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T12:22:28+08:00",
+      "lastSuccessAt": "2026-12-01T22:05:43+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-01T12:22:28+08:00",
+      "checkedAt": "2026-12-01T22:05:44+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T12:22:29+08:00",
+      "lastSuccessAt": "2026-12-01T22:05:44+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-01T12:22:30+08:00",
+      "checkedAt": "2026-12-01T22:05:45+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T12:22:30+08:00",
+      "lastSuccessAt": "2026-12-01T22:05:45+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-01T12:22:31+08:00",
+      "checkedAt": "2026-12-01T22:05:46+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T12:22:31+08:00",
+      "lastSuccessAt": "2026-12-01T22:05:46+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-01T12:22:31+08:00",
+      "checkedAt": "2026-12-01T22:05:47+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T12:22:32+08:00",
+      "lastSuccessAt": "2026-12-01T22:05:47+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-01T12:22:32+08:00",
+      "checkedAt": "2026-12-01T22:05:48+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T12:22:32+08:00",
+      "lastSuccessAt": "2026-12-01T22:05:48+08:00",
       "recentCount": 12
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-01T12:22:33+08:00",
+      "checkedAt": "2026-12-01T22:05:49+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T12:22:33+08:00",
+      "lastSuccessAt": "2026-12-01T22:05:49+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-01T12:22:34+08:00",
+      "checkedAt": "2026-12-01T22:05:50+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T12:22:35+08:00",
+      "lastSuccessAt": "2026-12-01T22:05:50+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,102 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-01T12:22:36+08:00",
+      "checkedAt": "2026-12-01T22:05:51+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T12:22:36+08:00",
+      "lastSuccessAt": "2026-12-01T22:05:51+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "wvYkwsJSrXI",
+      "title": "just a little emo #Hearts2Hearts #하츠투하츠 #H2H #STELLA #YE_ON",
+      "date": "2026-12-01",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=wvYkwsJSrXI",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "o6ozXTTCowU",
+      "title": "지금으로부터 한 달 전, 컴백을 앞둔 리센느는 꽉찬 스케쥴로 인해 쉴틈이 없어졌고, 이후 촬영이 힘들다고 들은 피디는 한 달 후에 올라갈 영상을 미리 촬영하게 되는데…",
+      "date": "2026-12-01",
+      "publisher": "WONI 个人频道 · YouTube",
+      "source": "https://www.youtube.com/watch?v=o6ozXTTCowU",
+      "description": "솔파스튜디오 제작\nⓒ2026. Solfa Studio All rights reserved.\n\n💗리마인분들을 위한 특별한 할인 링크💗\nhttps://bit.ly/4f1M19k\n\n편안한 잠자리에 주름 관리까지 야무지게!\n오늘 밤은 꿀잠 야호~!💤\n\n#모니브 #모니브제로지베개 #모니브베개 #경추베개 #옆잠베개\n\n장소 협조 : 안토리조트",
+      "sources": [
+        "yt:UCWpY0eSJtyO-qNAPbKFRSSg"
+      ],
+      "category": "solo"
+    },
+    {
+      "youtube": "Z6LiUGdIXTo",
+      "title": "#체포하겠어 🚨 with @xg_official  #CHISA #You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-12-01",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=Z6LiUGdIXTo",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "Y8IQx19USKA",
+      "title": "[ITZY?ITZY!] EP 278 | Ryujin Harper’s BAZAAR X New Balance photoshoot",
+      "date": "2026-12-01",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=Y8IQx19USKA",
+      "description": "[ITZY?ITZY!] EP 278 | Ryujin Harper’s BAZAAR X New Balance photoshoot\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY #RYUJIN \n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "WlR6Huc4pVM",
+      "title": "5years with our girls 💜 #IVE #아이브 #HappyIVEday #IVE_5th_Anniversary #오래도록_반짝일_우리여섯 🎇 #Shorts",
+      "date": "2026-12-01",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=WlR6Huc4pVM",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "TrcNun9l8jQ",
+      "title": "도대체 어떻게 그래?",
+      "date": "2026-12-01",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=TrcNun9l8jQ",
+      "description": "도대체 어떻게 그래?\n\n#MEOVV #미야오 #SOOIN #수인\n#THEBLACKLABEL",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "HRbbbcGicQM",
+      "title": "💜 𝗜𝗩𝗘 𝗗𝗘𝗕𝗨𝗧 𝟱𝗧𝗛 𝗔𝗡𝗡𝗜𝗩𝗘𝗥𝗦𝗔𝗥𝗬 💜",
+      "date": "2026-12-01",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=HRbbbcGicQM",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "1q7Z_Y1x8hs",
+      "title": "😉🫦",
+      "date": "2026-12-01",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=1q7Z_Y1x8hs",
+      "description": "#MAY #메이 #メイ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
     {
       "youtube": "vI6J-m8rh00",
       "title": "👆👇👉👈",
@@ -301,7 +390,7 @@ window.IC_YOUTUBE = {
       "date": "2026-11-29",
       "publisher": "ILLIT · YouTube",
       "source": "https://www.youtube.com/watch?v=sylzcnRs8-8",
-      "description": "#ILLIT #아일릿 \n\n한국어 자막은 나중에 제공될 예정입니다. 양해 부탁 드립니다.\nEnglish subtitle will be provided later. We ask for your generous understanding.\n日本語の字幕は後日サポートされる予定です。あらかじめご了承ください。\n中文字幕待日后添加。望大家谅解。\nEstarán disponibles más adelante los subtítulos en español.\nTakarir Indonesia akan tersedia segera. Terima kasih atas pengertian dan kesabaran Anda.\nซับไตเติลภาษาไทยจะถูกเพิ่มเข้ามาในภายหลัง\n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "description": "#ILLIT #아일릿 \n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
       "sources": [
         "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
       ]
