@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-11-30T23:17:01+08:00",
+  "updatedAt": "2026-12-01T12:20:30+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-30T23:16:53+08:00",
+      "checkedAt": "2026-12-01T12:20:22+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:16:53+08:00",
+      "lastSuccessAt": "2026-12-01T12:20:22+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-30T23:16:54+08:00",
+      "checkedAt": "2026-12-01T12:20:23+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:16:54+08:00",
+      "lastSuccessAt": "2026-12-01T12:20:23+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-30T23:16:55+08:00",
+      "checkedAt": "2026-12-01T12:20:24+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:16:55+08:00",
+      "lastSuccessAt": "2026-12-01T12:20:24+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-30T23:16:56+08:00",
+      "checkedAt": "2026-12-01T12:20:25+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:16:56+08:00",
+      "lastSuccessAt": "2026-12-01T12:20:25+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-30T23:16:56+08:00",
+      "checkedAt": "2026-12-01T12:20:26+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:16:57+08:00",
+      "lastSuccessAt": "2026-12-01T12:20:26+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-30T23:16:58+08:00",
+      "checkedAt": "2026-12-01T12:20:27+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:16:58+08:00",
+      "lastSuccessAt": "2026-12-01T12:20:27+08:00",
       "recentCount": 12
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-30T23:16:59+08:00",
+      "checkedAt": "2026-12-01T12:20:28+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:16:59+08:00",
+      "lastSuccessAt": "2026-12-01T12:20:28+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-11-30T23:17:00+08:00",
+      "checkedAt": "2026-12-01T12:20:29+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:17:00+08:00",
+      "lastSuccessAt": "2026-12-01T12:20:29+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-11-30T23:17:01+08:00",
+      "checkedAt": "2026-12-01T12:20:29+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:17:01+08:00",
+      "lastSuccessAt": "2026-12-01T12:20:30+08:00",
       "recentCount": 15
     }
   ],
@@ -605,11 +605,11 @@ window.IC_YOUTUBE = {
     },
     {
       "youtube": "fyNdVZU-CWk",
-      "title": "GO HARD with @issue_is_coming #RINO 💫✨",
+      "title": "GO HARD with #RINO 💫✨",
       "date": "2026-11-26",
       "publisher": "MEOVV · YouTube",
       "source": "https://www.youtube.com/watch?v=fyNdVZU-CWk",
-      "description": "GO HARD with @issue_is_coming #RINO 💫✨\n\n#MEOVV #ISSUE\n#ANNA  #안나 \n#GOHARD #MEOVV_GOHARD",
+      "description": "GO HARD with #RINO 💫✨\n\n#MEOVV #ISSUE\n#ANNA  #안나 \n#GOHARD #MEOVV_GOHARD",
       "sources": [
         "yt:UCowiwt93gqGlNG4k5VDxO-w"
       ]
@@ -1463,11 +1463,11 @@ window.IC_YOUTUBE = {
     },
     {
       "youtube": "GUipriNczq8",
-      "title": "GO HARD with @nonawav #Christy & #Shaz 🌸🌻",
+      "title": "GO HARD with #Christy & #Shaz 🌸🌻",
       "date": "2026-11-22",
       "publisher": "MEOVV · YouTube",
       "source": "https://www.youtube.com/watch?v=GUipriNczq8",
-      "description": "GO HARD with @nonawav #Christy & #Shaz 🌸🌻\n\n#MEOVV #미야오\n#SOOIN #수인 #NARIN #나린 \n#GOHARD #MEOVV_GOHARD",
+      "description": "GO HARD with #Christy & #Shaz 🌸🌻\n\n#MEOVV #미야오\n#SOOIN #수인 #NARIN #나린 \n#GOHARD #MEOVV_GOHARD",
       "sources": [
         "yt:UCowiwt93gqGlNG4k5VDxO-w"
       ]
