@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-12-01T12:22:15+08:00",
+  "updatedAt": "2026-12-01T12:23:47+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -7,8 +7,8 @@ window.IC_BILIBILI = {
       "url": "https://space.bilibili.com/3546824314980440/dynamic",
       "artists": [],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-01T12:20:28+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-01T12:23:44+08:00",
       "uploads": {
         "status": "ok",
         "checkedAt": "2026-12-01T12:20:21+08:00",
@@ -55,15 +55,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-01T12:20:23+08:00",
-        "lastSuccessAt": "2026-11-30T22:06:09+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-01T12:23:42+08:00",
+        "lastSuccessAt": "2026-12-01T12:23:44+08:00",
         "headId": "1276487907051307012",
         "historyOffset": "1185539869966860290",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -610,8 +609,8 @@ window.IC_BILIBILI = {
         "yuna"
       ],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-01T12:22:14+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-01T12:23:47+08:00",
       "uploads": {
         "status": "ok",
         "checkedAt": "2026-12-01T12:22:06+08:00",
@@ -658,15 +657,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-01T12:22:08+08:00",
-        "lastSuccessAt": "2026-11-30T22:08:08+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-01T12:23:44+08:00",
+        "lastSuccessAt": "2026-12-01T12:23:47+08:00",
         "headId": "1275328858577436696",
         "historyOffset": "1136216456991604770",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
