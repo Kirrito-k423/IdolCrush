@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-12-01T22:07:48+08:00",
+  "updatedAt": "2026-12-01T22:09:08+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -72,8 +72,8 @@ window.IC_BILIBILI = {
       "url": "https://space.bilibili.com/15774483/dynamic",
       "artists": [],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-01T22:06:05+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-01T22:09:05+08:00",
       "uploads": {
         "status": "ok",
         "checkedAt": "2026-12-01T22:05:51+08:00",
@@ -120,15 +120,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-01T22:05:59+08:00",
-        "lastSuccessAt": "2026-12-01T12:20:46+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-01T22:09:05+08:00",
+        "lastSuccessAt": "2026-12-01T22:09:05+08:00",
         "headId": "1276721458736791574",
         "historyOffset": "1138759399731363848",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -270,8 +269,8 @@ window.IC_BILIBILI = {
       "url": "https://space.bilibili.com/83749720/dynamic",
       "artists": [],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-01T22:06:42+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-01T22:09:08+08:00",
       "uploads": {
         "status": "ok",
         "checkedAt": "2026-12-01T22:06:29+08:00",
@@ -319,15 +318,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-01T22:06:36+08:00",
-        "lastSuccessAt": "2026-12-01T12:21:23+08:00",
-        "headId": "1275809521239851044",
+        "status": "ok",
+        "checkedAt": "2026-12-01T22:09:05+08:00",
+        "lastSuccessAt": "2026-12-01T22:09:08+08:00",
+        "headId": "1276824434871631877",
         "historyOffset": "1140418605723156480",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -736,6 +734,11 @@ window.IC_BILIBILI = {
         {
           "uid": "83749720",
           "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1276824434871631877"
         }
       ]
     },
