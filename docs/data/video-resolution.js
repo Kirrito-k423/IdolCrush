@@ -44959,7 +44959,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 205
         }
       ],
-      "checkedAt": "2026-11-25T12:24:56+08:00"
+      "checkedAt": "2026-12-02T22:07:12+08:00"
     },
     "BV1oU1DBDEwH": {
       "width": 1920,
@@ -45190,7 +45190,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 696
         }
       ],
-      "checkedAt": "2026-11-25T12:24:56+08:00"
+      "checkedAt": "2026-12-02T22:07:12+08:00"
     },
     "BV1FcydBKELJ": {
       "width": 3840,
@@ -45498,7 +45498,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 93
         }
       ],
-      "checkedAt": "2026-11-25T12:24:57+08:00"
+      "checkedAt": "2026-12-02T22:07:13+08:00"
     },
     "BV1RAyQB7EvU": {
       "width": 3840,
@@ -45834,7 +45834,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 86
         }
       ],
-      "checkedAt": "2026-11-25T12:24:58+08:00"
+      "checkedAt": "2026-12-02T22:07:14+08:00"
     },
     "BV1F9yDBsEic": {
       "width": 2160,
@@ -45876,7 +45876,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 276
         }
       ],
-      "checkedAt": "2026-11-25T12:24:59+08:00"
+      "checkedAt": "2026-12-02T22:07:14+08:00"
     },
     "BV1HJyeBCEpv": {
       "width": 1080,
@@ -355819,11 +355819,11 @@ window.IC_VIDEO_RESOLUTIONS = {
     }
   },
   "failures": {},
-  "updatedAt": "2026-12-02T20:12:50+08:00",
+  "updatedAt": "2026-12-02T22:07:16+08:00",
   "status": {
-    "checkedAt": "2026-12-02T20:12:37+08:00",
-    "attempted": 200,
-    "succeeded": 200,
+    "checkedAt": "2026-12-02T22:07:14+08:00",
+    "attempted": 5,
+    "succeeded": 5,
     "blocked": false,
     "known": 9465,
     "total": 9465
@@ -358080,14 +358080,20 @@ window.IC_VIDEO_RESOLUTIONS = {
       "checkedAt": "2026-12-02T20:12:49+08:00",
       "retryAfter": "2026-12-09T20:12:49+08:00",
       "error": "视频标识不匹配"
+    },
+    "VCqqSc14b9A": {
+      "attempts": 1,
+      "checkedAt": "2026-12-02T22:07:15+08:00",
+      "retryAfter": "2026-12-09T22:07:15+08:00",
+      "error": "视频标识不匹配"
     }
   },
   "youtubeStatus": {
-    "checkedAt": "2026-12-02T20:12:50+08:00",
-    "attempted": 9,
+    "checkedAt": "2026-12-02T22:07:16+08:00",
+    "attempted": 1,
     "succeeded": 0,
     "blocked": false,
     "known": 366,
-    "total": 375
+    "total": 376
   }
 };
