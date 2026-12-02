@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-02T12:19:41+08:00",
+  "updatedAt": "2026-12-02T20:07:47+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-02T12:19:33+08:00",
+      "checkedAt": "2026-12-02T20:07:39+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T12:19:33+08:00",
+      "lastSuccessAt": "2026-12-02T20:07:39+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-02T12:19:34+08:00",
+      "checkedAt": "2026-12-02T20:07:40+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T12:19:34+08:00",
+      "lastSuccessAt": "2026-12-02T20:07:40+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-02T12:19:34+08:00",
+      "checkedAt": "2026-12-02T20:07:41+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T12:19:35+08:00",
+      "lastSuccessAt": "2026-12-02T20:07:41+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-02T12:19:35+08:00",
+      "checkedAt": "2026-12-02T20:07:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T12:19:36+08:00",
+      "lastSuccessAt": "2026-12-02T20:07:42+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-02T12:19:36+08:00",
+      "checkedAt": "2026-12-02T20:07:43+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T12:19:37+08:00",
+      "lastSuccessAt": "2026-12-02T20:07:43+08:00",
       "recentCount": 15
     },
     {
@@ -81,10 +81,10 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-02T12:19:37+08:00",
+      "checkedAt": "2026-12-02T20:07:44+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T12:19:38+08:00",
-      "recentCount": 12
+      "lastSuccessAt": "2026-12-02T20:07:44+08:00",
+      "recentCount": 13
     },
     {
       "uid": "yt:UCn-SYb1TUz-1itK_uz4imUA",
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-02T12:19:38+08:00",
+      "checkedAt": "2026-12-02T20:07:45+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T12:19:39+08:00",
+      "lastSuccessAt": "2026-12-02T20:07:45+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-02T12:19:39+08:00",
+      "checkedAt": "2026-12-02T20:07:45+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T12:19:40+08:00",
+      "lastSuccessAt": "2026-12-02T20:07:46+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,112 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-02T12:19:40+08:00",
+      "checkedAt": "2026-12-02T20:07:46+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T12:19:41+08:00",
+      "lastSuccessAt": "2026-12-02T20:07:47+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "fGXETh7z86I",
+      "title": "THE SQUAD feat. IVE LISTENING PARTY LIVE",
+      "date": "2026-12-02",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=fGXETh7z86I",
+      "description": "THE SQUAD의 데뷔를 기념하는 두 가지 이벤트를 생중계로 만나보세요! 🎤🪂\n\n🎧 LISTENING PARTY\n Renegade MV를 함께 감상하고, THE SQUAD 데뷔 비하인드 토크도 들어보세요!\n\n🪂 THE SQUAD WORLD TOUR\n아이브 멤버들과 PUBG 파트너 김블루&주키니가 콜라보 월드에서 펼치는 30 vs 30 매치! 치킨을 향한 뜨거운 승부를 함께 지켜보세요.\n\n📅 12월 2일(수) 19:50~21:10\n🎧 19:50~20:20 LISTENING PARTY\n🪂 20:30~21:10 THE SQUAD WORLD TOUR\n📺 PUBG: 배틀그라운드 공식 채널 생중계: 유튜브 / 치지직 / SOOP\n\n\nSTARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "egpOWzNwCOc",
+      "title": "A2O LITE 가을 소풍? 분석중~ 🪁 Ep.2",
+      "date": "2026-12-02",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=egpOWzNwCOc",
+      "description": "A2O LITE 가을 소풍? 분석중~ 🪁 Ep.2\n\nA2O LITE Official\nYouTube: https://www.youtube.com/@A2OLITE\nX: https://twitter.com/A2O_LITE\nInstagram: https://www.instagram.com/a2o.lite/\nTikTok: https://www.tiktok.com/@a2o.lite\nWeibo: https://weibo.com/u/8428908687\nDouyin: https://v.douyin.com/ZzHgu4mfISQ/\n\nA2O WORLD Official\nWebsite: https://www.a2oentertainment.world/\nYouTube: https://www.youtube.com/@a2oworld\nX: https://twitter.com/A2OWORLD\nInstagram: https://www.instagram.com/a2o.world/\nWeibo: https://weibo.com/u/7448795925\nBilibili: https://space.bilibili.com/670061998\n\n#A2O #A2OLITE #NEON #ZalLife\n\n© 2026 A2O Entertainment. All Rights Reserved.",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "eL3jEpnrTsY",
+      "title": "#체포하겠어 🚨 with @BEFIRSTOfficial #JUNON #You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-12-02",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=eL3jEpnrTsY",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "bwwaV0vdYKs",
+      "title": "🩶🫶🩶",
+      "date": "2026-12-02",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=bwwaV0vdYKs",
+      "description": "#LIV #리브 #リブ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "bAoQcCyoQHQ",
+      "title": "𝓻𝓮𝓷𝓮𝓰𝓪𝓭𝓮 #IVE #아이브 #TH3SQD #Renegade #PUBG #Short",
+      "date": "2026-12-02",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=bAoQcCyoQHQ",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "OPPPiB0SbsU",
+      "title": "흥💢💢",
+      "date": "2026-12-02",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=OPPPiB0SbsU",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "DzM6kONBpGo",
+      "title": "INSIDE MEOVV | UNIVERSITY FESTIVAL 2026 BEHIND",
+      "date": "2026-12-02",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=DzM6kONBpGo",
+      "description": "INSIDE MEOVV | UNIVERSITY FESTIVAL 2026 BEHIND\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "5mekJMacf1w",
+      "title": "아ㅋㅋ 되고 싶다고 #Hearts2Hearts #하츠투하츠 #JUUN #A_NA #IAN",
+      "date": "2026-12-02",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=5mekJMacf1w",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "1gqwRqtxUsQ",
+      "title": "INSIDE MEOVV | UNIVERSITY FESTIVAL 2026 BEHIND",
+      "date": "2026-12-02",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=1gqwRqtxUsQ",
+      "description": "INSIDE MEOVV | UNIVERSITY FESTIVAL 2026 BEHIND\n\n► https://youtu.be/nt50dLI9vU8\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
     {
       "youtube": "wvYkwsJSrXI",
       "title": "just a little emo #Hearts2Hearts #하츠투하츠 #H2H #STELLA #YE_ON",
