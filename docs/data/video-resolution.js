@@ -62613,7 +62613,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 292
         }
       ],
-      "checkedAt": "2026-11-26T06:56:20+08:00"
+      "checkedAt": "2026-12-03T12:22:30+08:00"
     },
     "BV1so3UzZEeR": {
       "width": 1920,
@@ -62655,7 +62655,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 224
         }
       ],
-      "checkedAt": "2026-11-26T06:56:21+08:00"
+      "checkedAt": "2026-12-03T12:22:30+08:00"
     },
     "BV1Se3MzHEqo": {
       "width": 1920,
@@ -62718,7 +62718,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 128
         }
       ],
-      "checkedAt": "2026-11-26T06:56:21+08:00"
+      "checkedAt": "2026-12-03T12:22:31+08:00"
     },
     "BV1DtgCzJEt3": {
       "width": 1920,
@@ -62739,7 +62739,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 607
         }
       ],
-      "checkedAt": "2026-11-26T06:56:22+08:00"
+      "checkedAt": "2026-12-03T12:22:32+08:00"
     },
     "BV13sgCzHERM": {
       "width": 720,
@@ -63117,7 +63117,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 7
         }
       ],
-      "checkedAt": "2026-11-26T06:56:23+08:00"
+      "checkedAt": "2026-12-03T12:22:33+08:00"
     },
     "BV1uogZzdEhf": {
       "width": 3840,
@@ -63614,7 +63614,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 386
         }
       ],
-      "checkedAt": "2026-11-26T06:56:24+08:00"
+      "checkedAt": "2026-12-03T12:22:33+08:00"
     },
     "BV1djgRzxEU8": {
       "width": 1920,
@@ -63971,7 +63971,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 29
         }
       ],
-      "checkedAt": "2026-11-26T06:56:24+08:00"
+      "checkedAt": "2026-12-03T12:22:34+08:00"
     },
     "BV12RKSznEEb": {
       "width": 1920,
@@ -64139,7 +64139,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 17
         }
       ],
-      "checkedAt": "2026-11-26T06:56:25+08:00"
+      "checkedAt": "2026-12-03T12:22:35+08:00"
     },
     "BV17iKhzDEYs": {
       "width": 3840,
@@ -64216,7 +64216,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 13
         }
       ],
-      "checkedAt": "2026-11-26T06:56:26+08:00"
+      "checkedAt": "2026-12-03T12:22:36+08:00"
     },
     "BV1QcNXzcEMt": {
       "width": 1920,
@@ -64293,7 +64293,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 17
         }
       ],
-      "checkedAt": "2026-11-26T06:56:27+08:00"
+      "checkedAt": "2026-12-03T12:22:37+08:00"
     },
     "BV1MGKKzcEci": {
       "width": 720,
@@ -64426,7 +64426,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 41
         }
       ],
-      "checkedAt": "2026-11-26T06:56:28+08:00"
+      "checkedAt": "2026-12-03T12:22:38+08:00"
     },
     "BV1M8NkzhEPy": {
       "width": 1920,
@@ -64636,7 +64636,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 6
         }
       ],
-      "checkedAt": "2026-11-26T06:56:29+08:00"
+      "checkedAt": "2026-12-03T12:22:38+08:00"
     },
     "BV1BcN4zNEMi": {
       "width": 1920,
@@ -64664,7 +64664,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 544
         }
       ],
-      "checkedAt": "2026-11-26T06:56:29+08:00"
+      "checkedAt": "2026-12-03T12:22:39+08:00"
     },
     "BV1S9NizSEX1": {
       "width": 1920,
@@ -64685,7 +64685,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 511
         }
       ],
-      "checkedAt": "2026-11-26T06:56:30+08:00"
+      "checkedAt": "2026-12-03T12:22:40+08:00"
     },
     "BV1HrNhzWE9c": {
       "width": 1920,
@@ -64755,7 +64755,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 184
         }
       ],
-      "checkedAt": "2026-11-26T06:56:31+08:00"
+      "checkedAt": "2026-12-03T12:22:41+08:00"
     },
     "BV1tJM1z1EwA": {
       "width": 3840,
@@ -66071,7 +66071,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 21
         }
       ],
-      "checkedAt": "2026-11-26T06:56:32+08:00"
+      "checkedAt": "2026-12-03T12:22:42+08:00"
     },
     "BV1jrM1zhEm7": {
       "width": 1080,
@@ -66365,7 +66365,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 14
         }
       ],
-      "checkedAt": "2026-11-26T06:56:32+08:00"
+      "checkedAt": "2026-12-03T12:22:42+08:00"
     },
     "BV1aVMmztEUJ": {
       "width": 1080,
@@ -66428,7 +66428,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 256
         }
       ],
-      "checkedAt": "2026-11-26T06:56:33+08:00"
+      "checkedAt": "2026-12-03T12:22:43+08:00"
     },
     "BV1vmMwzqEPP": {
       "width": 1920,
@@ -66659,7 +66659,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 17
         }
       ],
-      "checkedAt": "2026-11-26T06:56:34+08:00"
+      "checkedAt": "2026-12-03T12:22:44+08:00"
     },
     "BV1sCTLz9Eq4": {
       "width": 1920,
@@ -67093,7 +67093,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 17
         }
       ],
-      "checkedAt": "2026-11-26T06:56:35+08:00"
+      "checkedAt": "2026-12-03T12:22:45+08:00"
     },
     "BV1xG7hz4ETW": {
       "width": 1080,
@@ -67198,7 +67198,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 17
         }
       ],
-      "checkedAt": "2026-11-26T06:56:36+08:00"
+      "checkedAt": "2026-12-03T12:22:45+08:00"
     },
     "BV1ro7SzuE16": {
       "width": 3840,
@@ -67226,7 +67226,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 221
         }
       ],
-      "checkedAt": "2026-11-26T06:56:37+08:00"
+      "checkedAt": "2026-12-03T12:22:46+08:00"
     },
     "BV1ZY7yzJEjt": {
       "width": 2160,
@@ -67394,7 +67394,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 18
         }
       ],
-      "checkedAt": "2026-11-26T06:56:37+08:00"
+      "checkedAt": "2026-12-03T12:22:47+08:00"
     },
     "BV15o7rzTE5W": {
       "width": 3840,
@@ -67422,7 +67422,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 5
         }
       ],
-      "checkedAt": "2026-11-26T06:56:38+08:00"
+      "checkedAt": "2026-12-03T12:22:48+08:00"
     },
     "BV1Sb7Fz5EGq": {
       "width": 1920,
@@ -67520,7 +67520,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 189
         }
       ],
-      "checkedAt": "2026-11-26T06:56:39+08:00"
+      "checkedAt": "2026-12-03T12:22:49+08:00"
     },
     "BV1vujYzVEHL": {
       "width": 3840,
@@ -67576,7 +67576,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 106
         }
       ],
-      "checkedAt": "2026-11-26T06:56:40+08:00"
+      "checkedAt": "2026-12-03T12:22:49+08:00"
     },
     "BV1bpjYzeELb": {
       "width": 1920,
@@ -67800,7 +67800,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 4
         }
       ],
-      "checkedAt": "2026-11-26T06:56:41+08:00"
+      "checkedAt": "2026-12-03T12:22:50+08:00"
     },
     "BV1FFjdzUEYj": {
       "width": 1920,
@@ -67989,7 +67989,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 26
         }
       ],
-      "checkedAt": "2026-11-26T06:56:41+08:00"
+      "checkedAt": "2026-12-03T12:22:51+08:00"
     },
     "BV1bgj4zEEru": {
       "width": 1920,
@@ -68220,7 +68220,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 372
         }
       ],
-      "checkedAt": "2026-11-26T06:56:42+08:00"
+      "checkedAt": "2026-12-03T12:22:52+08:00"
     },
     "BV1RiJpzREGA": {
       "width": 3840,
@@ -68241,7 +68241,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 12
         }
       ],
-      "checkedAt": "2026-11-26T06:56:43+08:00"
+      "checkedAt": "2026-12-03T12:22:53+08:00"
     },
     "BV19BJpzWE6y": {
       "width": 3840,
@@ -68318,7 +68318,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 41
         }
       ],
-      "checkedAt": "2026-11-26T06:56:44+08:00"
+      "checkedAt": "2026-12-03T12:22:53+08:00"
     },
     "BV1qoJ5zuEQr": {
       "width": 1920,
@@ -68339,7 +68339,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 454
         }
       ],
-      "checkedAt": "2026-11-26T06:56:44+08:00"
+      "checkedAt": "2026-12-03T12:22:54+08:00"
     },
     "BV1JmJHzbEPw": {
       "width": 1920,
@@ -68381,7 +68381,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 91
         }
       ],
-      "checkedAt": "2026-11-26T06:56:45+08:00"
+      "checkedAt": "2026-12-03T12:22:55+08:00"
     },
     "BV1dUJhzUE15": {
       "width": 3840,
@@ -68563,7 +68563,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 196
         }
       ],
-      "checkedAt": "2026-11-26T06:56:46+08:00"
+      "checkedAt": "2026-12-03T12:22:56+08:00"
     },
     "BV1fKJgzoEFe": {
       "width": 3840,
@@ -68605,7 +68605,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 11
         }
       ],
-      "checkedAt": "2026-11-26T06:56:47+08:00"
+      "checkedAt": "2026-12-03T12:22:57+08:00"
     },
     "BV1HMJAzVETE": {
       "width": 3840,
@@ -68773,7 +68773,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 175
         }
       ],
-      "checkedAt": "2026-11-26T06:56:48+08:00"
+      "checkedAt": "2026-12-03T12:22:58+08:00"
     },
     "BV1nqE1z8Ekd": {
       "width": 720,
@@ -69109,7 +69109,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 14
         }
       ],
-      "checkedAt": "2026-11-26T06:56:48+08:00"
+      "checkedAt": "2026-12-03T12:22:58+08:00"
     },
     "BV1JBE1zfEQk": {
       "width": 1920,
@@ -69186,7 +69186,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 351
         }
       ],
-      "checkedAt": "2026-11-26T06:56:49+08:00"
+      "checkedAt": "2026-12-03T12:22:59+08:00"
     },
     "BV1HpEzz1Ek1": {
       "width": 1920,
@@ -69305,7 +69305,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 146
         }
       ],
-      "checkedAt": "2026-11-26T06:56:50+08:00"
+      "checkedAt": "2026-12-03T12:23:00+08:00"
     },
     "BV1AWEEzsER8": {
       "width": 720,
@@ -69730,9 +69730,16 @@ window.IC_VIDEO_RESOLUTIONS = {
           "width": 1080,
           "height": 1920,
           "duration": 21
+        },
+        {
+          "page": 61,
+          "cid": "43950999397",
+          "width": 720,
+          "height": 1280,
+          "duration": 16
         }
       ],
-      "checkedAt": "2026-11-26T06:56:51+08:00"
+      "checkedAt": "2026-12-03T12:23:01+08:00"
     },
     "BV1wQEgzPE2A": {
       "width": 1080,
@@ -70096,7 +70103,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 74
         }
       ],
-      "checkedAt": "2026-11-26T06:56:52+08:00"
+      "checkedAt": "2026-12-03T12:23:01+08:00"
     },
     "BV1abEMz3E4P": {
       "width": 3840,
@@ -70166,7 +70173,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 279
         }
       ],
-      "checkedAt": "2026-11-26T06:56:53+08:00"
+      "checkedAt": "2026-12-03T12:23:02+08:00"
     },
     "BV1SDVQzjEw9": {
       "width": 1920,
@@ -70243,7 +70250,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 172
         }
       ],
-      "checkedAt": "2026-11-26T06:56:53+08:00"
+      "checkedAt": "2026-12-03T12:23:03+08:00"
     },
     "BV17K5uz3EKe": {
       "width": 1920,
@@ -70754,7 +70761,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 96
         }
       ],
-      "checkedAt": "2026-11-26T06:56:54+08:00"
+      "checkedAt": "2026-12-03T12:23:04+08:00"
     },
     "BV1RfVzzpEKr": {
       "width": 1080,
@@ -70908,7 +70915,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 179
         }
       ],
-      "checkedAt": "2026-11-26T06:56:55+08:00"
+      "checkedAt": "2026-12-03T12:23:05+08:00"
     },
     "BV1RcVkzfESk": {
       "width": 3840,
@@ -70929,7 +70936,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 132
         }
       ],
-      "checkedAt": "2026-11-26T06:56:56+08:00"
+      "checkedAt": "2026-12-03T12:23:05+08:00"
     },
     "BV1DzVVzgEa7": {
       "width": 3840,
@@ -71020,7 +71027,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 212
         }
       ],
-      "checkedAt": "2026-11-26T06:56:57+08:00"
+      "checkedAt": "2026-12-03T12:23:06+08:00"
     },
     "BV1cLGzzfEas": {
       "width": 1920,
@@ -71041,7 +71048,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 4
         }
       ],
-      "checkedAt": "2026-11-26T06:56:57+08:00"
+      "checkedAt": "2026-12-03T12:23:07+08:00"
     },
     "BV1LkGmzVEB8": {
       "width": 1080,
@@ -71195,7 +71202,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 277
         }
       ],
-      "checkedAt": "2026-11-26T06:56:58+08:00"
+      "checkedAt": "2026-12-03T12:23:08+08:00"
     },
     "BV1xPL2zcEuG": {
       "width": 3840,
@@ -71300,7 +71307,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 174
         }
       ],
-      "checkedAt": "2026-11-26T06:56:59+08:00"
+      "checkedAt": "2026-12-03T12:23:09+08:00"
     },
     "BV1paLfz8EC7": {
       "width": 3840,
@@ -71391,7 +71398,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 186
         }
       ],
-      "checkedAt": "2026-11-26T06:57:00+08:00"
+      "checkedAt": "2026-12-03T12:23:09+08:00"
     },
     "BV1KaL6zmEj9": {
       "width": 1920,
@@ -71412,7 +71419,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 387
         }
       ],
-      "checkedAt": "2026-11-26T06:57:00+08:00"
+      "checkedAt": "2026-12-03T12:23:10+08:00"
     },
     "BV1yCLHz4Ej3": {
       "width": 3840,
@@ -71461,7 +71468,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 143
         }
       ],
-      "checkedAt": "2026-11-26T06:57:01+08:00"
+      "checkedAt": "2026-12-03T12:23:11+08:00"
     },
     "BV19WLHzgEYH": {
       "width": 720,
@@ -72054,9 +72061,30 @@ window.IC_VIDEO_RESOLUTIONS = {
           "width": 720,
           "height": 1280,
           "duration": 16
+        },
+        {
+          "page": 85,
+          "cid": "44117066625",
+          "width": 720,
+          "height": 1280,
+          "duration": 16
+        },
+        {
+          "page": 86,
+          "cid": "44117066397",
+          "width": 720,
+          "height": 1280,
+          "duration": 16
+        },
+        {
+          "page": 87,
+          "cid": "44117066703",
+          "width": 720,
+          "height": 1280,
+          "duration": 16
         }
       ],
-      "checkedAt": "2026-11-26T06:57:02+08:00"
+      "checkedAt": "2026-12-03T12:23:12+08:00"
     },
     "BV1X3LVzjEgT": {
       "width": 2160,
@@ -72301,7 +72329,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 18
         }
       ],
-      "checkedAt": "2026-11-26T06:57:03+08:00"
+      "checkedAt": "2026-12-03T12:23:13+08:00"
     },
     "BV1db59zAEpB": {
       "width": 1920,
@@ -72322,7 +72350,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 417
         }
       ],
-      "checkedAt": "2026-11-26T06:57:04+08:00"
+      "checkedAt": "2026-12-03T12:23:13+08:00"
     },
     "BV1185CzQEZa": {
       "width": 3840,
@@ -72371,7 +72399,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 207
         }
       ],
-      "checkedAt": "2026-11-26T06:57:04+08:00"
+      "checkedAt": "2026-12-03T12:23:14+08:00"
     },
     "BV1vs5bzfEvg": {
       "width": 1920,
@@ -72504,7 +72532,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 17
         }
       ],
-      "checkedAt": "2026-11-26T06:57:05+08:00"
+      "checkedAt": "2026-12-03T12:23:15+08:00"
     },
     "BV1AbLwzKEdY": {
       "width": 3840,
@@ -72567,7 +72595,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 18
         }
       ],
-      "checkedAt": "2026-11-26T06:57:06+08:00"
+      "checkedAt": "2026-12-03T12:23:16+08:00"
     },
     "BV1ic5tz4EHY": {
       "width": 2160,
@@ -72784,7 +72812,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 100
         }
       ],
-      "checkedAt": "2026-11-26T06:57:07+08:00"
+      "checkedAt": "2026-12-03T12:23:17+08:00"
     },
     "BV1opouYMEft": {
       "width": 3840,
@@ -73099,7 +73127,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 11
         }
       ],
-      "checkedAt": "2026-11-26T06:57:08+08:00"
+      "checkedAt": "2026-12-03T12:23:17+08:00"
     },
     "BV1J55BztEPB": {
       "width": 3840,
@@ -73169,7 +73197,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 18
         }
       ],
-      "checkedAt": "2026-11-26T06:57:09+08:00"
+      "checkedAt": "2026-12-03T12:23:18+08:00"
     },
     "BV1CudqYoESC": {
       "width": 1920,
@@ -73190,7 +73218,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 376
         }
       ],
-      "checkedAt": "2026-11-26T06:57:09+08:00"
+      "checkedAt": "2026-12-03T12:23:19+08:00"
     },
     "BV1Rvd8YdEsP": {
       "width": 720,
@@ -73246,7 +73274,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 16
         }
       ],
-      "checkedAt": "2026-11-26T06:57:10+08:00"
+      "checkedAt": "2026-12-03T12:23:20+08:00"
     },
     "BV11ZdaYUEmq": {
       "width": 3840,
@@ -73988,7 +74016,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 480
         }
       ],
-      "checkedAt": "2026-11-26T06:57:11+08:00"
+      "checkedAt": "2026-12-03T12:23:21+08:00"
     },
     "BV1j7dyYvEaP": {
       "width": 1920,
@@ -74198,7 +74226,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 8
         }
       ],
-      "checkedAt": "2026-11-26T06:57:12+08:00"
+      "checkedAt": "2026-12-03T12:23:21+08:00"
     },
     "BV1E5dyYqEtr": {
       "width": 1920,
@@ -74828,7 +74856,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 8
         }
       ],
-      "checkedAt": "2026-11-26T06:57:13+08:00"
+      "checkedAt": "2026-12-03T12:23:22+08:00"
     },
     "BV1UPZQY5EwE": {
       "width": 720,
@@ -74877,7 +74905,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 89
         }
       ],
-      "checkedAt": "2026-11-26T06:57:13+08:00"
+      "checkedAt": "2026-12-03T12:23:23+08:00"
     },
     "BV1pEZhY5EaH": {
       "width": 3840,
@@ -75031,7 +75059,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 21
         }
       ],
-      "checkedAt": "2026-11-26T06:57:14+08:00"
+      "checkedAt": "2026-12-03T12:23:24+08:00"
     },
     "BV1NjZHYREY1": {
       "width": 1920,
@@ -75087,7 +75115,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 16
         }
       ],
-      "checkedAt": "2026-11-26T06:57:15+08:00"
+      "checkedAt": "2026-12-03T12:23:25+08:00"
     },
     "BV1r9ZBYYESW": {
       "width": 3840,
@@ -75157,7 +75185,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 129
         }
       ],
-      "checkedAt": "2026-11-26T06:57:16+08:00"
+      "checkedAt": "2026-12-03T12:23:25+08:00"
     },
     "BV152ZqYJEkA": {
       "width": 3840,
@@ -75528,7 +75556,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 6
         }
       ],
-      "checkedAt": "2026-11-26T06:57:17+08:00"
+      "checkedAt": "2026-12-03T12:23:26+08:00"
     },
     "BV1xnZAYuEBs": {
       "width": 640,
@@ -75577,7 +75605,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 769
         }
       ],
-      "checkedAt": "2026-11-26T06:57:17+08:00"
+      "checkedAt": "2026-12-03T12:23:27+08:00"
     },
     "BV1g1ofYiEZ7": {
       "width": 3840,
@@ -75647,7 +75675,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 132
         }
       ],
-      "checkedAt": "2026-11-26T06:57:18+08:00"
+      "checkedAt": "2026-12-03T12:23:28+08:00"
     },
     "BV1fMZFYSEB7": {
       "width": 2160,
@@ -75780,7 +75808,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 17
         }
       ],
-      "checkedAt": "2026-11-26T06:57:19+08:00"
+      "checkedAt": "2026-12-03T12:23:29+08:00"
     },
     "BV1bAooY4ECB": {
       "width": 1920,
@@ -76004,7 +76032,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 13
         }
       ],
-      "checkedAt": "2026-11-26T06:57:20+08:00"
+      "checkedAt": "2026-12-03T12:23:30+08:00"
     },
     "BV1GTZ5YmEex": {
       "width": 3840,
@@ -76074,7 +76102,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 17
         }
       ],
-      "checkedAt": "2026-11-26T06:57:21+08:00"
+      "checkedAt": "2026-12-03T12:23:30+08:00"
     },
     "BV1BqobY8Esn": {
       "width": 3840,
@@ -76263,7 +76291,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 50
         }
       ],
-      "checkedAt": "2026-11-26T06:57:21+08:00"
+      "checkedAt": "2026-12-03T12:23:31+08:00"
     },
     "BV1vLXYY4Er1": {
       "width": 3840,
@@ -76291,7 +76319,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 438
         }
       ],
-      "checkedAt": "2026-11-26T06:57:22+08:00"
+      "checkedAt": "2026-12-03T12:23:32+08:00"
     },
     "BV1AHoBYaE2z": {
       "width": 3840,
@@ -76361,7 +76389,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 85
         }
       ],
-      "checkedAt": "2026-11-26T06:57:23+08:00"
+      "checkedAt": "2026-12-03T12:23:33+08:00"
     },
     "BV1ztXpYqEWd": {
       "width": 1920,
@@ -76410,7 +76438,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 635
         }
       ],
-      "checkedAt": "2026-11-26T06:57:24+08:00"
+      "checkedAt": "2026-12-03T12:23:33+08:00"
     },
     "BV1PqXHYkEiy": {
       "width": 1920,
@@ -76480,7 +76508,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 288
         }
       ],
-      "checkedAt": "2026-11-26T06:57:25+08:00"
+      "checkedAt": "2026-12-03T12:23:34+08:00"
     },
     "BV1d9XkYHELK": {
       "width": 1920,
@@ -76865,7 +76893,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 8
         }
       ],
-      "checkedAt": "2026-11-26T06:57:25+08:00"
+      "checkedAt": "2026-12-03T12:23:35+08:00"
     },
     "BV1RnQbYkEFh": {
       "width": 1920,
@@ -76921,7 +76949,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 549
         }
       ],
-      "checkedAt": "2026-11-26T06:57:26+08:00"
+      "checkedAt": "2026-12-03T12:23:36+08:00"
     },
     "BV1jNQ1YZEaf": {
       "width": 1920,
@@ -76942,7 +76970,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 341
         }
       ],
-      "checkedAt": "2026-11-26T06:57:27+08:00"
+      "checkedAt": "2026-12-03T12:23:37+08:00"
     },
     "BV1j5QSYMEba": {
       "width": 1920,
@@ -76998,7 +77026,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 67
         }
       ],
-      "checkedAt": "2026-11-26T06:57:28+08:00"
+      "checkedAt": "2026-12-03T12:23:37+08:00"
     },
     "BV1FsQUYkERb": {
       "width": 3840,
@@ -77299,7 +77327,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 155
         }
       ],
-      "checkedAt": "2026-11-26T06:57:29+08:00"
+      "checkedAt": "2026-12-03T12:23:38+08:00"
     },
     "BV1apQPYNEnv": {
       "width": 3840,
@@ -77341,7 +77369,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 119
         }
       ],
-      "checkedAt": "2026-11-26T06:57:29+08:00"
+      "checkedAt": "2026-12-03T12:23:39+08:00"
     },
     "BV11yQkYeEDb": {
       "width": 1920,
@@ -77460,7 +77488,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 13
         }
       ],
-      "checkedAt": "2026-11-26T06:57:30+08:00"
+      "checkedAt": "2026-12-03T12:23:40+08:00"
     },
     "BV1iFRjYJEq7": {
       "width": 1920,
@@ -77635,7 +77663,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 4
         }
       ],
-      "checkedAt": "2026-11-26T06:57:31+08:00"
+      "checkedAt": "2026-12-03T12:23:41+08:00"
     },
     "BV1ErR8YfEuc": {
       "width": 3840,
@@ -77740,7 +77768,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 207
         }
       ],
-      "checkedAt": "2026-11-26T06:57:32+08:00"
+      "checkedAt": "2026-12-03T12:23:41+08:00"
     },
     "BV1CPR4Y4EtY": {
       "width": 1920,
@@ -77929,7 +77957,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 16
         }
       ],
-      "checkedAt": "2026-11-26T06:57:32+08:00"
+      "checkedAt": "2026-12-03T12:23:42+08:00"
     },
     "BV1G6RWYKEdW": {
       "width": 1920,
@@ -77950,7 +77978,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 12
         }
       ],
-      "checkedAt": "2026-11-26T06:57:33+08:00"
+      "checkedAt": "2026-12-03T12:23:43+08:00"
     },
     "BV19199YJE4q": {
       "width": 3840,
@@ -78020,7 +78048,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 18
         }
       ],
-      "checkedAt": "2026-11-26T06:57:34+08:00"
+      "checkedAt": "2026-12-03T12:23:44+08:00"
     },
     "BV1YX92YaERS": {
       "width": 3840,
@@ -78076,7 +78104,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 167
         }
       ],
-      "checkedAt": "2026-11-26T06:57:35+08:00"
+      "checkedAt": "2026-12-03T12:23:45+08:00"
     },
     "BV1X592YtE79": {
       "width": 1920,
@@ -78104,7 +78132,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 6
         }
       ],
-      "checkedAt": "2026-11-26T06:57:36+08:00"
+      "checkedAt": "2026-12-03T12:23:46+08:00"
     },
     "BV1RE9rYJECi": {
       "width": 1920,
@@ -78188,7 +78216,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 74
         }
       ],
-      "checkedAt": "2026-11-26T06:57:37+08:00"
+      "checkedAt": "2026-12-03T12:23:46+08:00"
     },
     "BV1TF9oYUEfE": {
       "width": 2160,
@@ -78377,7 +78405,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 18
         }
       ],
-      "checkedAt": "2026-11-26T06:57:37+08:00"
+      "checkedAt": "2026-12-03T12:23:47+08:00"
     },
     "BV1k39oYgEEy": {
       "width": 1920,
@@ -78398,7 +78426,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 3
         }
       ],
-      "checkedAt": "2026-11-26T06:57:38+08:00"
+      "checkedAt": "2026-12-03T12:23:48+08:00"
     },
     "BV1wQ9FY2Exh": {
       "width": 1920,
@@ -78433,7 +78461,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 201
         }
       ],
-      "checkedAt": "2026-11-26T06:57:39+08:00"
+      "checkedAt": "2026-12-03T12:23:49+08:00"
     },
     "BV16aXfY6EEz": {
       "width": 3840,
@@ -78503,7 +78531,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 119
         }
       ],
-      "checkedAt": "2026-11-26T06:57:40+08:00"
+      "checkedAt": "2026-12-03T12:23:49+08:00"
     },
     "BV1aBXXYGEBb": {
       "width": 1920,
@@ -78615,7 +78643,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 187
         }
       ],
-      "checkedAt": "2026-11-26T06:57:40+08:00"
+      "checkedAt": "2026-12-03T12:23:50+08:00"
     },
     "BV1Wt9GYDEzp": {
       "width": 1920,
@@ -78685,7 +78713,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 14
         }
       ],
-      "checkedAt": "2026-11-26T06:57:41+08:00"
+      "checkedAt": "2026-12-03T12:23:51+08:00"
     },
     "BV1GuPJeVEiA": {
       "width": 1920,
@@ -78706,7 +78734,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 11
         }
       ],
-      "checkedAt": "2026-11-26T06:57:42+08:00"
+      "checkedAt": "2026-12-03T12:23:52+08:00"
     },
     "BV17sPeebESa": {
       "width": 3840,
@@ -78734,7 +78762,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 857
         }
       ],
-      "checkedAt": "2026-11-26T06:57:43+08:00"
+      "checkedAt": "2026-12-03T12:23:53+08:00"
     },
     "BV1x2AUe2ESN": {
       "width": 1920,
@@ -356274,11 +356302,11 @@ window.IC_VIDEO_RESOLUTIONS = {
     }
   },
   "failures": {},
-  "updatedAt": "2026-12-03T11:49:16+08:00",
+  "updatedAt": "2026-12-03T12:23:53+08:00",
   "status": {
-    "checkedAt": "2026-12-03T11:49:15+08:00",
-    "attempted": 200,
-    "succeeded": 200,
+    "checkedAt": "2026-12-03T12:23:53+08:00",
+    "attempted": 105,
+    "succeeded": 105,
     "blocked": false,
     "known": 9468,
     "total": 9468
@@ -358543,7 +358571,7 @@ window.IC_VIDEO_RESOLUTIONS = {
   },
   "youtubeFailures": {},
   "youtubeStatus": {
-    "checkedAt": "2026-12-03T11:49:16+08:00",
+    "checkedAt": "2026-12-03T12:23:53+08:00",
     "attempted": 0,
     "succeeded": 0,
     "blocked": false,
