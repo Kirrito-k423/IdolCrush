@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-03T12:20:01+08:00",
+  "updatedAt": "2026-12-03T22:03:00+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-03T12:19:54+08:00",
+      "checkedAt": "2026-12-03T22:02:51+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-03T12:19:54+08:00",
+      "lastSuccessAt": "2026-12-03T22:02:51+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-03T12:19:55+08:00",
+      "checkedAt": "2026-12-03T22:02:52+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-03T12:19:55+08:00",
+      "lastSuccessAt": "2026-12-03T22:02:52+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-03T12:19:56+08:00",
+      "checkedAt": "2026-12-03T22:02:53+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-03T12:19:56+08:00",
+      "lastSuccessAt": "2026-12-03T22:02:53+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-03T12:19:56+08:00",
+      "checkedAt": "2026-12-03T22:02:54+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-03T12:19:57+08:00",
+      "lastSuccessAt": "2026-12-03T22:02:54+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-03T12:19:57+08:00",
+      "checkedAt": "2026-12-03T22:02:55+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-03T12:19:57+08:00",
+      "lastSuccessAt": "2026-12-03T22:02:55+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-03T12:19:58+08:00",
+      "checkedAt": "2026-12-03T22:02:56+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-03T12:19:58+08:00",
+      "lastSuccessAt": "2026-12-03T22:02:56+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-03T12:19:59+08:00",
+      "checkedAt": "2026-12-03T22:02:57+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-03T12:19:59+08:00",
+      "lastSuccessAt": "2026-12-03T22:02:57+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-03T12:20:00+08:00",
+      "checkedAt": "2026-12-03T22:02:58+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-03T12:20:00+08:00",
+      "lastSuccessAt": "2026-12-03T22:02:58+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,135 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-03T12:20:01+08:00",
+      "checkedAt": "2026-12-03T22:02:59+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-03T12:20:01+08:00",
+      "lastSuccessAt": "2026-12-03T22:03:00+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "rrR2qoJUtJk",
+      "title": "숨 참고 PUBG #IVE #아이브 #TH3SQD #Renegade #PUBG #Shorts",
+      "date": "2026-12-03",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=rrR2qoJUtJk",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "kdjTSlLf4f8",
+      "title": "에이전트 아일릿 오사카 출동🚨 l 2026 MAMA AWARDS",
+      "date": "2026-12-03",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=kdjTSlLf4f8",
+      "description": "#ILLIT #아일릿 \n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "i9BJM2Ny9Jw",
+      "title": "[IVE ON] ANYUJIN X CHANEL WATCH BEHIND",
+      "date": "2026-12-03",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=i9BJM2Ny9Jw",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "i3MnAdudhxM",
+      "title": "[Harvestrip] Report_2 | If you’re left wanting more, here you go!",
+      "date": "2026-12-03",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=i3MnAdudhxM",
+      "description": "[Harvestrip] Report_2 | If you’re left wanting more, here you go!\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY #있지 #수확여행\n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "UMecIfNn8PI",
+      "title": "[vlog] 부모님과 교토 여행 브이로그✈️ | 말차 카페와 파인 다이닝・헬스 유산소 루틴・본가에서 사촌 언니들과 어릴 적 썰 풀기🏡 | Twinkle Little STELLA",
+      "date": "2026-12-03",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=UMecIfNn8PI",
+      "description": "Stay tuned for more holiday vlogs! 📹\n\nHearts2Hearts' 1st Japan Single \"ICONIC HEART\" is out! \nListen and download on your favorite platform: https://lnk.to/H2H_ICONICHEART\n\n🪄 'ICONIC HEART' MV  https://youtu.be/chl0R8C4NJ8\n\nSubscribe to Hearts2Hearts Official YouTube Channel!\nhttps://www.youtube.com/@hearts2hearts.official?sub_confirmation=1\n\nHearts2Hearts Official\nhttps://www.youtube.com/@hearts2hearts.official\nhttps://twitter.com/Hearts2Hearts\nhttps://www.instagram.com/hearts2hearts/\nhttps://www.tiktok.com/@hearts2hearts\nhttps://www.facebook.com/hearts2heartsH2H\nhttps://weibo.com/u/7971304015\n\n#Hearts2Hearts #하츠투하츠 #H2H \n#STELLA #스텔라 #VLOG \n#Twinkle_Little_STELLA",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "T8XWIN70irE",
+      "title": "#체포하겠어 🚨 with @akb48  #伊藤百花 #You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-12-03",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=T8XWIN70irE",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "S2Lmep6xM9Y",
+      "title": "#체포하겠어 🚨 with @ayumuimazu0512  #ayumuimazu #You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-12-03",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=S2Lmep6xM9Y",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "LE9uSfzVJp8",
+      "title": "RESCENE (리센느) ‘PULSE’ Showcase Behind",
+      "date": "2026-12-03",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=LE9uSfzVJp8",
+      "description": "RESCENE (리센느) ‘PULSE’ Showcase Behind\n4th Mini Album [PULSE]  http://rescene.lnk.to/PULSE\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ\n#PULSE",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "8FhJ-MyR3-k",
+      "title": "절제된 세련미와 함께 한층 깊어진 블랙유진🖤⌚｜[IVE ON] ANYUJIN x CHANEL WATCH BEHIND PREVIEW #Shorts",
+      "date": "2026-12-03",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=8FhJ-MyR3-k",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "4Ldam_klmr0",
+      "title": "냠냠",
+      "date": "2026-12-03",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=4Ldam_klmr0",
+      "description": "#MAY #메이 #メイ\n#ZENA #제나 #ゼナ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "26K4DYPHBYY",
+      "title": "[B컷] 아니 안 궁금하다고요!!!",
+      "date": "2026-12-03",
+      "publisher": "WONI 个人频道 · YouTube",
+      "source": "https://www.youtube.com/watch?v=26K4DYPHBYY",
+      "description": "",
+      "sources": [
+        "yt:UCWpY0eSJtyO-qNAPbKFRSSg"
+      ],
+      "category": "solo"
+    },
     {
       "youtube": "fGXETh7z86I",
       "title": "THE SQUAD feat. IVE LISTENING PARTY LIVE",
