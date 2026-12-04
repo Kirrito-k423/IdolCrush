@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-04T22:07:47+08:00",
+  "updatedAt": "2026-12-05T05:45:49+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T22:07:38+08:00",
+      "checkedAt": "2026-12-05T05:45:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T22:07:38+08:00",
+      "lastSuccessAt": "2026-12-05T05:45:42+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T22:07:39+08:00",
+      "checkedAt": "2026-12-05T05:45:43+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T22:07:40+08:00",
+      "lastSuccessAt": "2026-12-05T05:45:43+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T22:07:41+08:00",
+      "checkedAt": "2026-12-05T05:45:44+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T22:07:41+08:00",
+      "lastSuccessAt": "2026-12-05T05:45:44+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T22:07:42+08:00",
+      "checkedAt": "2026-12-05T05:45:45+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T22:07:42+08:00",
+      "lastSuccessAt": "2026-12-05T05:45:45+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T22:07:42+08:00",
+      "checkedAt": "2026-12-05T05:45:46+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T22:07:43+08:00",
+      "lastSuccessAt": "2026-12-05T05:45:46+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T22:07:44+08:00",
+      "checkedAt": "2026-12-05T05:45:47+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T22:07:44+08:00",
+      "lastSuccessAt": "2026-12-05T05:45:47+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T22:07:45+08:00",
+      "checkedAt": "2026-12-05T05:45:47+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T22:07:45+08:00",
+      "lastSuccessAt": "2026-12-05T05:45:47+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T22:07:46+08:00",
+      "checkedAt": "2026-12-05T05:45:48+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T22:07:46+08:00",
+      "lastSuccessAt": "2026-12-05T05:45:48+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-04T22:07:47+08:00",
+      "checkedAt": "2026-12-05T05:45:49+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T22:07:47+08:00",
+      "lastSuccessAt": "2026-12-05T05:45:49+08:00",
       "recentCount": 15
     }
   ],
@@ -158,6 +158,17 @@ window.IC_YOUTUBE = {
       "date": "2026-12-04",
       "publisher": "IVE · YouTube",
       "source": "https://www.youtube.com/watch?v=vnDfMFjGGwc",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "qs7dqPI6A9U",
+      "title": "[IVE LOG] DIOR과 함께 장원영한 하루 보내기 ꈍ◡ꈍ)♡ꕀ. | NYOUNG LOG",
+      "date": "2026-12-04",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=qs7dqPI6A9U",
       "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
       "sources": [
         "yt:UC-Fnix71vRP64WXeo0ikd0Q"
