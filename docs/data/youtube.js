@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-04T13:09:34+08:00",
+  "updatedAt": "2026-12-04T22:07:47+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T13:09:25+08:00",
+      "checkedAt": "2026-12-04T22:07:38+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T13:09:25+08:00",
+      "lastSuccessAt": "2026-12-04T22:07:38+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T13:09:26+08:00",
+      "checkedAt": "2026-12-04T22:07:39+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T13:09:26+08:00",
+      "lastSuccessAt": "2026-12-04T22:07:40+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T13:09:27+08:00",
+      "checkedAt": "2026-12-04T22:07:41+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T13:09:27+08:00",
+      "lastSuccessAt": "2026-12-04T22:07:41+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T13:09:28+08:00",
+      "checkedAt": "2026-12-04T22:07:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T13:09:29+08:00",
+      "lastSuccessAt": "2026-12-04T22:07:42+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T13:09:29+08:00",
+      "checkedAt": "2026-12-04T22:07:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T13:09:29+08:00",
+      "lastSuccessAt": "2026-12-04T22:07:43+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T13:09:30+08:00",
+      "checkedAt": "2026-12-04T22:07:44+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T13:09:30+08:00",
+      "lastSuccessAt": "2026-12-04T22:07:44+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T13:09:31+08:00",
+      "checkedAt": "2026-12-04T22:07:45+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T13:09:31+08:00",
+      "lastSuccessAt": "2026-12-04T22:07:45+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-04T13:09:32+08:00",
+      "checkedAt": "2026-12-04T22:07:46+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T13:09:33+08:00",
+      "lastSuccessAt": "2026-12-04T22:07:46+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,102 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-04T13:09:33+08:00",
+      "checkedAt": "2026-12-04T22:07:47+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-04T13:09:34+08:00",
+      "lastSuccessAt": "2026-12-04T22:07:47+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "ygVlFyLq7xI",
+      "title": "ILLIT과#Chiikawa 의 만남 기쁘다 #映画ちいかわ #FNS歌謡祭 #ILLIT #아일릿",
+      "date": "2026-12-04",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=ygVlFyLq7xI",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "xldsCxE_Vqc",
+      "title": "Play with PUBG 🔫 #IVE #아이브 #TH3SQD  #Renegade #PUBG #Shorts",
+      "date": "2026-12-04",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=xldsCxE_Vqc",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "vnDfMFjGGwc",
+      "title": "언니들이 가져갔죠? #IVE #아이브 #JANGWONYOUNG #LIZ #LEESEO #Shorts",
+      "date": "2026-12-04",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=vnDfMFjGGwc",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "iNK0cemCZA8",
+      "title": "게임에서 원이 만나기",
+      "date": "2026-12-04",
+      "publisher": "WONI 个人频道 · YouTube",
+      "source": "https://www.youtube.com/watch?v=iNK0cemCZA8",
+      "description": "",
+      "sources": [
+        "yt:UCWpY0eSJtyO-qNAPbKFRSSg"
+      ],
+      "category": "solo"
+    },
+    {
+      "youtube": "XnbknuMsN54",
+      "title": "LOOK. #Hearts2Hearts #하츠투하츠 #H2H #JIWOO #지우",
+      "date": "2026-12-04",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=XnbknuMsN54",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "VXMGWeYMPBQ",
+      "title": "나랑 단 둘이 ₊˚⊹ ⁀➴ ᰔ‧₊˚⊹ #IVE #아이브 #GAEUL #가을 #Shorts",
+      "date": "2026-12-04",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=VXMGWeYMPBQ",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "M6fvZ4DgSQg",
+      "title": "첫 디올 쇼 데이를 기억하라 다이브~✧*🍀｜[IVE LOG] DIOR과 함께 장원영한 하루 보내기 ꈍ◡ꈍ)♡ꕀ. | NYOUNG LOG PREVIEW #Shorts",
+      "date": "2026-12-04",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=M6fvZ4DgSQg",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "9L-GWtbmt9g",
+      "title": "럽식 3일 l CHAERYEONG \"Lovesick\" BEHIND #2",
+      "date": "2026-12-04",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=9L-GWtbmt9g",
+      "description": "럽식 3일 l CHAERYEONG \"Lovesick\" BEHIND #2 \n\nCHAERYEONG 'Lovesick'\nhttp://CHAERYEONG.lnk.to/Lovesick\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY #채령 #Chaeryeong_Lovesick\n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
     {
       "youtube": "rrR2qoJUtJk",
       "title": "숨 참고 PUBG #IVE #아이브 #TH3SQD #Renegade #PUBG #Shorts",
@@ -269,7 +358,7 @@ window.IC_YOUTUBE = {
       "date": "2026-12-02",
       "publisher": "A2O LITE · YouTube",
       "source": "https://www.youtube.com/watch?v=egpOWzNwCOc",
-      "description": "A2O LITE 가을 소풍? 분석중~ 🪁 Ep.2\n\nA2O LITE Official\nYouTube: https://www.youtube.com/@A2OLITE\nX: https://twitter.com/A2O_LITE\nInstagram: https://www.instagram.com/a2o.lite/\nTikTok: https://www.tiktok.com/@a2o.lite\nWeibo: https://weibo.com/u/8428908687\nDouyin: https://v.douyin.com/ZzHgu4mfISQ/\n\nA2O WORLD Official\nWebsite: https://www.a2oentertainment.world/\nYouTube: https://www.youtube.com/@a2oworld\nX: https://twitter.com/A2OWORLD\nInstagram: https://www.instagram.com/a2o.world/\nWeibo: https://weibo.com/u/7448795925\nBilibili: https://space.bilibili.com/670061998\n\n#A2O #A2OLITE #NEON #ZalLife\n\n© 2026 A2O Entertainment. All Rights Reserved.",
+      "description": "A2O LITE 가을 소풍? 분석중~ 🪁 Ep.2\n\nA2O LITE Official\nYouTube: https://www.youtube.com/@A2OLITE\nX: https://twitter.com/A2O_LITE\nInstagram: https://www.instagram.com/a2o.lite/\nTikTok: https://www.tiktok.com/@a2o.lite\nWeibo: https://weibo.com/u/8428908687\nDouyin: https://v.douyin.com/ZzHgu4mfISQ/\n\nA2O WORLD Official\nWebsite: https://www.a2oentertainment.world/\nYouTube: https://www.youtube.com/@A2OWORLD\nX: https://twitter.com/A2OWORLD\nInstagram: https://www.instagram.com/a2o.world/\nWeibo: https://weibo.com/u/7448795925\nBilibili: https://space.bilibili.com/670061998\n\n#A2O #A2OLITE #NEON #ZalLife\n\n© 2026 A2O Entertainment. All Rights Reserved.",
       "sources": [
         "yt:UCw98hcIDLRffhOC1_ttd4Zg"
       ]
