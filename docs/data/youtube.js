@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-05T22:03:05+08:00",
+  "updatedAt": "2026-12-06T05:39:59+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-05T22:02:57+08:00",
+      "checkedAt": "2026-12-06T05:39:52+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T22:02:58+08:00",
+      "lastSuccessAt": "2026-12-06T05:39:52+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-05T22:02:58+08:00",
+      "checkedAt": "2026-12-06T05:39:53+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T22:02:58+08:00",
+      "lastSuccessAt": "2026-12-06T05:39:53+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-05T22:02:59+08:00",
+      "checkedAt": "2026-12-06T05:39:53+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T22:02:59+08:00",
+      "lastSuccessAt": "2026-12-06T05:39:54+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-05T22:03:00+08:00",
+      "checkedAt": "2026-12-06T05:39:54+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T22:03:00+08:00",
+      "lastSuccessAt": "2026-12-06T05:39:54+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-05T22:03:01+08:00",
+      "checkedAt": "2026-12-06T05:39:55+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T22:03:02+08:00",
+      "lastSuccessAt": "2026-12-06T05:39:55+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-05T22:03:02+08:00",
+      "checkedAt": "2026-12-06T05:39:56+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T22:03:03+08:00",
+      "lastSuccessAt": "2026-12-06T05:39:56+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-05T22:03:03+08:00",
+      "checkedAt": "2026-12-06T05:39:57+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T22:03:04+08:00",
+      "lastSuccessAt": "2026-12-06T05:39:57+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-05T22:03:04+08:00",
+      "checkedAt": "2026-12-06T05:39:58+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T22:03:04+08:00",
+      "lastSuccessAt": "2026-12-06T05:39:58+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-05T22:03:05+08:00",
+      "checkedAt": "2026-12-06T05:39:59+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T22:03:05+08:00",
+      "lastSuccessAt": "2026-12-06T05:39:59+08:00",
       "recentCount": 15
     }
   ],
@@ -164,6 +164,17 @@ window.IC_YOUTUBE = {
       ]
     },
     {
+      "youtube": "hwnNIMlVd7M",
+      "title": "2026 AAA 🏆🖤",
+      "date": "2026-12-05",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=hwnNIMlVd7M",
+      "description": "#RESCENE #리센느 #リセンヌ \n#challenge #2026AAA",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
       "youtube": "YocR9Jw20n8",
       "title": "나만 믿어",
       "date": "2026-12-05",
@@ -185,6 +196,17 @@ window.IC_YOUTUBE = {
         "yt:UCWpY0eSJtyO-qNAPbKFRSSg"
       ],
       "category": "solo"
+    },
+    {
+      "youtube": "2tOkD2nREyk",
+      "title": "THAT'S A NO NO - 𝘿𝙖𝙣𝙘𝙚 𝘽𝙧𝙚𝙖𝙠 #ITZY #YEJI #RYUJIN #THATSANONO #AAA2026 #shorts",
+      "date": "2026-12-05",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=2tOkD2nREyk",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
     },
     {
       "youtube": "1SJ8UCUuDv8",
