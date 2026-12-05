@@ -356841,7 +356841,7 @@ window.IC_VIDEO_RESOLUTIONS = {
     }
   },
   "failures": {},
-  "updatedAt": "2026-12-05T22:07:49+08:00",
+  "updatedAt": "2026-12-05T22:09:53+08:00",
   "status": {
     "checkedAt": "2026-12-05T22:07:49+08:00",
     "attempted": 160,
@@ -359226,58 +359226,57 @@ window.IC_VIDEO_RESOLUTIONS = {
       "height": 2160,
       "duration": 599,
       "checkedAt": "2026-12-05T12:24:10+08:00"
-    }
-  },
-  "youtubeFailures": {
+    },
     "wVoQWYRpQ1s": {
-      "attempts": 1,
-      "checkedAt": "2026-12-05T21:20:20+08:00",
-      "retryAfter": "2026-12-12T21:20:20+08:00",
-      "error": "视频暂不可公开播放"
+      "width": 2160,
+      "height": 3840,
+      "duration": 14,
+      "checkedAt": "2026-12-05T22:09:35+08:00"
     },
     "r5vtIZQ-mpw": {
-      "attempts": 1,
-      "checkedAt": "2026-12-05T21:20:22+08:00",
-      "retryAfter": "2026-12-12T21:20:22+08:00",
-      "error": "视频暂不可公开播放"
+      "width": 2160,
+      "height": 3840,
+      "duration": 22,
+      "checkedAt": "2026-12-05T22:09:37+08:00"
     },
     "jmyIwxKuegs": {
-      "attempts": 1,
-      "checkedAt": "2026-12-05T21:20:24+08:00",
-      "retryAfter": "2026-12-12T21:20:24+08:00",
-      "error": "视频暂不可公开播放"
+      "width": 2560,
+      "height": 1440,
+      "duration": 6340,
+      "checkedAt": "2026-12-05T22:09:40+08:00"
     },
     "YocR9Jw20n8": {
-      "attempts": 1,
-      "checkedAt": "2026-12-05T21:20:25+08:00",
-      "retryAfter": "2026-12-12T21:20:25+08:00",
-      "error": "视频暂不可公开播放"
+      "width": 1080,
+      "height": 1920,
+      "duration": 11,
+      "checkedAt": "2026-12-05T22:09:44+08:00"
     },
     "U7ZZYmDRVus": {
-      "attempts": 1,
-      "checkedAt": "2026-12-05T21:20:26+08:00",
-      "retryAfter": "2026-12-12T21:20:26+08:00",
-      "error": "视频暂不可公开播放"
+      "width": 2160,
+      "height": 3840,
+      "duration": 148,
+      "checkedAt": "2026-12-05T22:09:48+08:00"
     },
     "1SJ8UCUuDv8": {
-      "attempts": 1,
-      "checkedAt": "2026-12-05T21:20:28+08:00",
-      "retryAfter": "2026-12-12T21:20:28+08:00",
-      "error": "视频暂不可公开播放"
+      "width": 2160,
+      "height": 3840,
+      "duration": 11,
+      "checkedAt": "2026-12-05T22:09:50+08:00"
     },
     "02OAI74fwiA": {
-      "attempts": 1,
-      "checkedAt": "2026-12-05T21:20:29+08:00",
-      "retryAfter": "2026-12-12T21:20:29+08:00",
-      "error": "视频暂不可公开播放"
+      "width": 2160,
+      "height": 3840,
+      "duration": 27,
+      "checkedAt": "2026-12-05T22:09:52+08:00"
     }
   },
+  "youtubeFailures": {},
   "youtubeStatus": {
-    "checkedAt": "2026-12-05T22:07:49+08:00",
-    "attempted": 0,
-    "succeeded": 0,
+    "checkedAt": "2026-12-05T22:09:53+08:00",
+    "attempted": 7,
+    "succeeded": 7,
     "blocked": false,
-    "known": 396,
+    "known": 403,
     "total": 403
   }
 };
