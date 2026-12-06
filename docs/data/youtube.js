@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-06T05:39:59+08:00",
+  "updatedAt": "2026-12-06T12:17:45+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T05:39:52+08:00",
+      "checkedAt": "2026-12-06T12:17:37+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T05:39:52+08:00",
+      "lastSuccessAt": "2026-12-06T12:17:38+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T05:39:53+08:00",
+      "checkedAt": "2026-12-06T12:17:38+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T05:39:53+08:00",
+      "lastSuccessAt": "2026-12-06T12:17:39+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T05:39:53+08:00",
+      "checkedAt": "2026-12-06T12:17:39+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T05:39:54+08:00",
+      "lastSuccessAt": "2026-12-06T12:17:40+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T05:39:54+08:00",
+      "checkedAt": "2026-12-06T12:17:40+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T05:39:54+08:00",
+      "lastSuccessAt": "2026-12-06T12:17:40+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T05:39:55+08:00",
+      "checkedAt": "2026-12-06T12:17:41+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T05:39:55+08:00",
+      "lastSuccessAt": "2026-12-06T12:17:41+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T05:39:56+08:00",
+      "checkedAt": "2026-12-06T12:17:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T05:39:56+08:00",
+      "lastSuccessAt": "2026-12-06T12:17:42+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T05:39:57+08:00",
+      "checkedAt": "2026-12-06T12:17:43+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T05:39:57+08:00",
+      "lastSuccessAt": "2026-12-06T12:17:43+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T05:39:58+08:00",
+      "checkedAt": "2026-12-06T12:17:44+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T05:39:58+08:00",
+      "lastSuccessAt": "2026-12-06T12:17:44+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,35 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-06T05:39:59+08:00",
+      "checkedAt": "2026-12-06T12:17:45+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T05:39:59+08:00",
+      "lastSuccessAt": "2026-12-06T12:17:45+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "eCoFnUeAo_8",
+      "title": "고마워요 하츄 #Hearts2Hearts #하츠투하츠 #H2H #AAA #AAA2026",
+      "date": "2026-12-06",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=eCoFnUeAo_8",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "V6kDYzflRT4",
+      "title": "I need #원필 선배님과의 #LovesickChallenge right now 💕🤒 #ITZY #CHAERYEONG #DAY6 #데이식스 #WONPIL",
+      "date": "2026-12-06",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=V6kDYzflRT4",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
     {
       "youtube": "wVoQWYRpQ1s",
       "title": "잡으러 갈 거야 🐯💢 #IVE #아이브 #LEESEO #이서 #Shorts",
