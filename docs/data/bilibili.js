@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-12-06T12:19:36+08:00",
+  "updatedAt": "2026-12-06T12:21:08+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -72,12 +72,12 @@ window.IC_BILIBILI = {
       "url": "https://space.bilibili.com/15774483/dynamic",
       "artists": [],
       "platform": "bilibili",
-      "status": "error",
-      "checkedAt": "2026-12-06T12:18:00+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-06T12:21:05+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-12-06T12:17:47+08:00",
-        "lastSuccessAt": "2026-12-06T05:40:08+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-06T12:20:59+08:00",
+        "lastSuccessAt": "2026-12-06T12:21:00+08:00",
         "headBvids": [
           "BV1S1kbzpEy5",
           "BV1JAktzPEGM",
@@ -111,21 +111,22 @@ window.IC_BILIBILI = {
           "BV1XZsN6NEoG"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 75,
         "total": 2191,
-        "pagesFetched": []
+        "pagesFetched": [
+          1
+        ],
+        "nextPage": 75,
+        "complete": false
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-06T12:17:54+08:00",
-        "lastSuccessAt": "2026-12-06T05:40:16+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-06T12:21:00+08:00",
+        "lastSuccessAt": "2026-12-06T12:21:05+08:00",
         "headId": "1278181949518643207",
         "historyOffset": "1138759399731363848",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -404,8 +405,8 @@ window.IC_BILIBILI = {
         "wonhee"
       ],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-06T12:19:07+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-06T12:21:08+08:00",
       "uploads": {
         "status": "ok",
         "checkedAt": "2026-12-06T12:18:53+08:00",
@@ -452,15 +453,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-06T12:19:01+08:00",
-        "lastSuccessAt": "2026-12-05T22:04:39+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-06T12:21:05+08:00",
+        "lastSuccessAt": "2026-12-06T12:21:08+08:00",
         "headId": "1277569006131216385",
         "historyOffset": "1135753854631018533",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
