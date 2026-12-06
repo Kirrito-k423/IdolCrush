@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-06T12:17:45+08:00",
+  "updatedAt": "2026-12-06T21:22:10+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T12:17:37+08:00",
+      "checkedAt": "2026-12-06T21:22:03+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T12:17:38+08:00",
+      "lastSuccessAt": "2026-12-06T21:22:03+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T12:17:38+08:00",
+      "checkedAt": "2026-12-06T21:22:03+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T12:17:39+08:00",
+      "lastSuccessAt": "2026-12-06T21:22:04+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T12:17:39+08:00",
+      "checkedAt": "2026-12-06T21:22:04+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T12:17:40+08:00",
+      "lastSuccessAt": "2026-12-06T21:22:05+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T12:17:40+08:00",
+      "checkedAt": "2026-12-06T21:22:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T12:17:40+08:00",
+      "lastSuccessAt": "2026-12-06T21:22:05+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T12:17:41+08:00",
+      "checkedAt": "2026-12-06T21:22:06+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T12:17:41+08:00",
+      "lastSuccessAt": "2026-12-06T21:22:06+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T12:17:42+08:00",
+      "checkedAt": "2026-12-06T21:22:07+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T12:17:42+08:00",
+      "lastSuccessAt": "2026-12-06T21:22:07+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T12:17:43+08:00",
+      "checkedAt": "2026-12-06T21:22:08+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T12:17:43+08:00",
+      "lastSuccessAt": "2026-12-06T21:22:08+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-06T12:17:44+08:00",
+      "checkedAt": "2026-12-06T21:22:09+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T12:17:44+08:00",
+      "lastSuccessAt": "2026-12-06T21:22:09+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,47 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-06T12:17:45+08:00",
+      "checkedAt": "2026-12-06T21:22:10+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T12:17:45+08:00",
+      "lastSuccessAt": "2026-12-06T21:22:10+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "wLJGvcudf4s",
+      "title": "#체포하겠어 🚨 with @SBSRunningMan  🏃 #You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-12-06",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=wLJGvcudf4s",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "uW__4RmRrGA",
+      "title": "#다현 선배님과 𝑦𝑜𝑢 𝑘𝑛𝑜𝑤 𝑦𝑜𝑢 𝑔𝑜𝑡𝑡𝑎 #LovesickChallenge ♟️🖤 #ITZY #CHAERYEONG #TWICE #DAHYUN",
+      "date": "2026-12-06",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=uW__4RmRrGA",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "fnL5kiz1Q6I",
+      "title": "원이가 예측한 미래",
+      "date": "2026-12-06",
+      "publisher": "WONI 个人频道 · YouTube",
+      "source": "https://www.youtube.com/watch?v=fnL5kiz1Q6I",
+      "description": "솔파스튜디오 제작\nⓒ2026. Solfa Studio All rights reserved.",
+      "sources": [
+        "yt:UCWpY0eSJtyO-qNAPbKFRSSg"
+      ],
+      "category": "solo"
+    },
     {
       "youtube": "eCoFnUeAo_8",
       "title": "고마워요 하츄 #Hearts2Hearts #하츠투하츠 #H2H #AAA #AAA2026",
@@ -150,6 +184,28 @@ window.IC_YOUTUBE = {
       "description": "",
       "sources": [
         "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "8ILdIH87JnM",
+      "title": "산타 탱 #Hearts2Hearts #H2H #LemonTang #YE_ON #예온",
+      "date": "2026-12-06",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=8ILdIH87JnM",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "4dwVI_fg3AM",
+      "title": "고양이 귀여워하는 중",
+      "date": "2026-12-06",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=4dwVI_fg3AM",
+      "description": "#LIV #리브 #リブ\n#MAY #메이 #メイ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
       ]
     },
     {
