@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-12-07T12:19:29+08:00",
+  "updatedAt": "2026-12-07T12:21:19+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -73,12 +73,13 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-07T12:17:56+08:00",
+      "checkedAt": "2026-12-07T12:21:12+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-12-07T12:17:41+08:00",
-        "lastSuccessAt": "2026-12-07T05:35:23+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-07T12:21:11+08:00",
+        "lastSuccessAt": "2026-12-07T12:21:12+08:00",
         "headBvids": [
+          "BV155CVzpEt2",
           "BV1tHCuzwECx",
           "BV1S1kbzpEy5",
           "BV1JAktzPEGM",
@@ -107,14 +108,15 @@ window.IC_BILIBILI = {
           "BV1NSsm6rEyb",
           "BV1rWs66LEJC",
           "BV1Hysr6DEqu",
-          "BV1BasM6SE34",
-          "BV1EVsu6QEsb"
+          "BV1BasM6SE34"
         ],
         "pending": [],
-        "error": "HTTP 412",
+        "total": 2193,
+        "pagesFetched": [
+          1
+        ],
         "nextPage": 75,
-        "total": 2192,
-        "pagesFetched": []
+        "complete": false
       },
       "dynamic": {
         "status": "partial",
@@ -608,11 +610,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-07T12:19:28+08:00",
+      "checkedAt": "2026-12-07T12:21:19+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-12-07T12:19:12+08:00",
-        "lastSuccessAt": "2026-12-07T05:36:40+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-07T12:21:12+08:00",
+        "lastSuccessAt": "2026-12-07T12:21:19+08:00",
         "headBvids": [
           "BV1hVkxzmEHR",
           "BV1XFkkzhEFv",
@@ -646,10 +648,12 @@ window.IC_BILIBILI = {
           "BV1QEWg6VEVm"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 24,
         "total": 671,
-        "pagesFetched": []
+        "pagesFetched": [
+          1
+        ],
+        "nextPage": 24,
+        "complete": false
       },
       "dynamic": {
         "status": "partial",
@@ -778,6 +782,10 @@ window.IC_BILIBILI = {
           "uid": "15774483",
           "kind": "dynamic",
           "url": "https://t.bilibili.com/1278882196680081408"
+        },
+        {
+          "uid": "15774483",
+          "kind": "upload"
         }
       ]
     },
