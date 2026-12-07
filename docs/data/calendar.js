@@ -1,5 +1,5 @@
 window.IC_CALENDAR = {
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "curatedAt": "2026-11-17",
   "sources": [
     {
@@ -8,8 +8,8 @@ window.IC_CALENDAR = {
       "publisher": "IVE 日本官网",
       "url": "https://ive-official.jp/mob/news/diarKiji.php?site=DIVE&cd=SCHEDULE",
       "topic": "节目",
-      "checkedAt": "2026-12-06",
-      "attemptedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
+      "attemptedAt": "2026-12-07",
       "status": "ok"
     },
     {
@@ -18,8 +18,8 @@ window.IC_CALENDAR = {
       "publisher": "IVE 日本官网",
       "url": "https://ive-official.jp/mob/news/diarKiji.php?site=DIVE&cd=DISCOGRAPHY",
       "topic": "发行",
-      "checkedAt": "2026-12-06",
-      "attemptedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
+      "attemptedAt": "2026-12-07",
       "status": "ok"
     },
     {
@@ -28,8 +28,8 @@ window.IC_CALENDAR = {
       "publisher": "ILLIT 日本官网",
       "url": "https://illit-official.jp/schedule",
       "topic": "节目",
-      "checkedAt": "2026-12-06",
-      "attemptedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
+      "attemptedAt": "2026-12-07",
       "status": "ok"
     },
     {
@@ -38,8 +38,8 @@ window.IC_CALENDAR = {
       "publisher": "环球音乐日本",
       "url": "https://www.universal-music.co.jp/meovv/news/",
       "topic": "节目",
-      "checkedAt": "2026-12-06",
-      "attemptedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
+      "attemptedAt": "2026-12-07",
       "status": "ok"
     },
     {
@@ -48,8 +48,8 @@ window.IC_CALENDAR = {
       "publisher": "环球音乐日本",
       "url": "https://www.universal-music.co.jp/meovv/discography/",
       "topic": "发行",
-      "checkedAt": "2026-12-06",
-      "attemptedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
+      "attemptedAt": "2026-12-07",
       "status": "ok"
     },
     {
@@ -58,8 +58,8 @@ window.IC_CALENDAR = {
       "publisher": "ILLIT 日本官网",
       "url": "https://illit-official.jp/discography",
       "topic": "发行",
-      "checkedAt": "2026-12-06",
-      "attemptedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
+      "attemptedAt": "2026-12-07",
       "status": "ok"
     },
     {
@@ -68,8 +68,8 @@ window.IC_CALENDAR = {
       "publisher": "SBS",
       "url": "https://programs.sbs.co.kr/enter/gayo/vods/54767",
       "topic": "节目",
-      "checkedAt": "2026-12-06",
-      "attemptedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
+      "attemptedAt": "2026-12-07",
       "status": "ok"
     }
   ],
@@ -885,6 +885,17 @@ window.IC_CALENDAR = {
       "publisher": "Asia Artist Awards",
       "source": "https://www.asiaartistawards.com/news/2026091405040880740",
       "timezone": "Asia/Taipei"
+    },
+    {
+      "artist": "wonhee",
+      "date": "2026-12-06",
+      "title": "《人气歌谣》舞台 · 체포하겠어",
+      "scope": "团体",
+      "kind": "演出",
+      "publisher": "SBS",
+      "source": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000640803",
+      "timezone": "Asia/Seoul",
+      "feed": "sbs-stages"
     },
     {
       "artist": "wonyoung",
