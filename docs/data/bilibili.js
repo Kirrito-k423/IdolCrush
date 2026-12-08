@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-12-08T22:06:09+08:00",
+  "updatedAt": "2026-12-08T22:07:52+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -73,8 +73,8 @@ window.IC_BILIBILI = {
       "url": "https://space.bilibili.com/15774483/dynamic",
       "artists": [],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-08T22:04:30+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-08T22:07:51+08:00",
       "uploads": {
         "status": "ok",
         "checkedAt": "2026-12-08T22:04:23+08:00",
@@ -121,15 +121,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-08T22:04:25+08:00",
-        "lastSuccessAt": "2026-12-08T12:18:12+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-08T22:07:50+08:00",
+        "lastSuccessAt": "2026-12-08T22:07:51+08:00",
         "headId": "1279104547152723969",
         "historyOffset": "1138759399731363848",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -612,12 +611,13 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-08T22:06:07+08:00",
+      "checkedAt": "2026-12-08T22:07:52+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-12-08T22:05:51+08:00",
-        "lastSuccessAt": "2026-12-08T12:20:06+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-08T22:07:51+08:00",
+        "lastSuccessAt": "2026-12-08T22:07:52+08:00",
         "headBvids": [
+          "BV1Aukfz8E1k",
           "BV1hVkxzmEHR",
           "BV1XFkkzhEFv",
           "BV1Nr1azeEqv",
@@ -646,14 +646,15 @@ window.IC_BILIBILI = {
           "BV16kWy6REXt",
           "BV1YtWj6aEaT",
           "BV1VzW36UEn6",
-          "BV15bWu6mEU3",
-          "BV1QEWg6VEVm"
+          "BV15bWu6mEU3"
         ],
         "pending": [],
-        "error": "HTTP 412",
+        "total": 672,
+        "pagesFetched": [
+          1
+        ],
         "nextPage": 24,
-        "total": 671,
-        "pagesFetched": []
+        "complete": false
       },
       "dynamic": {
         "status": "partial",
@@ -878,6 +879,10 @@ window.IC_BILIBILI = {
           "uid": "1185017133",
           "kind": "dynamic",
           "url": "https://t.bilibili.com/1279393503953027176"
+        },
+        {
+          "uid": "1185017133",
+          "kind": "upload"
         }
       ]
     },
