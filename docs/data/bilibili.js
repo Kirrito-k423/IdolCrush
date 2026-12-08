@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-12-08T12:20:14+08:00",
+  "updatedAt": "2026-12-08T12:21:20+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -137,12 +137,12 @@ window.IC_BILIBILI = {
       "url": "https://space.bilibili.com/17379944/dynamic",
       "artists": [],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-08T12:18:28+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-08T12:21:20+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-12-08T12:18:12+08:00",
-        "lastSuccessAt": "2026-12-08T11:17:39+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-08T12:21:12+08:00",
+        "lastSuccessAt": "2026-12-08T12:21:20+08:00",
         "headBvids": [
           "BV1esCMzgEzz",
           "BV1JDCKzyEx5",
@@ -176,10 +176,12 @@ window.IC_BILIBILI = {
           "BV1sbsA67Eci"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 70,
         "total": 2041,
-        "pagesFetched": []
+        "pagesFetched": [
+          1
+        ],
+        "nextPage": 70,
+        "complete": false
       },
       "dynamic": {
         "status": "ok",
