@@ -355885,7 +355885,7 @@ window.IC_VIDEO_RESOLUTIONS = {
           "duration": 192
         }
       ],
-      "checkedAt": "2026-12-01T22:08:14+08:00"
+      "checkedAt": "2026-12-08T23:29:15+08:00"
     },
     "BV1Nr1azeEqv": {
       "width": 1920,
@@ -357835,11 +357835,11 @@ window.IC_VIDEO_RESOLUTIONS = {
     }
   },
   "failures": {},
-  "updatedAt": "2026-12-08T22:09:54+08:00",
+  "updatedAt": "2026-12-08T23:29:15+08:00",
   "status": {
-    "checkedAt": "2026-12-08T22:07:07+08:00",
-    "attempted": 48,
-    "succeeded": 48,
+    "checkedAt": "2026-12-08T23:29:15+08:00",
+    "attempted": 1,
+    "succeeded": 1,
     "blocked": false,
     "known": 9519,
     "total": 9519
@@ -360452,9 +360452,9 @@ window.IC_VIDEO_RESOLUTIONS = {
   },
   "youtubeFailures": {},
   "youtubeStatus": {
-    "checkedAt": "2026-12-08T22:09:54+08:00",
-    "attempted": 3,
-    "succeeded": 3,
+    "checkedAt": "2026-12-08T23:29:15+08:00",
+    "attempted": 0,
+    "succeeded": 0,
     "blocked": false,
     "known": 434,
     "total": 434
