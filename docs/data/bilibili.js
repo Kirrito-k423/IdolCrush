@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-12-08T12:21:20+08:00",
+  "updatedAt": "2026-12-08T22:06:09+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -8,11 +8,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-08T12:17:57+08:00",
+      "checkedAt": "2026-12-08T22:04:23+08:00",
       "uploads": {
-        "status": "partial",
-        "checkedAt": "2026-12-08T12:17:45+08:00",
-        "lastSuccessAt": "2026-12-08T12:17:53+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-08T22:04:16+08:00",
+        "lastSuccessAt": "2026-12-08T22:04:17+08:00",
         "headBvids": [
           "BV1RLkXzcEV6",
           "BV1HyCKzUE91",
@@ -46,22 +46,24 @@ window.IC_BILIBILI = {
           "BV1UWyhzAEko"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 52,
         "total": 1509,
         "pagesFetched": [
-          1
-        ]
+          1,
+          51
+        ],
+        "nextPage": 52,
+        "complete": true
       },
       "dynamic": {
-        "status": "ok",
-        "checkedAt": "2026-12-08T12:17:53+08:00",
-        "lastSuccessAt": "2026-12-08T12:17:57+08:00",
+        "status": "partial",
+        "checkedAt": "2026-12-08T22:04:17+08:00",
+        "lastSuccessAt": "2026-12-08T22:04:23+08:00",
         "headId": "1279053368312987654",
         "historyOffset": "1155853094728237074",
         "historyComplete": false,
         "pending": [],
-        "pagesFetched": 2,
+        "error": "动态暂未返回内容",
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -72,11 +74,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-08T12:18:12+08:00",
+      "checkedAt": "2026-12-08T22:04:30+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-08T12:17:57+08:00",
-        "lastSuccessAt": "2026-12-08T12:18:05+08:00",
+        "checkedAt": "2026-12-08T22:04:23+08:00",
+        "lastSuccessAt": "2026-12-08T22:04:25+08:00",
         "headBvids": [
           "BV1sVkQzCERC",
           "BV1ZgkXzeEYG",
@@ -119,15 +121,15 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "partial",
-        "checkedAt": "2026-12-08T12:18:05+08:00",
+        "status": "error",
+        "checkedAt": "2026-12-08T22:04:25+08:00",
         "lastSuccessAt": "2026-12-08T12:18:12+08:00",
         "headId": "1279104547152723969",
         "historyOffset": "1138759399731363848",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 1,
+        "pagesFetched": 0,
         "videosAdded": 0
       }
     },
@@ -138,11 +140,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "ok",
-      "checkedAt": "2026-12-08T12:21:20+08:00",
+      "checkedAt": "2026-12-08T22:04:34+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-08T12:21:12+08:00",
-        "lastSuccessAt": "2026-12-08T12:21:20+08:00",
+        "checkedAt": "2026-12-08T22:04:30+08:00",
+        "lastSuccessAt": "2026-12-08T22:04:32+08:00",
         "headBvids": [
           "BV1esCMzgEzz",
           "BV1JDCKzyEx5",
@@ -178,17 +180,18 @@ window.IC_BILIBILI = {
         "pending": [],
         "total": 2041,
         "pagesFetched": [
-          1
+          1,
+          69
         ],
         "nextPage": 70,
-        "complete": false
+        "complete": true
       },
       "dynamic": {
         "status": "ok",
-        "checkedAt": "2026-12-08T12:18:19+08:00",
-        "lastSuccessAt": "2026-12-08T12:18:28+08:00",
+        "checkedAt": "2026-12-08T22:04:32+08:00",
+        "lastSuccessAt": "2026-12-08T22:04:34+08:00",
         "headId": "1279102275073081369",
-        "historyOffset": "1173021921530347524",
+        "historyOffset": "1171877097967190018",
         "historyComplete": false,
         "pending": [],
         "pagesFetched": 2,
@@ -202,11 +205,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-08T12:18:40+08:00",
+      "checkedAt": "2026-12-08T22:04:48+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-08T12:18:28+08:00",
-        "lastSuccessAt": "2026-12-08T12:18:31+08:00",
+        "checkedAt": "2026-12-08T22:04:34+08:00",
+        "lastSuccessAt": "2026-12-08T22:04:37+08:00",
         "headBvids": [
           "BV1u1kQzQE3C",
           "BV1HPkCzmEhB",
@@ -250,8 +253,8 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-12-08T12:18:31+08:00",
-        "lastSuccessAt": "2026-12-08T12:18:40+08:00",
+        "checkedAt": "2026-12-08T22:04:37+08:00",
+        "lastSuccessAt": "2026-12-08T22:04:48+08:00",
         "headId": "1279104375346692114",
         "historyOffset": "1116576924478472212",
         "historyComplete": false,
@@ -268,12 +271,18 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-08T12:18:59+08:00",
+      "checkedAt": "2026-12-08T22:05:00+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-08T12:18:40+08:00",
-        "lastSuccessAt": "2026-12-08T12:18:48+08:00",
+        "checkedAt": "2026-12-08T22:04:48+08:00",
+        "lastSuccessAt": "2026-12-08T22:04:54+08:00",
         "headBvids": [
+          "BV1KEC8zREz1",
+          "BV1xxCFzBE9s",
+          "BV11sCFzMEo3",
+          "BV11xCFzqE9q",
+          "BV1kaCFzYEEr",
+          "BV1XGCFzjEmV",
           "BV1JwCVzhEVN",
           "BV1jMCVz4En3",
           "BV1CRCGzKEJe",
@@ -297,16 +306,10 @@ window.IC_BILIBILI = {
           "BV18pykzYEgT",
           "BV18HykzPEZz",
           "BV12bykzbEfk",
-          "BV14w1wzUEv3",
-          "BV1cZ1wz3EuA",
-          "BV1RJyvzHEL1",
-          "BV11nyiz6Eso",
-          "BV18xyYz6EC3",
-          "BV1B2yhz7E4j",
-          "BV1fRyxziEPR"
+          "BV14w1wzUEv3"
         ],
         "pending": [],
-        "total": 1148,
+        "total": 1154,
         "pagesFetched": [
           1,
           39
@@ -316,9 +319,9 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-12-08T12:18:48+08:00",
-        "lastSuccessAt": "2026-12-08T12:18:59+08:00",
-        "headId": "1278767731466829832",
+        "checkedAt": "2026-12-08T22:04:54+08:00",
+        "lastSuccessAt": "2026-12-08T22:05:00+08:00",
+        "headId": "1279459255618895881",
         "historyOffset": "1140418605723156480",
         "historyComplete": false,
         "pending": [],
@@ -337,11 +340,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-08T12:19:18+08:00",
+      "checkedAt": "2026-12-08T22:05:10+08:00",
       "uploads": {
-        "status": "partial",
-        "checkedAt": "2026-12-08T12:18:59+08:00",
-        "lastSuccessAt": "2026-12-08T12:19:10+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-08T22:05:00+08:00",
+        "lastSuccessAt": "2026-12-08T22:05:04+08:00",
         "headBvids": [
           "BV1gpkXz4EQy",
           "BV1q7k1z2EPm",
@@ -375,17 +378,18 @@ window.IC_BILIBILI = {
           "BV1Afni6wEUA"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 11,
         "total": 298,
         "pagesFetched": [
-          1
-        ]
+          1,
+          10
+        ],
+        "nextPage": 11,
+        "complete": true
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-12-08T12:19:10+08:00",
-        "lastSuccessAt": "2026-12-08T12:19:18+08:00",
+        "checkedAt": "2026-12-08T22:05:04+08:00",
+        "lastSuccessAt": "2026-12-08T22:05:10+08:00",
         "headId": "1279099676601090081",
         "historyOffset": "1132754249497706519",
         "historyComplete": false,
@@ -404,12 +408,13 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-08T12:19:28+08:00",
+      "checkedAt": "2026-12-08T22:05:21+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-08T12:19:18+08:00",
-        "lastSuccessAt": "2026-12-08T12:19:20+08:00",
+        "checkedAt": "2026-12-08T22:05:10+08:00",
+        "lastSuccessAt": "2026-12-08T22:05:13+08:00",
         "headBvids": [
+          "BV1fEkfzpEzz",
           "BV1MtkrzWEEr",
           "BV1JQ1Xz7Erp",
           "BV1ZY1MzQEz9",
@@ -438,23 +443,23 @@ window.IC_BILIBILI = {
           "BV1UNxG6mEgo",
           "BV1zSnt6NEYw",
           "BV1imnd6gEHz",
-          "BV1hAHg6qEwA",
-          "BV1XQnH6zE4b"
+          "BV1hAHg6qEwA"
         ],
         "pending": [],
-        "total": 480,
+        "total": 481,
         "pagesFetched": [
           1,
-          16
+          16,
+          17
         ],
-        "nextPage": 17,
+        "nextPage": 18,
         "complete": true
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-12-08T12:19:20+08:00",
-        "lastSuccessAt": "2026-12-08T12:19:28+08:00",
-        "headId": "1277569006131216385",
+        "checkedAt": "2026-12-08T22:05:13+08:00",
+        "lastSuccessAt": "2026-12-08T22:05:21+08:00",
+        "headId": "1279409030251413712",
         "historyOffset": "1135753854631018533",
         "historyComplete": false,
         "pending": [],
@@ -472,11 +477,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-08T12:19:50+08:00",
+      "checkedAt": "2026-12-08T22:05:31+08:00",
       "uploads": {
-        "status": "partial",
-        "checkedAt": "2026-12-08T12:19:28+08:00",
-        "lastSuccessAt": "2026-12-08T12:19:43+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-08T22:05:21+08:00",
+        "lastSuccessAt": "2026-12-08T22:05:25+08:00",
         "headBvids": [
           "BV1Szk4zUEyu",
           "BV1HM1CzdEi4",
@@ -510,17 +515,18 @@ window.IC_BILIBILI = {
           "BV1QgHq62EPW"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 11,
         "total": 275,
         "pagesFetched": [
-          1
-        ]
+          1,
+          10
+        ],
+        "nextPage": 11,
+        "complete": true
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-12-08T12:19:43+08:00",
-        "lastSuccessAt": "2026-12-08T12:19:50+08:00",
+        "checkedAt": "2026-12-08T22:05:25+08:00",
+        "lastSuccessAt": "2026-12-08T22:05:31+08:00",
         "headId": "1279022367241142273",
         "historyOffset": "1132065113411420160",
         "historyComplete": false,
@@ -539,12 +545,13 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-08T12:20:02+08:00",
+      "checkedAt": "2026-12-08T22:05:51+08:00",
       "uploads": {
-        "status": "ok",
-        "checkedAt": "2026-12-08T12:19:50+08:00",
-        "lastSuccessAt": "2026-12-08T12:19:53+08:00",
+        "status": "partial",
+        "checkedAt": "2026-12-08T22:05:31+08:00",
+        "lastSuccessAt": "2026-12-08T22:05:40+08:00",
         "headBvids": [
+          "BV1Pukfz8EuL",
           "BV1m1k4zyExP",
           "BV1Dc14zxEoL",
           "BV1qSyhzLEm9",
@@ -573,23 +580,21 @@ window.IC_BILIBILI = {
           "BV1AxhB6ZE22",
           "BV1T3h16HE8U",
           "BV1ECeS6dEcq",
-          "BV1QUYj6JEPa",
-          "BV1MPt16LE1x"
+          "BV1QUYj6JEPa"
         ],
         "pending": [],
-        "total": 260,
-        "pagesFetched": [
-          1,
-          9
-        ],
+        "error": "HTTP 412",
         "nextPage": 10,
-        "complete": true
+        "total": 261,
+        "pagesFetched": [
+          1
+        ]
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-12-08T12:19:53+08:00",
-        "lastSuccessAt": "2026-12-08T12:20:02+08:00",
-        "headId": "1277982310835159096",
+        "checkedAt": "2026-12-08T22:05:40+08:00",
+        "lastSuccessAt": "2026-12-08T22:05:51+08:00",
+        "headId": "1279367278868037637",
         "historyOffset": "1136927755083972646",
         "historyComplete": false,
         "pending": [],
@@ -607,10 +612,10 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-08T12:20:12+08:00",
+      "checkedAt": "2026-12-08T22:06:07+08:00",
       "uploads": {
-        "status": "ok",
-        "checkedAt": "2026-12-08T12:20:02+08:00",
+        "status": "error",
+        "checkedAt": "2026-12-08T22:05:51+08:00",
         "lastSuccessAt": "2026-12-08T12:20:06+08:00",
         "headBvids": [
           "BV1hVkxzmEHR",
@@ -645,25 +650,22 @@ window.IC_BILIBILI = {
           "BV1QEWg6VEVm"
         ],
         "pending": [],
-        "total": 671,
-        "pagesFetched": [
-          1,
-          23
-        ],
+        "error": "HTTP 412",
         "nextPage": 24,
-        "complete": true
+        "total": 671,
+        "pagesFetched": []
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-12-08T12:20:06+08:00",
-        "lastSuccessAt": "2026-12-08T12:20:12+08:00",
-        "headId": "1277925449783050241",
+        "checkedAt": "2026-12-08T22:05:58+08:00",
+        "lastSuccessAt": "2026-12-08T22:06:07+08:00",
+        "headId": "1279393503953027176",
         "historyOffset": "1136216456991604770",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
         "pagesFetched": 1,
-        "videosAdded": 0
+        "videosAdded": 1
       }
     },
     {
@@ -675,11 +677,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "ok",
-      "checkedAt": "2026-12-08T12:20:14+08:00",
+      "checkedAt": "2026-12-08T22:06:09+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-08T12:20:12+08:00",
-        "lastSuccessAt": "2026-12-08T12:20:13+08:00",
+        "checkedAt": "2026-12-08T22:06:07+08:00",
+        "lastSuccessAt": "2026-12-08T22:06:08+08:00",
         "headBvids": [
           "BV1sn1kzZEE3",
           "BV1vGykzgEyP",
@@ -703,8 +705,8 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "ok",
-        "checkedAt": "2026-12-08T12:20:13+08:00",
-        "lastSuccessAt": "2026-12-08T12:20:14+08:00",
+        "checkedAt": "2026-12-08T22:06:08+08:00",
+        "lastSuccessAt": "2026-12-08T22:06:09+08:00",
         "headId": "1277197946699382887",
         "historyOffset": "",
         "historyComplete": true,
@@ -715,6 +717,218 @@ window.IC_BILIBILI = {
     }
   ],
   "videos": [
+    {
+      "bvid": "BV1xxCFzBE9s",
+      "title": "【申有娜 YUNA】ITZY 261205丨台湾高雄 2026 AAA 颁奖典礼 Day2 4K直拍合集",
+      "date": "2026-12-08",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV1xxCFzBE9s/",
+      "cover": "https://i2.hdslb.com/bfs/archive/6908bfd46ed2fd232257cd445b353dd00f8522ab.jpg",
+      "duration": "5:26",
+      "description": "",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
+          "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1279457030782844953"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1kaCFzYEEr",
+      "title": "【郑伊安 IAN】Hearts2Hearts 261204丨台湾高雄 2026 AAA 颁奖典礼 Day1 4K直拍合集",
+      "date": "2026-12-08",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV1kaCFzYEEr/",
+      "cover": "https://i0.hdslb.com/bfs/archive/648cf522b3c3c9a4bd220dacb802c5ebe13a60be.jpg",
+      "duration": "5:49",
+      "description": "",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
+          "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1279452327825113093"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1fEkfzpEzz",
+      "title": "恭请您进入粉色监狱 l 'You're Under Arrest' Challenge 幕后花絮 2",
+      "date": "2026-12-08",
+      "publisher": "ILLIT 官号",
+      "source": "https://www.bilibili.com/video/BV1fEkfzpEzz/",
+      "cover": "https://i2.hdslb.com/bfs/archive/1ef3b4d4be64f00ab89074b039f974d9891d7f53.jpg",
+      "duration": "26:32",
+      "description": "",
+      "sources": [
+        "3546608109095338"
+      ],
+      "provenance": [
+        {
+          "uid": "3546608109095338",
+          "kind": "upload"
+        },
+        {
+          "uid": "3546608109095338",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1279409030251413712"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1XGCFzjEmV",
+      "title": "【李守彬 SUI】KiiiKiii 261205丨台湾高雄 2026 AAA 颁奖典礼 Day2 4K直拍合集",
+      "date": "2026-12-08",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV1XGCFzjEmV/",
+      "cover": "https://i2.hdslb.com/bfs/archive/5446c9995f5481535744c64b7b8ba079feffcca6.jpg",
+      "duration": "1:27",
+      "description": "",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
+          "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1279447126573580291"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Pukfz8EuL",
+      "title": "【RESCENE】 ‘PULSE’ Showcase幕后花絮",
+      "date": "2026-12-08",
+      "publisher": "RESCENE 官号",
+      "source": "https://www.bilibili.com/video/BV1Pukfz8EuL/",
+      "cover": "https://i1.hdslb.com/bfs/archive/7384048c72428560c514ae0d068f329347b776ee.jpg",
+      "duration": "23:04",
+      "description": "RESCENE ‘PULSE’ Showcase幕后花絮",
+      "sources": [
+        "3546595561834774"
+      ],
+      "provenance": [
+        {
+          "uid": "3546595561834774",
+          "kind": "upload"
+        },
+        {
+          "uid": "3546595561834774",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1279367278868037637"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1KEC8zREz1",
+      "title": "【许智媛 Jiwon】261207 最新回归曲 'TAKE ME BACK' 4K直拍 ｜SHOW K-POP",
+      "date": "2026-12-08",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV1KEC8zREz1/",
+      "cover": "https://i0.hdslb.com/bfs/archive/785aa0d44cdbf101f64e5f22c963d12355c81660.jpg",
+      "duration": "4:06",
+      "description": "",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
+          "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1279459255618895881"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Aukfz8E1k",
+      "title": "[ITZY?ITZY!] EP 279 | Chaeryeong RAIVE 广告幕后花絮",
+      "date": "2026-12-08",
+      "publisher": "ITZY",
+      "source": "https://www.bilibili.com/video/BV1Aukfz8E1k/",
+      "cover": "https://i2.hdslb.com/bfs/archive/e16dc2f9971da5fca399ec49f83ca4e955398c6b.jpg",
+      "duration": "10:20",
+      "description": "",
+      "sources": [
+        "1185017133"
+      ],
+      "provenance": [
+        {
+          "uid": "1185017133",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1279393503953027176"
+        }
+      ]
+    },
+    {
+      "bvid": "BV11xCFzqE9q",
+      "title": "【金采湲 Chaewon】tripleS 261205丨台湾高雄 2026 AAA 颁奖典礼 Day2 4K直拍合集",
+      "date": "2026-12-08",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV11xCFzqE9q/",
+      "cover": "https://i1.hdslb.com/bfs/archive/1b398a3db698f4db6717033283af30e1d7b5be8f.jpg",
+      "duration": "2:10",
+      "description": "",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
+          "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1279454982067716112"
+        }
+      ]
+    },
+    {
+      "bvid": "BV11sCFzMEo3",
+      "title": "【丁夏妍 Hayeon】tripleS 261205丨台湾高雄 2026 AAA 颁奖典礼 Day2 4K直拍合集",
+      "date": "2026-12-08",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV11sCFzMEo3/",
+      "cover": "https://i1.hdslb.com/bfs/archive/27dd9ac068e3bf2457616b234943bd76e10e3dba.jpg",
+      "duration": "1:58",
+      "description": "",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
+          "kind": "upload"
+        },
+        {
+          "uid": "83749720",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1279456030058610695"
+        }
+      ]
+    },
     {
       "bvid": "BV1u1kQzQE3C",
       "title": "连续六年主持大型颁奖典礼的22岁女爱豆 张元英 AAA MC 纯镜头CUT 261206",
@@ -60676,6 +60890,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1172387984362700816"
         }
       ]
     },
@@ -60743,6 +60962,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1172298292555415556"
         }
       ]
     },
@@ -60858,6 +61082,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1172615901067870217"
         }
       ]
     },
@@ -61026,6 +61255,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1172622369330561060"
         }
       ]
     },
@@ -61333,6 +61567,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1171877097967190018"
         }
       ]
     },
@@ -65967,6 +66206,11 @@ window.IC_BILIBILI = {
         {
           "uid": "17379944",
           "kind": "upload"
+        },
+        {
+          "uid": "17379944",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1172326854060670980"
         }
       ]
     },
@@ -139044,6 +139288,82 @@ window.IC_BILIBILI = {
       ]
     },
     {
+      "bvid": "BV1oFb9eCEyk",
+      "title": "许智媛 个人FM首尔场 ‘Kitsch + Charismatic + 4walls + Supernova + 已经12时’ 直拍合集 240629",
+      "date": "2024-07-15",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV1oFb9eCEyk/",
+      "cover": "https://i0.hdslb.com/bfs/archive/a5738e8c2579e2f2863ef90362cc0cf06f64a86e.jpg",
+      "duration": "2:21",
+      "description": "X\nX",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1oFb9eCEyR",
+      "title": "许智媛 个人FM首尔场 ‘Kitsch + Charismatic + 4walls + Supernova + 已经12时’ 直拍合集 240629",
+      "date": "2024-07-15",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV1oFb9eCEyR/",
+      "cover": "https://i2.hdslb.com/bfs/archive/1241a43bda8940090e2f37e2400e76986ca70a91.jpg",
+      "duration": "0:09",
+      "description": "X\nytb",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1oFb9eCEZG",
+      "title": "许智媛 个人FM首尔场 ‘Kitsch + Charismatic + 4walls + Supernova + 已经12时’ 直拍合集 240629",
+      "date": "2024-07-15",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV1oFb9eCEZG/",
+      "cover": "https://i0.hdslb.com/bfs/archive/bacb833419ce0fcae2be5dca0f0bf06fb96376c1.jpg",
+      "duration": "0:27",
+      "description": "ytb\nytb",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1jFb9eyERM",
+      "title": "许智媛 个人FM首尔场 ‘Kitsch + Charismatic + 4walls + Supernova + 已经12时’ 直拍合集 240629",
+      "date": "2024-07-15",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV1jFb9eyERM/",
+      "cover": "https://i0.hdslb.com/bfs/archive/2aab5b7b5c22de1ab550fe82cc82df1b667912ed.jpg",
+      "duration": "0:22",
+      "description": "ytb\nytb",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
       "bvid": "BV1QE421c7UJ",
       "title": "ILLIT 'SUPER ILLIT' EP.3 幸运野餐",
       "date": "2024-07-15",
@@ -139058,6 +139378,25 @@ window.IC_BILIBILI = {
       "provenance": [
         {
           "uid": "3546608109095338",
+          "kind": "upload"
+        }
+      ]
+    },
+    {
+      "bvid": "BV17Fb9eyE16",
+      "title": "许智媛 个人FM首尔场 ‘Kitsch + Charismatic + 4walls + Supernova + 已经12时’ 直拍合集 240629",
+      "date": "2024-07-15",
+      "publisher": "Ampilu",
+      "source": "https://www.bilibili.com/video/BV17Fb9eyE16/",
+      "cover": "https://i1.hdslb.com/bfs/archive/ddca35025a74b6408a8484ec0793d8f4f1e72794.jpg",
+      "duration": "0:22",
+      "description": "x\nytb",
+      "sources": [
+        "83749720"
+      ],
+      "provenance": [
+        {
+          "uid": "83749720",
           "kind": "upload"
         }
       ]
