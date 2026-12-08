@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-08T12:17:54+08:00",
+  "updatedAt": "2026-12-08T22:04:24+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-08T12:17:46+08:00",
+      "checkedAt": "2026-12-08T22:04:16+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T12:17:46+08:00",
+      "lastSuccessAt": "2026-12-08T22:04:17+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-08T12:17:47+08:00",
+      "checkedAt": "2026-12-08T22:04:17+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T12:17:47+08:00",
+      "lastSuccessAt": "2026-12-08T22:04:18+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-08T12:17:48+08:00",
+      "checkedAt": "2026-12-08T22:04:18+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T12:17:48+08:00",
+      "lastSuccessAt": "2026-12-08T22:04:18+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-08T12:17:49+08:00",
+      "checkedAt": "2026-12-08T22:04:19+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T12:17:49+08:00",
+      "lastSuccessAt": "2026-12-08T22:04:19+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-08T12:17:50+08:00",
+      "checkedAt": "2026-12-08T22:04:20+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T12:17:50+08:00",
+      "lastSuccessAt": "2026-12-08T22:04:20+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-08T12:17:51+08:00",
+      "checkedAt": "2026-12-08T22:04:21+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T12:17:51+08:00",
+      "lastSuccessAt": "2026-12-08T22:04:21+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-08T12:17:52+08:00",
+      "checkedAt": "2026-12-08T22:04:22+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T12:17:52+08:00",
+      "lastSuccessAt": "2026-12-08T22:04:22+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-08T12:17:53+08:00",
+      "checkedAt": "2026-12-08T22:04:23+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T12:17:53+08:00",
+      "lastSuccessAt": "2026-12-08T22:04:23+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,134 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-08T12:17:54+08:00",
+      "checkedAt": "2026-12-08T22:04:24+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T12:17:54+08:00",
+      "lastSuccessAt": "2026-12-08T22:04:24+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "sOvJjuD_1yM",
+      "title": "It's #TheYearonTikTok #YearonTikToK #ILLIT 🎉",
+      "date": "2026-12-08",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=sOvJjuD_1yM",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "qi_f16TiCNM",
+      "title": "𝘎𝘢𝘤𝘩𝘢 𝘵𝘪𝘮𝘦 .𖥔 ݁ ˖ #IVE #아이브 #REI #레이 #Shorts",
+      "date": "2026-12-08",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=qi_f16TiCNM",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "nZODjoaUW3Y",
+      "title": "메라디오🍀☀️",
+      "date": "2026-12-08",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=nZODjoaUW3Y",
+      "description": "RESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "bzuhN3er9GI",
+      "title": "#토모야 님과의 #LovesickChallenge ,𝘰𝘯𝘤𝘦 𝘢𝘨𝘢𝘪𝘯 🔁💙 #ITZY #CHAERYEONG #Chaeryeong_Lovesick #NEXZ",
+      "date": "2026-12-08",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=bzuhN3er9GI",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "MgwKLQyjHjk",
+      "title": "절대 왼쪽 아래를 보지마세요 😤",
+      "date": "2026-12-08",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=MgwKLQyjHjk",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "Kf0VZlp7Mg4",
+      "title": "같이 한번 해볼래",
+      "date": "2026-12-08",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=Kf0VZlp7Mg4",
+      "description": "#LIV #리브 #リブ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "KDNx-drjXfs",
+      "title": "천송이가 랩을 한다 쏭쏭쏭",
+      "date": "2026-12-08",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=KDNx-drjXfs",
+      "description": "#ZENA #제나 #ゼナ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "8jh6zzVkx7k",
+      "title": "핑크 감옥으로 모시겠습니다 l '체포하겠어 (You’re Under Arrest)' 챌린지 비하인드 #2",
+      "date": "2026-12-08",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=8jh6zzVkx7k",
+      "description": "#ILLIT #아일릿 \n#체포하겠어 #You_re_Under_Arrest\n#BREAK_EVEN \n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "7fEpAXQTJQU",
+      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ 나니와단시 선배님@naniwadanshi",
+      "date": "2026-12-08",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=7fEpAXQTJQU",
+      "description": "#LIV #리브 \n#MINAMI #미나미 \n#RESCENE #리센느\n#naniwadanshi #나니와단시 \n#With #With_challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "3o_68WV9VeQ",
+      "title": "[ITZY?ITZY!] EP 279 | Chaeryeong RAIVE commercial",
+      "date": "2026-12-08",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=3o_68WV9VeQ",
+      "description": "[ITZY?ITZY!] EP 279 | Chaeryeong RAIVE commercial\n\nCHAERYEONG 'Lovesick'\nhttp://CHAERYEONG.lnk.to/Lovesick\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY #채령 #Chaeryeong_Lovesick\n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "2yaOcWCMdkc",
+      "title": "#채령 이와 #혜리 선배님의 #LovesickChallenge 사랑인 걸 💋🤍 #ITZY #CHAERYEONG #HYERI #shorts @IamLeeHyeri",
+      "date": "2026-12-08",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=2yaOcWCMdkc",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
     {
       "youtube": "wd69j316qiE",
       "title": "#윤경호 님과 Lo-lo-lo #LovesickChallenge @ AAA ✩°｡⋆⸜( ·  ̫·) #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick",
