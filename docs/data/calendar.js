@@ -1,5 +1,5 @@
 window.IC_CALENDAR = {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "curatedAt": "2026-11-17",
   "sources": [
     {
@@ -8,8 +8,8 @@ window.IC_CALENDAR = {
       "publisher": "IVE 日本官网",
       "url": "https://ive-official.jp/mob/news/diarKiji.php?site=DIVE&cd=SCHEDULE",
       "topic": "节目",
-      "checkedAt": "2026-12-07",
-      "attemptedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
+      "attemptedAt": "2026-12-08",
       "status": "ok"
     },
     {
@@ -18,8 +18,8 @@ window.IC_CALENDAR = {
       "publisher": "IVE 日本官网",
       "url": "https://ive-official.jp/mob/news/diarKiji.php?site=DIVE&cd=DISCOGRAPHY",
       "topic": "发行",
-      "checkedAt": "2026-12-07",
-      "attemptedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
+      "attemptedAt": "2026-12-08",
       "status": "ok"
     },
     {
@@ -28,8 +28,8 @@ window.IC_CALENDAR = {
       "publisher": "ILLIT 日本官网",
       "url": "https://illit-official.jp/schedule",
       "topic": "节目",
-      "checkedAt": "2026-12-07",
-      "attemptedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
+      "attemptedAt": "2026-12-08",
       "status": "ok"
     },
     {
@@ -38,8 +38,8 @@ window.IC_CALENDAR = {
       "publisher": "环球音乐日本",
       "url": "https://www.universal-music.co.jp/meovv/news/",
       "topic": "节目",
-      "checkedAt": "2026-12-07",
-      "attemptedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
+      "attemptedAt": "2026-12-08",
       "status": "ok"
     },
     {
@@ -48,8 +48,8 @@ window.IC_CALENDAR = {
       "publisher": "环球音乐日本",
       "url": "https://www.universal-music.co.jp/meovv/discography/",
       "topic": "发行",
-      "checkedAt": "2026-12-07",
-      "attemptedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
+      "attemptedAt": "2026-12-08",
       "status": "ok"
     },
     {
@@ -58,8 +58,8 @@ window.IC_CALENDAR = {
       "publisher": "ILLIT 日本官网",
       "url": "https://illit-official.jp/discography",
       "topic": "发行",
-      "checkedAt": "2026-12-07",
-      "attemptedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
+      "attemptedAt": "2026-12-08",
       "status": "ok"
     },
     {
@@ -68,8 +68,8 @@ window.IC_CALENDAR = {
       "publisher": "SBS",
       "url": "https://programs.sbs.co.kr/enter/gayo/vods/54767",
       "topic": "节目",
-      "checkedAt": "2026-12-07",
-      "attemptedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
+      "attemptedAt": "2026-12-08",
       "status": "ok"
     }
   ],
@@ -926,6 +926,17 @@ window.IC_CALENDAR = {
       "publisher": "Music Bank Japan",
       "source": "https://www.music-bank.jp/",
       "timezone": "Asia/Tokyo"
+    },
+    {
+      "artist": "wonhee",
+      "date": "2026-12-21",
+      "title": "《CDTV ライブ！ライブ！クリスマス年間ランキングFes.》播出",
+      "scope": "团体",
+      "kind": "节目",
+      "publisher": "ILLIT 日本官网",
+      "source": "https://illit-official.jp/schedule/a470f3873c9a",
+      "timezone": "Asia/Tokyo",
+      "feed": "illit-shows"
     },
     {
       "artist": "wonhee",
