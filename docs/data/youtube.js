@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-09T22:03:26+08:00",
+  "updatedAt": "2026-12-10T01:52:09+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T22:03:17+08:00",
+      "checkedAt": "2026-12-10T01:52:02+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T22:03:17+08:00",
+      "lastSuccessAt": "2026-12-10T01:52:02+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T22:03:18+08:00",
+      "checkedAt": "2026-12-10T01:52:03+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T22:03:18+08:00",
+      "lastSuccessAt": "2026-12-10T01:52:03+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T22:03:19+08:00",
+      "checkedAt": "2026-12-10T01:52:04+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T22:03:19+08:00",
+      "lastSuccessAt": "2026-12-10T01:52:04+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T22:03:20+08:00",
+      "checkedAt": "2026-12-10T01:52:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T22:03:20+08:00",
+      "lastSuccessAt": "2026-12-10T01:52:05+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T22:03:21+08:00",
+      "checkedAt": "2026-12-10T01:52:06+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T22:03:22+08:00",
+      "lastSuccessAt": "2026-12-10T01:52:06+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T22:03:22+08:00",
+      "checkedAt": "2026-12-10T01:52:06+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T22:03:23+08:00",
+      "lastSuccessAt": "2026-12-10T01:52:07+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T22:03:24+08:00",
+      "checkedAt": "2026-12-10T01:52:07+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T22:03:24+08:00",
+      "lastSuccessAt": "2026-12-10T01:52:07+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T22:03:25+08:00",
+      "checkedAt": "2026-12-10T01:52:08+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T22:03:25+08:00",
+      "lastSuccessAt": "2026-12-10T01:52:09+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-09T22:03:26+08:00",
+      "checkedAt": "2026-12-10T01:52:09+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T22:03:26+08:00",
+      "lastSuccessAt": "2026-12-10T01:52:09+08:00",
       "recentCount": 15
     }
   ],
@@ -139,6 +139,17 @@ window.IC_YOUTUBE = {
       "description": "",
       "sources": [
         "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "dVtm6hQ4few",
+      "title": "IVE 아이브 'BANG BANG' 노래방 라이브 (Noraebang Live)🎶",
+      "date": "2026-12-09",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=dVtm6hQ4few",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
       ]
     },
     {
