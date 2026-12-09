@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-09T12:17:47+08:00",
+  "updatedAt": "2026-12-09T22:03:26+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T12:17:39+08:00",
+      "checkedAt": "2026-12-09T22:03:17+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T12:17:39+08:00",
+      "lastSuccessAt": "2026-12-09T22:03:17+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T12:17:40+08:00",
+      "checkedAt": "2026-12-09T22:03:18+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T12:17:40+08:00",
+      "lastSuccessAt": "2026-12-09T22:03:18+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T12:17:41+08:00",
+      "checkedAt": "2026-12-09T22:03:19+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T12:17:41+08:00",
+      "lastSuccessAt": "2026-12-09T22:03:19+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T12:17:42+08:00",
+      "checkedAt": "2026-12-09T22:03:20+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T12:17:42+08:00",
+      "lastSuccessAt": "2026-12-09T22:03:20+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T12:17:43+08:00",
+      "checkedAt": "2026-12-09T22:03:21+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T12:17:43+08:00",
+      "lastSuccessAt": "2026-12-09T22:03:22+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T12:17:44+08:00",
+      "checkedAt": "2026-12-09T22:03:22+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T12:17:44+08:00",
+      "lastSuccessAt": "2026-12-09T22:03:23+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T12:17:45+08:00",
+      "checkedAt": "2026-12-09T22:03:24+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T12:17:45+08:00",
+      "lastSuccessAt": "2026-12-09T22:03:24+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-09T12:17:46+08:00",
+      "checkedAt": "2026-12-09T22:03:25+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T12:17:46+08:00",
+      "lastSuccessAt": "2026-12-09T22:03:25+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,123 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-09T12:17:47+08:00",
+      "checkedAt": "2026-12-09T22:03:26+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T12:17:47+08:00",
+      "lastSuccessAt": "2026-12-09T22:03:26+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "uCM_CSHeCVQ",
+      "title": "사쿠란보 @YENA_OFFICIAL",
+      "date": "2026-12-09",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=uCM_CSHeCVQ",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "cX3eRXa0hlU",
+      "title": "잡아먹을지도 몰라요 @plave_official",
+      "date": "2026-12-09",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=cX3eRXa0hlU",
+      "description": "#LIV #리브 #リブ\n#RESCENE #리센느 #リセンヌ \n#PLAVE #플레이브 #꾼 \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "LUTh8i5FlU4",
+      "title": "INSIDE MEOVV | KBS 열린음악회 BEHIND",
+      "date": "2026-12-09",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=LUTh8i5FlU4",
+      "description": "INSIDE MEOVV | KBS 열린음악회 BEHIND\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "E2xlHxXPU7Q",
+      "title": "몰라몰라몰라",
+      "date": "2026-12-09",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=E2xlHxXPU7Q",
+      "description": "몰라몰라몰라\n\n#MEOVV #미야오\n#SOOIN #수인 #GAWON #가원 \n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "DGUeSVJz5UE",
+      "title": "INSIDE MEOVV | KBS 열린음악회 BEHIND",
+      "date": "2026-12-09",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=DGUeSVJz5UE",
+      "description": "INSIDE MEOVV | KBS 열린음악회 BEHIND\n\n► https://youtu.be/1gqwRqtxUsQ\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "A70Yepo5zik",
+      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #TAEHYUN 선배님@TXT_bighit",
+      "date": "2026-12-09",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=A70Yepo5zik",
+      "description": "#MAY #메이 \n#RESCENE #리센느\n#TXT #투모로우바이투게더 #TOMORROW_X_TOGETHER\n#With #With_challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "5z-J7uH_w4g",
+      "title": "it's obsessed",
+      "date": "2026-12-09",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=5z-J7uH_w4g",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "58SBYuq6wng",
+      "title": "엔딩요정만큼 탐나는 썸네일요정 | RESCENE (리센느) ‘With’, ‘백화요란’ 음악방송 Behind",
+      "date": "2026-12-09",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=58SBYuq6wng",
+      "description": "엔딩요정만큼 탐나는 썸네일요정 | RESCENE (리센느) ‘With’, ‘백화요란’ 음악방송 Behind\n4th Mini Album [PULSE]  http://rescene.lnk.to/PULSE\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ\n#PULSE",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "58LdjNGJqvo",
+      "title": "It’s YUNA day 🎂🥳 #ITZY #MIDZY #YUNA #유나 #HappyYunaDay #Shorts",
+      "date": "2026-12-09",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=58LdjNGJqvo",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "3A3PWhhcskQ",
+      "title": "#채령 선배님에게 빠져들지 Do you? @ITZY",
+      "date": "2026-12-09",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=3A3PWhhcskQ",
+      "description": "#MINAMI #미나미 \n#RESCENE #리센느\n#ITZY #있지\n#백화요란",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
     {
       "youtube": "sOvJjuD_1yM",
       "title": "It's #TheYearonTikTok #YearonTikToK #ILLIT 🎉",
