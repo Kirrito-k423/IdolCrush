@@ -358374,7 +358374,7 @@ window.IC_VIDEO_RESOLUTIONS = {
     }
   },
   "failures": {},
-  "updatedAt": "2026-12-10T12:23:54+08:00",
+  "updatedAt": "2026-12-10T12:26:04+08:00",
   "status": {
     "checkedAt": "2026-12-10T12:23:54+08:00",
     "attempted": 199,
@@ -361011,58 +361011,57 @@ window.IC_VIDEO_RESOLUTIONS = {
       "height": 3840,
       "duration": 5,
       "checkedAt": "2026-12-09T22:08:23+08:00"
-    }
-  },
-  "youtubeFailures": {
+    },
     "LUTh8i5FlU4": {
-      "attempts": 1,
-      "checkedAt": "2026-12-09T22:08:12+08:00",
-      "retryAfter": "2026-12-16T22:08:12+08:00",
-      "error": "视频标识不匹配"
+      "width": 1080,
+      "height": 1920,
+      "duration": 49,
+      "checkedAt": "2026-12-10T12:25:24+08:00"
     },
     "E2xlHxXPU7Q": {
-      "attempts": 1,
-      "checkedAt": "2026-12-09T22:08:14+08:00",
-      "retryAfter": "2026-12-16T22:08:14+08:00",
-      "error": "视频标识不匹配"
+      "width": 1080,
+      "height": 1920,
+      "duration": 11,
+      "checkedAt": "2026-12-10T12:25:29+08:00"
     },
     "DGUeSVJz5UE": {
-      "attempts": 1,
-      "checkedAt": "2026-12-09T22:08:15+08:00",
-      "retryAfter": "2026-12-16T22:08:15+08:00",
-      "error": "视频标识不匹配"
+      "width": 3840,
+      "height": 2160,
+      "duration": 733,
+      "checkedAt": "2026-12-10T12:25:33+08:00"
     },
     "5z-J7uH_w4g": {
-      "attempts": 1,
-      "checkedAt": "2026-12-09T22:08:20+08:00",
-      "retryAfter": "2026-12-16T22:08:20+08:00",
-      "error": "视频标识不匹配"
+      "width": 2160,
+      "height": 3840,
+      "duration": 15,
+      "checkedAt": "2026-12-10T12:25:39+08:00"
     },
     "58SBYuq6wng": {
-      "attempts": 1,
-      "checkedAt": "2026-12-09T22:08:21+08:00",
-      "retryAfter": "2026-12-16T22:08:21+08:00",
-      "error": "视频标识不匹配"
+      "width": 1920,
+      "height": 1080,
+      "duration": 1115,
+      "checkedAt": "2026-12-10T12:25:43+08:00"
     },
     "3A3PWhhcskQ": {
-      "attempts": 1,
-      "checkedAt": "2026-12-09T22:08:24+08:00",
-      "retryAfter": "2026-12-16T22:08:24+08:00",
-      "error": "视频标识不匹配"
+      "width": 2160,
+      "height": 3840,
+      "duration": 28,
+      "checkedAt": "2026-12-10T12:25:49+08:00"
     },
     "dVtm6hQ4few": {
-      "attempts": 1,
-      "checkedAt": "2026-12-10T01:56:37+08:00",
-      "retryAfter": "2026-12-17T01:56:37+08:00",
-      "error": "视频标识不匹配"
+      "width": 3840,
+      "height": 2160,
+      "duration": 192,
+      "checkedAt": "2026-12-10T12:26:03+08:00"
     }
   },
+  "youtubeFailures": {},
   "youtubeStatus": {
-    "checkedAt": "2026-12-10T12:23:54+08:00",
-    "attempted": 0,
-    "succeeded": 0,
+    "checkedAt": "2026-12-10T12:26:04+08:00",
+    "attempted": 1,
+    "succeeded": 1,
     "blocked": false,
-    "known": 438,
+    "known": 445,
     "total": 445
   }
 };
