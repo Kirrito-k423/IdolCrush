@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-11T14:54:09+08:00",
+  "updatedAt": "2026-12-11T22:04:06+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-11T14:54:02+08:00",
+      "checkedAt": "2026-12-11T22:03:58+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T14:54:02+08:00",
+      "lastSuccessAt": "2026-12-11T22:03:59+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-11T14:54:03+08:00",
+      "checkedAt": "2026-12-11T22:03:59+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T14:54:03+08:00",
+      "lastSuccessAt": "2026-12-11T22:04:00+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-11T14:54:04+08:00",
+      "checkedAt": "2026-12-11T22:04:00+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T14:54:04+08:00",
+      "lastSuccessAt": "2026-12-11T22:04:01+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-11T14:54:04+08:00",
+      "checkedAt": "2026-12-11T22:04:01+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T14:54:05+08:00",
+      "lastSuccessAt": "2026-12-11T22:04:01+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-11T14:54:05+08:00",
+      "checkedAt": "2026-12-11T22:04:02+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T14:54:06+08:00",
+      "lastSuccessAt": "2026-12-11T22:04:02+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-11T14:54:06+08:00",
+      "checkedAt": "2026-12-11T22:04:03+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T14:54:06+08:00",
+      "lastSuccessAt": "2026-12-11T22:04:03+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-11T14:54:07+08:00",
+      "checkedAt": "2026-12-11T22:04:04+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T14:54:07+08:00",
+      "lastSuccessAt": "2026-12-11T22:04:04+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-11T14:54:08+08:00",
+      "checkedAt": "2026-12-11T22:04:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T14:54:08+08:00",
+      "lastSuccessAt": "2026-12-11T22:04:05+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,79 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-11T14:54:09+08:00",
+      "checkedAt": "2026-12-11T22:04:06+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T14:54:09+08:00",
+      "lastSuccessAt": "2026-12-11T22:04:06+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "wch0s9BY-c8",
+      "title": "ootd 찍고 싶은데 내가 너무 내향형일 때 #체포하겠어 #You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-12-11",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=wch0s9BY-c8",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "mZr-NqLrL-8",
+      "title": "죄송합니다. | 예능학개론 EP.0",
+      "date": "2026-12-11",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=mZr-NqLrL-8",
+      "description": "죄송합니다. | 예능학개론 EP.0\n\nCOMING SOON\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "eNX_B-FJ3wI",
+      "title": "우린 무슨 사이다? 사랑하는 사이다 (´∀｀*)ゞ | Hearts2Hearts 하츠투하츠 칠성사이다 RICH AD BH2ND",
+      "date": "2026-12-11",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=eNX_B-FJ3wI",
+      "description": "Hearts2Hearts' 1st Japan Single \"ICONIC HEART\" is out! \nListen and download on your favorite platform: https://lnk.to/H2H_ICONICHEART\n\n🪄 'ICONIC HEART' MV  https://youtu.be/chl0R8C4NJ8\n\nSubscribe to Hearts2Hearts Official YouTube Channel!\nhttps://www.youtube.com/@hearts2hearts.official?sub_confirmation=1\n\nHearts2Hearts Official\nhttps://www.youtube.com/@hearts2hearts.official\nhttps://twitter.com/Hearts2Hearts\nhttps://www.instagram.com/hearts2hearts/\nhttps://www.tiktok.com/@hearts2hearts\nhttps://www.facebook.com/hearts2heartsH2H\nhttps://weibo.com/u/7971304015\n\n#Hearts2Hearts #하츠투하츠 \n#칠성사이다RICH #H2H \n#BH2ND",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "ZYDeeayXwKs",
+      "title": "Do the #AngelBite Dance",
+      "date": "2026-12-11",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=ZYDeeayXwKs",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "PmuWOo5T_TI",
+      "title": "멋진 막내들 😎🕺",
+      "date": "2026-12-11",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=PmuWOo5T_TI",
+      "description": "#MAY #메이 #メイ\n#ZENA #제나 #ゼナ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "BtvgjCGeC1g",
+      "title": "love me? #Hearts2Hearts #하츠투하츠 #H2H #IAN #이안",
+      "date": "2026-12-11",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=BtvgjCGeC1g",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
     {
       "youtube": "xQiMKxCoJX8",
       "title": "아일릿, 일일 교통 경찰관이 되다. #ILLIT #아일릿",
