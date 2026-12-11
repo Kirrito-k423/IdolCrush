@@ -358437,11 +358437,11 @@ window.IC_VIDEO_RESOLUTIONS = {
     }
   },
   "failures": {},
-  "updatedAt": "2026-12-11T03:39:36+08:00",
+  "updatedAt": "2026-12-11T12:20:17+08:00",
   "status": {
-    "checkedAt": "2026-12-11T03:39:35+08:00",
-    "attempted": 199,
-    "succeeded": 199,
+    "checkedAt": "2026-12-11T12:20:16+08:00",
+    "attempted": 0,
+    "succeeded": 0,
     "blocked": false,
     "known": 9526,
     "total": 9526
@@ -361169,7 +361169,7 @@ window.IC_VIDEO_RESOLUTIONS = {
     }
   },
   "youtubeStatus": {
-    "checkedAt": "2026-12-11T03:39:36+08:00",
+    "checkedAt": "2026-12-11T12:20:17+08:00",
     "attempted": 0,
     "succeeded": 0,
     "blocked": false,
