@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-12-12T22:05:21+08:00",
+  "updatedAt": "2026-12-12T22:06:56+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -7,8 +7,8 @@ window.IC_BILIBILI = {
       "url": "https://space.bilibili.com/3546824314980440/dynamic",
       "artists": [],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-12T22:03:15+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-12T22:06:48+08:00",
       "uploads": {
         "status": "ok",
         "checkedAt": "2026-12-12T22:02:55+08:00",
@@ -55,15 +55,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-12T22:03:10+08:00",
-        "lastSuccessAt": "2026-12-12T14:52:34+08:00",
-        "headId": "1280537709012582408",
+        "status": "ok",
+        "checkedAt": "2026-12-12T22:06:48+08:00",
+        "lastSuccessAt": "2026-12-12T22:06:48+08:00",
+        "headId": "1280953839801860117",
         "historyOffset": "1142818650625933315",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -73,8 +72,8 @@ window.IC_BILIBILI = {
       "url": "https://space.bilibili.com/15774483/dynamic",
       "artists": [],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-12T22:03:25+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-12T22:06:51+08:00",
       "uploads": {
         "status": "ok",
         "checkedAt": "2026-12-12T22:03:15+08:00",
@@ -121,15 +120,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-12T22:03:20+08:00",
-        "lastSuccessAt": "2026-12-12T14:52:50+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-12T22:06:48+08:00",
+        "lastSuccessAt": "2026-12-12T22:06:51+08:00",
         "headId": "1280593689589055488",
         "historyOffset": "1138759399731363848",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -139,8 +137,8 @@ window.IC_BILIBILI = {
       "url": "https://space.bilibili.com/17379944/dynamic",
       "artists": [],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-12T22:03:32+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-12T22:06:55+08:00",
       "uploads": {
         "status": "ok",
         "checkedAt": "2026-12-12T22:03:25+08:00",
@@ -187,15 +185,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-12T22:03:27+08:00",
-        "lastSuccessAt": "2026-12-12T14:53:08+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-12T22:06:51+08:00",
+        "lastSuccessAt": "2026-12-12T22:06:55+08:00",
         "headId": "1279894426001342472",
         "historyOffset": "1150391846197788677",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -205,8 +202,8 @@ window.IC_BILIBILI = {
       "url": "https://space.bilibili.com/1495917219/dynamic",
       "artists": [],
       "platform": "bilibili",
-      "status": "partial",
-      "checkedAt": "2026-12-12T22:03:42+08:00",
+      "status": "ok",
+      "checkedAt": "2026-12-12T22:06:55+08:00",
       "uploads": {
         "status": "ok",
         "checkedAt": "2026-12-12T22:03:32+08:00",
@@ -253,15 +250,14 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-12T22:03:36+08:00",
-        "lastSuccessAt": "2026-12-12T14:53:16+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-12T22:06:55+08:00",
+        "lastSuccessAt": "2026-12-12T22:06:55+08:00",
         "headId": "1279104375346692114",
         "historyOffset": "1116576924478472212",
         "historyComplete": false,
         "pending": [],
-        "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -614,11 +610,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-12T22:05:17+08:00",
+      "checkedAt": "2026-12-12T22:06:56+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-12-12T22:04:58+08:00",
-        "lastSuccessAt": "2026-12-12T14:54:35+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-12T22:06:55+08:00",
+        "lastSuccessAt": "2026-12-12T22:06:56+08:00",
         "headBvids": [
           "BV1Aukfz8E1k",
           "BV1hVkxzmEHR",
@@ -652,10 +648,12 @@ window.IC_BILIBILI = {
           "BV15bWu6mEU3"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 24,
         "total": 672,
-        "pagesFetched": []
+        "pagesFetched": [
+          1
+        ],
+        "nextPage": 24,
+        "complete": false
       },
       "dynamic": {
         "status": "partial",
@@ -759,6 +757,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1280951675094302742"
         }
       ]
     },
@@ -778,6 +781,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1280953839801860117"
         }
       ]
     },
@@ -797,6 +805,11 @@ window.IC_BILIBILI = {
         {
           "uid": "3546824314980440",
           "kind": "upload"
+        },
+        {
+          "uid": "3546824314980440",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1280951035179827223"
         }
       ]
     },
