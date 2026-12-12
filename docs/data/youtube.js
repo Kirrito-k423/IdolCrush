@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-12T12:17:58+08:00",
+  "updatedAt": "2026-12-12T14:52:28+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,10 +11,10 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T12:17:52+08:00",
-      "status": "ok",
+      "checkedAt": "2026-12-12T14:52:21+08:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-12T12:17:52+08:00",
-      "recentCount": 15
+      "error": "HTTP 503"
     },
     {
       "uid": "yt:UCEpFoWeCMCo5z3EvWaz6hQQ",
@@ -25,10 +25,10 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T12:17:52+08:00",
-      "status": "ok",
+      "checkedAt": "2026-12-12T14:52:22+08:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-12T12:17:52+08:00",
-      "recentCount": 15
+      "error": "HTTP 503"
     },
     {
       "uid": "yt:UCowiwt93gqGlNG4k5VDxO-w",
@@ -39,10 +39,10 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T12:17:53+08:00",
-      "status": "ok",
+      "checkedAt": "2026-12-12T14:52:23+08:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-12T12:17:53+08:00",
-      "recentCount": 15
+      "error": "HTTP 503"
     },
     {
       "uid": "yt:UCtKtCiaWRz-d3EZn2xd1mdA",
@@ -53,10 +53,10 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T12:17:54+08:00",
-      "status": "ok",
+      "checkedAt": "2026-12-12T14:52:23+08:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-12T12:17:54+08:00",
-      "recentCount": 15
+      "error": "HTTP 503"
     },
     {
       "uid": "yt:UCDhM2k2Cua-JdobAh5moMFg",
@@ -67,10 +67,10 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T12:17:55+08:00",
-      "status": "ok",
+      "checkedAt": "2026-12-12T14:52:24+08:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-12T12:17:55+08:00",
-      "recentCount": 15
+      "error": "HTTP 503"
     },
     {
       "uid": "yt:UCw98hcIDLRffhOC1_ttd4Zg",
@@ -81,10 +81,10 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T12:17:56+08:00",
-      "status": "ok",
+      "checkedAt": "2026-12-12T14:52:25+08:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-12T12:17:56+08:00",
-      "recentCount": 13
+      "error": "HTTP 503"
     },
     {
       "uid": "yt:UCn-SYb1TUz-1itK_uz4imUA",
@@ -95,10 +95,10 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T12:17:56+08:00",
-      "status": "ok",
+      "checkedAt": "2026-12-12T14:52:26+08:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-12T12:17:57+08:00",
-      "recentCount": 2
+      "error": "HTTP 503"
     },
     {
       "uid": "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw",
@@ -107,10 +107,10 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T12:17:57+08:00",
-      "status": "ok",
+      "checkedAt": "2026-12-12T14:52:27+08:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-12T12:17:57+08:00",
-      "recentCount": 15
+      "error": "HTTP 503"
     },
     {
       "uid": "yt:UCWpY0eSJtyO-qNAPbKFRSSg",
@@ -123,10 +123,10 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-12T12:17:58+08:00",
-      "status": "ok",
+      "checkedAt": "2026-12-12T14:52:28+08:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-12T12:17:58+08:00",
-      "recentCount": 15
+      "error": "HTTP 503"
     }
   ],
   "videos": [
