@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-12T14:52:28+08:00",
+  "updatedAt": "2026-12-12T22:03:01+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,10 +11,10 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T14:52:21+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-12T12:17:52+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T22:02:54+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-12T22:02:54+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCEpFoWeCMCo5z3EvWaz6hQQ",
@@ -25,10 +25,10 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T14:52:22+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-12T12:17:52+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T22:02:55+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-12T22:02:55+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCowiwt93gqGlNG4k5VDxO-w",
@@ -39,10 +39,10 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T14:52:23+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-12T12:17:53+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T22:02:55+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-12T22:02:56+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCtKtCiaWRz-d3EZn2xd1mdA",
@@ -53,10 +53,10 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T14:52:23+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-12T12:17:54+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T22:02:56+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-12T22:02:56+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCDhM2k2Cua-JdobAh5moMFg",
@@ -67,10 +67,10 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T14:52:24+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-12T12:17:55+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T22:02:57+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-12T22:02:57+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCw98hcIDLRffhOC1_ttd4Zg",
@@ -81,10 +81,10 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T14:52:25+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-12T12:17:56+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T22:02:58+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-12T22:02:58+08:00",
+      "recentCount": 13
     },
     {
       "uid": "yt:UCn-SYb1TUz-1itK_uz4imUA",
@@ -95,10 +95,10 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T14:52:26+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-12T12:17:57+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T22:02:59+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-12T22:02:59+08:00",
+      "recentCount": 2
     },
     {
       "uid": "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw",
@@ -107,10 +107,10 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-12T14:52:27+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-12T12:17:57+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T22:03:00+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-12T22:03:00+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCWpY0eSJtyO-qNAPbKFRSSg",
@@ -123,13 +123,112 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-12T14:52:28+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-12T12:17:58+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T22:03:01+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-12T22:03:01+08:00",
+      "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "kzKdw6bE8Sc",
+      "title": "🐶📲🐰 #IVE #ANYUJIN #안유진 #JANGWONYOUNG #장원영 #Shorts",
+      "date": "2026-12-12",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=kzKdw6bE8Sc",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "kfJsN1M85sc",
+      "title": "my biggest fan",
+      "date": "2026-12-12",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=kfJsN1M85sc",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "jicIU4IKlUc",
+      "title": "this lineup #Hearts2Hearts #하츠투하츠 #H2H #2026뮤직뱅크글로벌페스티벌 #MUSICBANK_GLOBALFESTIVAL",
+      "date": "2026-12-12",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=jicIU4IKlUc",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "gze0psDlOmM",
+      "title": "RUDE 못 해요🥺#Hearts2Hearts #H2H #RUDE! #TWICE #NAYEON @TWICE @IM_NAYEON_0922",
+      "date": "2026-12-12",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=gze0psDlOmM",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "eEdv8IDSRwQ",
+      "title": "𝑓𝑒𝑒𝑙 𝑙𝑖𝑘𝑒 🖤 #IVE #아이브 #LEESEO #이서 #Shorts",
+      "date": "2026-12-12",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=eEdv8IDSRwQ",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "SiLiLmQkMv8",
+      "title": "커플즈가 에펠탑을 대하는 자세🐥🐱｜[IVE LOG] 벌써 세 번째 𝐕𝐀𝐋𝐄𝐍𝐓𝐈𝐍𝐎 데이트 (˶ᐢωᐢ˶)💕 ｜커플즈 LOG PREVIEW #Shorts",
+      "date": "2026-12-12",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=SiLiLmQkMv8",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "R04wVKEFu_I",
+      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #나연 선배님@TWICE",
+      "date": "2026-12-12",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=R04wVKEFu_I",
+      "description": "#MINAMI #미나미 \n#RESCENE #리센느\n#TWICE #트와이스 #NAYEON\n#With #With_challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "CREd3bvNmrg",
+      "title": "ぎゅーしよう🤍 #Hearts2Hearts #하츠투하츠 #H2H #TWICE #SANA @TWICE",
+      "date": "2026-12-12",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=CREd3bvNmrg",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "1pPOsTfFz6w",
+      "title": "매일 그대만 그리죠 💗",
+      "date": "2026-12-12",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=1pPOsTfFz6w",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
     {
       "youtube": "wch0s9BY-c8",
       "title": "ootd 찍고 싶은데 내가 너무 내향형일 때 #체포하겠어 #You_re_Under_Arrest #ILLIT #아일릿",
