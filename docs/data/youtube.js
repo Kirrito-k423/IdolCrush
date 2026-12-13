@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-13T13:28:05+08:00",
+  "updatedAt": "2026-12-13T22:06:45+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-13T13:27:57+08:00",
+      "checkedAt": "2026-12-13T22:06:35+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T13:27:57+08:00",
+      "lastSuccessAt": "2026-12-13T22:06:35+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-13T13:27:58+08:00",
+      "checkedAt": "2026-12-13T22:06:36+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T13:27:58+08:00",
+      "lastSuccessAt": "2026-12-13T22:06:37+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-13T13:27:59+08:00",
+      "checkedAt": "2026-12-13T22:06:37+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T13:27:59+08:00",
+      "lastSuccessAt": "2026-12-13T22:06:38+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-13T13:28:00+08:00",
+      "checkedAt": "2026-12-13T22:06:39+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T13:28:00+08:00",
+      "lastSuccessAt": "2026-12-13T22:06:39+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-13T13:28:01+08:00",
+      "checkedAt": "2026-12-13T22:06:40+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T13:28:01+08:00",
+      "lastSuccessAt": "2026-12-13T22:06:40+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-13T13:28:02+08:00",
+      "checkedAt": "2026-12-13T22:06:41+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T13:28:02+08:00",
+      "lastSuccessAt": "2026-12-13T22:06:41+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-13T13:28:03+08:00",
+      "checkedAt": "2026-12-13T22:06:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T13:28:03+08:00",
+      "lastSuccessAt": "2026-12-13T22:06:42+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-13T13:28:04+08:00",
+      "checkedAt": "2026-12-13T22:06:43+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T13:28:04+08:00",
+      "lastSuccessAt": "2026-12-13T22:06:43+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,24 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-13T13:28:05+08:00",
+      "checkedAt": "2026-12-13T22:06:44+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T13:28:05+08:00",
+      "lastSuccessAt": "2026-12-13T22:06:45+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "lnoilhv6kTE",
+      "title": "오랜만에 까나리즈🤍🩵💜",
+      "date": "2026-12-13",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=lnoilhv6kTE",
+      "description": "RESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
     {
       "youtube": "gVdJka0yzSY",
       "title": "IVE at PUBG UNITED 2026 #IVE #아이브 #TH3SQD #Renegade #PUBG #Shorts",
@@ -139,6 +150,84 @@ window.IC_YOUTUBE = {
       "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
       "sources": [
         "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "frEVKgU4EHg",
+      "title": "Which one",
+      "date": "2026-12-13",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=frEVKgU4EHg",
+      "description": "#LIV #리브 #リブ\n#MINAMI #미나미 #ミナミ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "f4ihnT0NhME",
+      "title": "흥칫뿡 ( ,,•̀⤙•́,, ) #ITZY #YEJI #예지 #YUNA #유나 #shorts",
+      "date": "2026-12-13",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=f4ihnT0NhME",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "YO6KlKMwQ9U",
+      "title": "👊 tutorial #IVE #GAEUL #가을 #LIZ #리즈 #Shorts",
+      "date": "2026-12-13",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=YO6KlKMwQ9U",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "JSSeRwunfDI",
+      "title": "연말기념 멤버별로 선물주기",
+      "date": "2026-12-13",
+      "publisher": "WONI 个人频道 · YouTube",
+      "source": "https://www.youtube.com/watch?v=JSSeRwunfDI",
+      "description": "솔파스튜디오 제작\nⓒ2026. Solfa Studio All rights reserved.\n\n[리센느 에디션 X 그레인온]\n집 앞 CU 가기전에 내 손안의 포켓CU로 리센느에디션을 먼저!\n포토카드 10종 중 1장 랜덤 증정!!\nhttps://bit.ly/49PgRik",
+      "sources": [
+        "yt:UCWpY0eSJtyO-qNAPbKFRSSg"
+      ],
+      "category": "solo"
+    },
+    {
+      "youtube": "HQjyvtrPBzQ",
+      "title": "dc: Niana Guerrero 💕",
+      "date": "2026-12-13",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=HQjyvtrPBzQ",
+      "description": "dc: Niana Guerrero 💕\n\n#MEOVV #미야오\n#GAWON #가원 #NARIN #나린 \n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "FbPwTQJ0N6c",
+      "title": "너 체포된 거야 #체포하겠어 #You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-12-13",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=FbPwTQJ0N6c",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "CaFbRvElbKM",
+      "title": "모기 조심",
+      "date": "2026-12-13",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=CaFbRvElbKM",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
       ]
     },
     {
@@ -264,7 +353,7 @@ window.IC_YOUTUBE = {
     },
     {
       "youtube": "spwPpNunnY0",
-      "title": "Re Re Renegade #IVE #아이브 #TH3SQD #Renegade #PUBG",
+      "title": "Re Re Renegade #IVE #아이브 #TH3SQD #Renegade #PUBG #Shorts",
       "date": "2026-12-11",
       "publisher": "IVE · YouTube",
       "source": "https://www.youtube.com/watch?v=spwPpNunnY0",
