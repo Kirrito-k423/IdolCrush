@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-14T12:45:37+08:00",
+  "updatedAt": "2026-12-14T22:03:08+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-14T12:45:30+08:00",
+      "checkedAt": "2026-12-14T22:03:01+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T12:45:30+08:00",
+      "lastSuccessAt": "2026-12-14T22:03:01+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-14T12:45:31+08:00",
+      "checkedAt": "2026-12-14T22:03:02+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T12:45:31+08:00",
+      "lastSuccessAt": "2026-12-14T22:03:02+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-14T12:45:32+08:00",
+      "checkedAt": "2026-12-14T22:03:03+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T12:45:32+08:00",
+      "lastSuccessAt": "2026-12-14T22:03:03+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-14T12:45:33+08:00",
+      "checkedAt": "2026-12-14T22:03:04+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T12:45:33+08:00",
+      "lastSuccessAt": "2026-12-14T22:03:04+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-14T12:45:33+08:00",
+      "checkedAt": "2026-12-14T22:03:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T12:45:34+08:00",
+      "lastSuccessAt": "2026-12-14T22:03:05+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-14T12:45:34+08:00",
+      "checkedAt": "2026-12-14T22:03:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T12:45:34+08:00",
+      "lastSuccessAt": "2026-12-14T22:03:06+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-14T12:45:35+08:00",
+      "checkedAt": "2026-12-14T22:03:06+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T12:45:35+08:00",
+      "lastSuccessAt": "2026-12-14T22:03:06+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-14T12:45:36+08:00",
+      "checkedAt": "2026-12-14T22:03:07+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T12:45:36+08:00",
+      "lastSuccessAt": "2026-12-14T22:03:07+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,167 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-14T12:45:37+08:00",
+      "checkedAt": "2026-12-14T22:03:08+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T12:45:37+08:00",
+      "lastSuccessAt": "2026-12-14T22:03:08+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "xpjZsVDqZa0",
+      "title": "지금 이게 몇 시야💢",
+      "date": "2026-12-14",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=xpjZsVDqZa0",
+      "description": "지금 이게 몇 시야💢\n\n#MEOVV #미야오\n#SOOIN #수인 #ELLA #엘라\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "xBYHbBaxm00",
+      "title": "어서 와 디팡은 처음이지 | 예능학개론 EP.1",
+      "date": "2026-12-14",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=xBYHbBaxm00",
+      "description": "어서 와 디팡은 처음이지 | 예능학개론 EP.1\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "wnMQkmE-vtk",
+      "title": "One more dance",
+      "date": "2026-12-14",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=wnMQkmE-vtk",
+      "description": "#LIV #리브 #リブ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "o3UKcFIL27s",
+      "title": "#유이 님에게 빠져들지 Do you? @Keyveatz",
+      "date": "2026-12-14",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=o3UKcFIL27s",
+      "description": "#ZENA #제나 \n#RESCENE #리센느\n#Keyveatz #키비츠 \n#백화요란",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "j1t1KrZLdUQ",
+      "title": "얼음‼️ 나 이 개인기 해봤어요 | 예능학개론 EP.1",
+      "date": "2026-12-14",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=j1t1KrZLdUQ",
+      "description": "얼음‼️ 나 이 개인기 해봤어요 | 예능학개론 EP.1\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "gIoQZARXFCI",
+      "title": "있지네 인내심 테스트 🐰🐶👊⁉️ #ITZY #MIDZY #YEJI #예지 #LIA #리아 #YUNA #유나 #shorts",
+      "date": "2026-12-14",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=gIoQZARXFCI",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "evzH5XgnPgM",
+      "title": "자강두천 | 예능학개론 EP.1",
+      "date": "2026-12-14",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=evzH5XgnPgM",
+      "description": "자강두천 | 예능학개론 EP.1\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "YhrlWZc3SRo",
+      "title": "Me in public : #체포하겠어 #You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-12-14",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=YhrlWZc3SRo",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "WbSnfkIB1qE",
+      "title": "#KIMCHAEWON 님과의 #LovesickChallenge 덕분에 𝙼𝚊𝚍𝚎 𝙼𝚢 𝙽𝚒𝚐𝚑𝚝✨ #ITZY #CHAERYEONG #채령 #LE_SSERAFIM",
+      "date": "2026-12-14",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=WbSnfkIB1qE",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "V3BmzW-O4nI",
+      "title": "나도해볼래 #Hearts2Hearts #하츠투하츠 #H2H #CARMEN #YUHA",
+      "date": "2026-12-14",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=V3BmzW-O4nI",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "SeMCANupRnU",
+      "title": "길 막지마 break이 없으니까⚠️｜[IVE ON] 'Renegade' DANCE PRACTICE BEHIND PREVIEW #Shorts",
+      "date": "2026-12-14",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=SeMCANupRnU",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "NQoQ8pE5irY",
+      "title": "똑바로 말해 어디야 🤨",
+      "date": "2026-12-14",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=NQoQ8pE5irY",
+      "description": "#MAY #메이 #メイ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "2j-vc8nZoIQ",
+      "title": "냠 #IVE #REI #레이 #LEESEO #이서 #Shorts",
+      "date": "2026-12-14",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=2j-vc8nZoIQ",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "2SlUGjVzG9g",
+      "title": "가보자고 #Hearts2Hearts #하츠투하츠 #H2H #STELLA #A_NA",
+      "date": "2026-12-14",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=2SlUGjVzG9g",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
     {
       "youtube": "lnoilhv6kTE",
       "title": "오랜만에 까나리즈🤍🩵💜",
