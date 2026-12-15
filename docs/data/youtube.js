@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-15T12:18:00+08:00",
+  "updatedAt": "2026-12-15T19:06:06+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T12:17:52+08:00",
+      "checkedAt": "2026-12-15T19:05:59+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T12:17:53+08:00",
+      "lastSuccessAt": "2026-12-15T19:05:59+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T12:17:53+08:00",
+      "checkedAt": "2026-12-15T19:06:00+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T12:17:53+08:00",
+      "lastSuccessAt": "2026-12-15T19:06:00+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T12:17:54+08:00",
+      "checkedAt": "2026-12-15T19:06:01+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T12:17:54+08:00",
+      "lastSuccessAt": "2026-12-15T19:06:01+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T12:17:55+08:00",
+      "checkedAt": "2026-12-15T19:06:02+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T12:17:55+08:00",
+      "lastSuccessAt": "2026-12-15T19:06:02+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T12:17:56+08:00",
+      "checkedAt": "2026-12-15T19:06:03+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T12:17:56+08:00",
+      "lastSuccessAt": "2026-12-15T19:06:03+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T12:17:57+08:00",
+      "checkedAt": "2026-12-15T19:06:04+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T12:17:57+08:00",
+      "lastSuccessAt": "2026-12-15T19:06:04+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T12:17:58+08:00",
+      "checkedAt": "2026-12-15T19:06:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T12:17:58+08:00",
+      "lastSuccessAt": "2026-12-15T19:06:05+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T12:17:59+08:00",
+      "checkedAt": "2026-12-15T19:06:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T12:17:59+08:00",
+      "lastSuccessAt": "2026-12-15T19:06:05+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,156 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-15T12:18:00+08:00",
+      "checkedAt": "2026-12-15T19:06:06+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T12:18:00+08:00",
+      "lastSuccessAt": "2026-12-15T19:06:06+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "tpr_l6wK2yo",
+      "title": "[ITZY?ITZY!] EP 280 | 2026 Asia Artist Awards",
+      "date": "2026-12-15",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=tpr_l6wK2yo",
+      "description": "[ITZY?ITZY!] EP 280 | 2026 Asia Artist Awards\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY \n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "sBeYlGmLxC4",
+      "title": "로하 언니가 제 키 가져갔어요??",
+      "date": "2026-12-15",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=sBeYlGmLxC4",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "qhXpim79USQ",
+      "title": "IVE 아이브 'REBEL HEART' l Spotify DIVE ACADEMY Live Performance Video",
+      "date": "2026-12-15",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=qhXpim79USQ",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "prIlHQGcVvg",
+      "title": "𝑐ℎ𝑒𝑐𝑘 .۫ · #IVE #아이브 #GAEUL #가을 #Shorts",
+      "date": "2026-12-15",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=prIlHQGcVvg",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "h3EWqfe01F4",
+      "title": "IVE 아이브 'XOXZ' l Spotify DIVE ACADEMY Live Performance Video",
+      "date": "2026-12-15",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=h3EWqfe01F4",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "faXhzA6vt-s",
+      "title": "IVE 아이브 'BANG BANG' l Spotify DIVE ACADEMY Live Performance Video",
+      "date": "2026-12-15",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=faXhzA6vt-s",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "W4Kur0gmIe8",
+      "title": "INSIDE MEOVV | 2026 KGMA BEHIND",
+      "date": "2026-12-15",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=W4Kur0gmIe8",
+      "description": "INSIDE MEOVV | 2026 KGMA BEHIND\n\n► https://youtu.be/DGUeSVJz5UE\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "SZNMOOR6khY",
+      "title": "LOVE 🫶",
+      "date": "2026-12-15",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=SZNMOOR6khY",
+      "description": "#MAY #메이 #メイ\n#ZENA #제나 #ゼナ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "ATkhLzmAyLw",
+      "title": "#방찬 #창빈 선배님에게 빠져들지 Do you? @StrayKids",
+      "date": "2026-12-15",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=ATkhLzmAyLw",
+      "description": "#WONI #원이 \n#MINAMI #미나미 \n#RESCENE #리센느\n#StrayKids #스트레이키즈 \n#백화요란",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "75L3u85Qs0A",
+      "title": "INSIDE MEOVV | 2026 KGMA BEHIND",
+      "date": "2026-12-15",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=75L3u85Qs0A",
+      "description": "INSIDE MEOVV | 2026 KGMA BEHIND\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "32Rf_o9QTHo",
+      "title": "𝙄𝙏𝙕𝙔 𝙒𝙖𝙨𝙨𝙪𝙥 😎 #ITZY #MIDZY #YEJI #예지 #LIA #리아 #RYUJIN #류진 #shorts",
+      "date": "2026-12-15",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=32Rf_o9QTHo",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "2av3kGMDjTE",
+      "title": "rhythm and me #Hearts2Hearts #하츠투하츠 #H2H #JUUN #주은",
+      "date": "2026-12-15",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=2av3kGMDjTE",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "-cL7X9MgZvk",
+      "title": "IVE 아이브 'LOVE DIVE' l Spotify DIVE ACADEMY Live Performance Video",
+      "date": "2026-12-15",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=-cL7X9MgZvk",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
     {
       "youtube": "xpjZsVDqZa0",
       "title": "지금 이게 몇 시야💢",
