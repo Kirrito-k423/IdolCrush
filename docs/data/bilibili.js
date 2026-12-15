@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-12-15T04:45:49+08:00",
+  "updatedAt": "2026-12-15T12:20:26+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -8,11 +8,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-15T04:44:03+08:00",
+      "checkedAt": "2026-12-15T12:18:15+08:00",
       "uploads": {
-        "status": "ok",
-        "checkedAt": "2026-12-15T04:43:54+08:00",
-        "lastSuccessAt": "2026-12-15T04:43:58+08:00",
+        "status": "partial",
+        "checkedAt": "2026-12-15T12:17:59+08:00",
+        "lastSuccessAt": "2026-12-15T12:18:06+08:00",
         "headBvids": [
           "BV1APCQzyEtB",
           "BV1CPCQzCEDX",
@@ -46,24 +46,23 @@ window.IC_BILIBILI = {
           "BV17NyJz2EWU"
         ],
         "pending": [],
+        "error": "HTTP 412",
+        "nextPage": 52,
         "total": 1516,
         "pagesFetched": [
-          1,
-          51
-        ],
-        "nextPage": 52,
-        "complete": true
+          1
+        ]
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-15T04:43:58+08:00",
-        "lastSuccessAt": "2026-12-14T22:03:11+08:00",
+        "status": "partial",
+        "checkedAt": "2026-12-15T12:18:06+08:00",
+        "lastSuccessAt": "2026-12-15T12:18:15+08:00",
         "headId": "1281675364211359808",
         "historyOffset": "1142818650625933315",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -74,11 +73,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-15T04:44:10+08:00",
+      "checkedAt": "2026-12-15T12:18:28+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-15T04:44:03+08:00",
-        "lastSuccessAt": "2026-12-15T04:44:05+08:00",
+        "checkedAt": "2026-12-15T12:18:15+08:00",
+        "lastSuccessAt": "2026-12-15T12:18:22+08:00",
         "headBvids": [
           "BV1BTUczTEw8",
           "BV1CECUziERh",
@@ -121,15 +120,15 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-15T04:44:05+08:00",
-        "lastSuccessAt": "2026-12-14T22:03:28+08:00",
-        "headId": "1281360676295540755",
+        "status": "partial",
+        "checkedAt": "2026-12-15T12:18:22+08:00",
+        "lastSuccessAt": "2026-12-15T12:18:28+08:00",
+        "headId": "1281711188550352902",
         "historyOffset": "1138759399731363848",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -140,11 +139,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-15T04:44:23+08:00",
+      "checkedAt": "2026-12-15T12:18:47+08:00",
       "uploads": {
-        "status": "ok",
-        "checkedAt": "2026-12-15T04:44:10+08:00",
-        "lastSuccessAt": "2026-12-15T04:44:14+08:00",
+        "status": "partial",
+        "checkedAt": "2026-12-15T12:18:28+08:00",
+        "lastSuccessAt": "2026-12-15T12:18:36+08:00",
         "headBvids": [
           "BV1i7C6zNE2p",
           "BV1X6CqzQE4u",
@@ -178,18 +177,17 @@ window.IC_BILIBILI = {
           "BV1sFsC6bEVA"
         ],
         "pending": [],
+        "error": "HTTP 412",
+        "nextPage": 70,
         "total": 2043,
         "pagesFetched": [
-          1,
-          69
-        ],
-        "nextPage": 70,
-        "complete": true
+          1
+        ]
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-12-15T04:44:14+08:00",
-        "lastSuccessAt": "2026-12-15T04:44:23+08:00",
+        "checkedAt": "2026-12-15T12:18:36+08:00",
+        "lastSuccessAt": "2026-12-15T12:18:47+08:00",
         "headId": "1279894426001342472",
         "historyOffset": "1145710443522686995",
         "historyComplete": false,
@@ -206,10 +204,10 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-15T04:44:33+08:00",
+      "checkedAt": "2026-12-15T12:19:01+08:00",
       "uploads": {
-        "status": "ok",
-        "checkedAt": "2026-12-15T04:44:23+08:00",
+        "status": "error",
+        "checkedAt": "2026-12-15T12:18:47+08:00",
         "lastSuccessAt": "2026-12-15T04:44:24+08:00",
         "headBvids": [
           "BV19eC2zmESG",
@@ -244,18 +242,15 @@ window.IC_BILIBILI = {
           "BV1dyTx6XEer"
         ],
         "pending": [],
-        "total": 629,
-        "pagesFetched": [
-          1,
-          21
-        ],
+        "error": "HTTP 412",
         "nextPage": 22,
-        "complete": true
+        "total": 629,
+        "pagesFetched": []
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-12-15T04:44:24+08:00",
-        "lastSuccessAt": "2026-12-15T04:44:33+08:00",
+        "checkedAt": "2026-12-15T12:18:55+08:00",
+        "lastSuccessAt": "2026-12-15T12:19:01+08:00",
         "headId": "1281297003357143049",
         "historyOffset": "1116576924478472212",
         "historyComplete": false,
@@ -272,11 +267,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-15T04:44:48+08:00",
+      "checkedAt": "2026-12-15T12:19:10+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-15T04:44:33+08:00",
-        "lastSuccessAt": "2026-12-15T04:44:41+08:00",
+        "checkedAt": "2026-12-15T12:19:01+08:00",
+        "lastSuccessAt": "2026-12-15T12:19:05+08:00",
         "headBvids": [
           "BV1giC9z8Ewp",
           "BV1Q3CRzvE2L",
@@ -319,15 +314,15 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "partial",
-        "checkedAt": "2026-12-15T04:44:41+08:00",
+        "status": "error",
+        "checkedAt": "2026-12-15T12:19:05+08:00",
         "lastSuccessAt": "2026-12-15T04:44:48+08:00",
         "headId": "1281695456074661911",
         "historyOffset": "1140418605723156480",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 1,
+        "pagesFetched": 0,
         "videosAdded": 0
       }
     },
@@ -341,11 +336,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-15T04:44:55+08:00",
+      "checkedAt": "2026-12-15T12:19:25+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-15T04:44:48+08:00",
-        "lastSuccessAt": "2026-12-15T04:44:49+08:00",
+        "checkedAt": "2026-12-15T12:19:10+08:00",
+        "lastSuccessAt": "2026-12-15T12:19:19+08:00",
         "headBvids": [
           "BV1PbCXzjEAj",
           "BV1USCqz1EYb",
@@ -388,15 +383,15 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-15T04:44:49+08:00",
-        "lastSuccessAt": "2026-12-14T22:04:05+08:00",
+        "status": "partial",
+        "checkedAt": "2026-12-15T12:19:19+08:00",
+        "lastSuccessAt": "2026-12-15T12:19:25+08:00",
         "headId": "1281697272848973912",
         "historyOffset": "1132754249497706519",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -409,11 +404,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-15T04:45:08+08:00",
+      "checkedAt": "2026-12-15T12:19:35+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-12-15T04:44:55+08:00",
-        "lastSuccessAt": "2026-12-14T22:04:09+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-15T12:19:25+08:00",
+        "lastSuccessAt": "2026-12-15T12:19:29+08:00",
         "headBvids": [
           "BV1dZC7zBE8E",
           "BV1fEkfzpEzz",
@@ -447,21 +442,24 @@ window.IC_BILIBILI = {
           "BV1imnd6gEHz"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 18,
         "total": 482,
-        "pagesFetched": []
+        "pagesFetched": [
+          1,
+          17
+        ],
+        "nextPage": 18,
+        "complete": true
       },
       "dynamic": {
-        "status": "partial",
-        "checkedAt": "2026-12-15T04:45:02+08:00",
+        "status": "error",
+        "checkedAt": "2026-12-15T12:19:29+08:00",
         "lastSuccessAt": "2026-12-15T04:45:08+08:00",
         "headId": "1280166598071550005",
         "historyOffset": "1135753854631018533",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 1,
+        "pagesFetched": 0,
         "videosAdded": 0
       }
     },
@@ -474,10 +472,10 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-15T04:45:20+08:00",
+      "checkedAt": "2026-12-15T12:19:48+08:00",
       "uploads": {
-        "status": "ok",
-        "checkedAt": "2026-12-15T04:45:08+08:00",
+        "status": "error",
+        "checkedAt": "2026-12-15T12:19:35+08:00",
         "lastSuccessAt": "2026-12-15T04:45:15+08:00",
         "headBvids": [
           "BV1ZzCXzBEN4",
@@ -512,24 +510,21 @@ window.IC_BILIBILI = {
           "BV167H76gEvQ"
         ],
         "pending": [],
-        "total": 278,
-        "pagesFetched": [
-          1,
-          10
-        ],
+        "error": "HTTP 412",
         "nextPage": 11,
-        "complete": true
+        "total": 278,
+        "pagesFetched": []
       },
       "dynamic": {
-        "status": "error",
-        "checkedAt": "2026-12-15T04:45:15+08:00",
-        "lastSuccessAt": "2026-12-14T22:04:23+08:00",
+        "status": "partial",
+        "checkedAt": "2026-12-15T12:19:42+08:00",
+        "lastSuccessAt": "2026-12-15T12:19:48+08:00",
         "headId": "1281635532707725409",
         "historyOffset": "1132065113411420160",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 0,
+        "pagesFetched": 1,
         "videosAdded": 0
       }
     },
@@ -542,11 +537,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-15T04:45:30+08:00",
+      "checkedAt": "2026-12-15T12:19:58+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-15T04:45:20+08:00",
-        "lastSuccessAt": "2026-12-15T04:45:24+08:00",
+        "checkedAt": "2026-12-15T12:19:48+08:00",
+        "lastSuccessAt": "2026-12-15T12:19:52+08:00",
         "headBvids": [
           "BV1xzC7zQEUs",
           "BV1Pukfz8EuL",
@@ -589,15 +584,15 @@ window.IC_BILIBILI = {
         "complete": true
       },
       "dynamic": {
-        "status": "partial",
-        "checkedAt": "2026-12-15T04:45:24+08:00",
+        "status": "error",
+        "checkedAt": "2026-12-15T12:19:52+08:00",
         "lastSuccessAt": "2026-12-15T04:45:30+08:00",
         "headId": "1280117631110610950",
         "historyOffset": "1136927755083972646",
         "historyComplete": false,
         "pending": [],
         "error": "动态暂未返回内容",
-        "pagesFetched": 1,
+        "pagesFetched": 0,
         "videosAdded": 0
       }
     },
@@ -610,11 +605,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-15T04:45:45+08:00",
+      "checkedAt": "2026-12-15T12:20:13+08:00",
       "uploads": {
         "status": "ok",
-        "checkedAt": "2026-12-15T04:45:30+08:00",
-        "lastSuccessAt": "2026-12-15T04:45:39+08:00",
+        "checkedAt": "2026-12-15T12:19:58+08:00",
+        "lastSuccessAt": "2026-12-15T12:20:06+08:00",
         "headBvids": [
           "BV1Aukfz8E1k",
           "BV1hVkxzmEHR",
@@ -658,8 +653,8 @@ window.IC_BILIBILI = {
       },
       "dynamic": {
         "status": "partial",
-        "checkedAt": "2026-12-15T04:45:39+08:00",
-        "lastSuccessAt": "2026-12-15T04:45:45+08:00",
+        "checkedAt": "2026-12-15T12:20:06+08:00",
+        "lastSuccessAt": "2026-12-15T12:20:13+08:00",
         "headId": "1279393503953027176",
         "historyOffset": "1136216456991604770",
         "historyComplete": false,
@@ -677,11 +672,11 @@ window.IC_BILIBILI = {
         "oa"
       ],
       "platform": "bilibili",
-      "status": "ok",
-      "checkedAt": "2026-12-15T04:45:49+08:00",
+      "status": "partial",
+      "checkedAt": "2026-12-15T12:20:26+08:00",
       "uploads": {
-        "status": "ok",
-        "checkedAt": "2026-12-15T04:45:45+08:00",
+        "status": "error",
+        "checkedAt": "2026-12-15T12:20:13+08:00",
         "lastSuccessAt": "2026-12-15T04:45:46+08:00",
         "headBvids": [
           "BV1sn1kzZEE3",
@@ -697,17 +692,15 @@ window.IC_BILIBILI = {
           "BV1HEHQ6BE2T"
         ],
         "pending": [],
-        "total": 11,
-        "pagesFetched": [
-          1
-        ],
+        "error": "HTTP 412",
         "nextPage": 2,
-        "complete": true
+        "total": 11,
+        "pagesFetched": []
       },
       "dynamic": {
         "status": "ok",
-        "checkedAt": "2026-12-15T04:45:46+08:00",
-        "lastSuccessAt": "2026-12-15T04:45:49+08:00",
+        "checkedAt": "2026-12-15T12:20:20+08:00",
+        "lastSuccessAt": "2026-12-15T12:20:26+08:00",
         "headId": "1277197946699382887",
         "historyOffset": "",
         "historyComplete": true,
@@ -878,6 +871,11 @@ window.IC_BILIBILI = {
         {
           "uid": "15774483",
           "kind": "upload"
+        },
+        {
+          "uid": "15774483",
+          "kind": "dynamic",
+          "url": "https://t.bilibili.com/1281711188550352902"
         }
       ]
     },
