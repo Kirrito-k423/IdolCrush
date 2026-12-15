@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-15T19:06:06+08:00",
+  "updatedAt": "2026-12-15T22:08:56+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T19:05:59+08:00",
+      "checkedAt": "2026-12-15T22:08:49+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T19:05:59+08:00",
+      "lastSuccessAt": "2026-12-15T22:08:49+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T19:06:00+08:00",
+      "checkedAt": "2026-12-15T22:08:50+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T19:06:00+08:00",
+      "lastSuccessAt": "2026-12-15T22:08:50+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T19:06:01+08:00",
+      "checkedAt": "2026-12-15T22:08:50+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T19:06:01+08:00",
+      "lastSuccessAt": "2026-12-15T22:08:51+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T19:06:02+08:00",
+      "checkedAt": "2026-12-15T22:08:51+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T19:06:02+08:00",
+      "lastSuccessAt": "2026-12-15T22:08:51+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T19:06:03+08:00",
+      "checkedAt": "2026-12-15T22:08:52+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T19:06:03+08:00",
+      "lastSuccessAt": "2026-12-15T22:08:52+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T19:06:04+08:00",
+      "checkedAt": "2026-12-15T22:08:53+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T19:06:04+08:00",
+      "lastSuccessAt": "2026-12-15T22:08:53+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T19:06:05+08:00",
+      "checkedAt": "2026-12-15T22:08:54+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T19:06:05+08:00",
+      "lastSuccessAt": "2026-12-15T22:08:54+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-15T19:06:05+08:00",
+      "checkedAt": "2026-12-15T22:08:55+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T19:06:05+08:00",
+      "lastSuccessAt": "2026-12-15T22:08:55+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-15T19:06:06+08:00",
+      "checkedAt": "2026-12-15T22:08:56+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T19:06:06+08:00",
+      "lastSuccessAt": "2026-12-15T22:08:56+08:00",
       "recentCount": 15
     }
   ],
@@ -139,6 +139,17 @@ window.IC_YOUTUBE = {
       "description": "[ITZY?ITZY!] EP 280 | 2026 Asia Artist Awards\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY \n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
       "sources": [
         "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "sX1wo_hxdps",
+      "title": "Looks Can Kill ✨ w/ #MINAMI #RESCENE #IVE #아이브 #LooksCanKill #룩스캔킬 #Shorts",
+      "date": "2026-12-15",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=sX1wo_hxdps",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
       ]
     },
     {
