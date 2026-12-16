@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-16T12:18:15+08:00",
+  "updatedAt": "2026-12-16T12:25:55+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,10 +11,10 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T12:18:08+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-16T08:16:29+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-16T12:25:55+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-16T12:25:55+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCEpFoWeCMCo5z3EvWaz6hQQ",
@@ -39,10 +39,10 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T12:18:09+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-16T08:16:31+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-16T12:25:55+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-16T12:25:55+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCtKtCiaWRz-d3EZn2xd1mdA",
@@ -67,10 +67,10 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T12:18:11+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-16T08:16:33+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-16T12:24:38+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-16T12:24:38+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCw98hcIDLRffhOC1_ttd4Zg",
@@ -107,10 +107,10 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T12:18:14+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-16T08:16:35+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-16T12:24:40+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-16T12:24:40+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCWpY0eSJtyO-qNAPbKFRSSg",
@@ -123,13 +123,24 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-16T12:18:15+08:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-16T08:16:36+08:00",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-16T12:22:06+08:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-16T12:22:06+08:00",
+      "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "U6mJ7Q_0yO8",
+      "title": "ah chin jaw??",
+      "date": "2026-12-16",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=U6mJ7Q_0yO8",
+      "description": "ah chin jaw??\n\n#MEOVV #미야오\n#SOOIN #수인 #ELLA #엘라\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
     {
       "youtube": "tpr_l6wK2yo",
       "title": "[ITZY?ITZY!] EP 280 | 2026 Asia Artist Awards",
