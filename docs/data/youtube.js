@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-16T23:20:06+08:00",
+  "updatedAt": "2026-12-17T05:59:06+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T23:19:58+08:00",
+      "checkedAt": "2026-12-17T05:58:59+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T23:19:58+08:00",
+      "lastSuccessAt": "2026-12-17T05:58:59+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T23:19:59+08:00",
+      "checkedAt": "2026-12-17T05:59:00+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T23:19:59+08:00",
+      "lastSuccessAt": "2026-12-17T05:59:00+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T23:20:00+08:00",
+      "checkedAt": "2026-12-17T05:59:01+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T23:20:00+08:00",
+      "lastSuccessAt": "2026-12-17T05:59:01+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T23:20:01+08:00",
+      "checkedAt": "2026-12-17T05:59:02+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T23:20:01+08:00",
+      "lastSuccessAt": "2026-12-17T05:59:02+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T23:20:02+08:00",
+      "checkedAt": "2026-12-17T05:59:03+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T23:20:02+08:00",
+      "lastSuccessAt": "2026-12-17T05:59:03+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T23:20:03+08:00",
+      "checkedAt": "2026-12-17T05:59:04+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T23:20:03+08:00",
+      "lastSuccessAt": "2026-12-17T05:59:04+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T23:20:04+08:00",
+      "checkedAt": "2026-12-17T05:59:04+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T23:20:04+08:00",
+      "lastSuccessAt": "2026-12-17T05:59:05+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-16T23:20:05+08:00",
+      "checkedAt": "2026-12-17T05:59:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T23:20:05+08:00",
+      "lastSuccessAt": "2026-12-17T05:59:05+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,24 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-16T23:20:06+08:00",
+      "checkedAt": "2026-12-17T05:59:06+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T23:20:06+08:00",
+      "lastSuccessAt": "2026-12-17T05:59:06+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "WS-DBtdcHHA",
+      "title": "원이🤍리마인🤍리브",
+      "date": "2026-12-17",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=WS-DBtdcHHA",
+      "description": "4th Mini Album [PULSE]  http://rescene.lnk.to/PULSE\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ\n#PULSE",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
     {
       "youtube": "whb-pGl6IB4",
       "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #KIMCHAEWON 선배님@LESSERAFIM_official",
