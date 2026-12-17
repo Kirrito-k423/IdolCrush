@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-17T12:18:10+08:00",
+  "updatedAt": "2026-12-17T18:55:17+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-17T12:18:02+08:00",
+      "checkedAt": "2026-12-17T18:55:10+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T12:18:02+08:00",
+      "lastSuccessAt": "2026-12-17T18:55:10+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-17T12:18:03+08:00",
+      "checkedAt": "2026-12-17T18:55:11+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T12:18:03+08:00",
+      "lastSuccessAt": "2026-12-17T18:55:11+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-17T12:18:04+08:00",
+      "checkedAt": "2026-12-17T18:55:12+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T12:18:04+08:00",
+      "lastSuccessAt": "2026-12-17T18:55:12+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-17T12:18:05+08:00",
+      "checkedAt": "2026-12-17T18:55:13+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T12:18:05+08:00",
+      "lastSuccessAt": "2026-12-17T18:55:13+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-17T12:18:06+08:00",
+      "checkedAt": "2026-12-17T18:55:13+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T12:18:06+08:00",
+      "lastSuccessAt": "2026-12-17T18:55:14+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-17T12:18:06+08:00",
+      "checkedAt": "2026-12-17T18:55:14+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T12:18:07+08:00",
+      "lastSuccessAt": "2026-12-17T18:55:14+08:00",
       "recentCount": 13
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-17T12:18:08+08:00",
+      "checkedAt": "2026-12-17T18:55:15+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T12:18:08+08:00",
+      "lastSuccessAt": "2026-12-17T18:55:15+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-17T12:18:09+08:00",
+      "checkedAt": "2026-12-17T18:55:16+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T12:18:09+08:00",
+      "lastSuccessAt": "2026-12-17T18:55:16+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,79 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-17T12:18:10+08:00",
+      "checkedAt": "2026-12-17T18:55:17+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T12:18:10+08:00",
+      "lastSuccessAt": "2026-12-17T18:55:17+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "uxx1MerqyQ4",
+      "title": "좀비논쟁 | 예능학개론 EP.2",
+      "date": "2026-12-17",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=uxx1MerqyQ4",
+      "description": "좀비논쟁 | 예능학개론 EP.2\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "r0vrdcsw2xk",
+      "title": "나보다 잘하지 마 | 예능학개론 EP.2",
+      "date": "2026-12-17",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=r0vrdcsw2xk",
+      "description": "나보다 잘하지 마 | 예능학개론 EP.2\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "oOUo8eCch0k",
+      "title": "good girls #Hearts2Hearts #하츠투하츠#JIWOO #YUHA #STELLA",
+      "date": "2026-12-17",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=oOUo8eCch0k",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "k5ksIjQ3_AM",
+      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #리즈 선배님@IVEstarship",
+      "date": "2026-12-17",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=k5ksIjQ3_AM",
+      "description": "#MINAMI #미나미 \n#RESCENE #리센느\n#IVE #아이브 \n#With #With_challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "Zoo6GgP7lOU",
+      "title": "오랜만에 돌아온 비지보이 👩‍💻",
+      "date": "2026-12-17",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=Zoo6GgP7lOU",
+      "description": "#LIV #리브 #リブ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "YvL3RPYn270",
+      "title": "wild wild #Hearts2Hearts #하츠투하츠 #H2H #IAN #이안",
+      "date": "2026-12-17",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=YvL3RPYn270",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
     {
       "youtube": "WS-DBtdcHHA",
       "title": "원이🤍리마인🤍리브",
@@ -139,6 +205,28 @@ window.IC_YOUTUBE = {
       "description": "4th Mini Album [PULSE]  http://rescene.lnk.to/PULSE\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ\n#PULSE",
       "sources": [
         "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "NYePJ1qQM_M",
+      "title": "어떻게 그런 말을 할 수 있어?🚰·̫🚰 | 예능학개론 EP.2",
+      "date": "2026-12-17",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=NYePJ1qQM_M",
+      "description": "어떻게 그런 말을 할 수 있어?🚰·̫🚰 | 예능학개론 EP.2\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "D00hj_sLJTI",
+      "title": "Want a 'Pop (Holiday Ver.)?",
+      "date": "2026-12-17",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=D00hj_sLJTI",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
       ]
     },
     {
