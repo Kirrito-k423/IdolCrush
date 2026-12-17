@@ -359627,11 +359627,11 @@ window.IC_VIDEO_RESOLUTIONS = {
     }
   },
   "failures": {},
-  "updatedAt": "2026-12-17T06:03:42+08:00",
+  "updatedAt": "2026-12-17T12:21:05+08:00",
   "status": {
-    "checkedAt": "2026-12-17T06:03:41+08:00",
-    "attempted": 170,
-    "succeeded": 170,
+    "checkedAt": "2026-12-17T12:21:03+08:00",
+    "attempted": 0,
+    "succeeded": 0,
     "blocked": false,
     "known": 9568,
     "total": 9568
@@ -362746,12 +362746,19 @@ window.IC_VIDEO_RESOLUTIONS = {
       "checkedAt": "2026-12-16T22:09:09+08:00"
     }
   },
-  "youtubeFailures": {},
+  "youtubeFailures": {
+    "WS-DBtdcHHA": {
+      "attempts": 1,
+      "checkedAt": "2026-12-17T12:21:05+08:00",
+      "retryAfter": "2026-12-24T12:21:05+08:00",
+      "error": "视频标识不匹配"
+    }
+  },
   "youtubeStatus": {
-    "checkedAt": "2026-12-17T06:03:42+08:00",
+    "checkedAt": "2026-12-17T12:21:05+08:00",
     "attempted": 1,
     "succeeded": 0,
-    "blocked": true,
+    "blocked": false,
     "known": 518,
     "total": 519
   }
