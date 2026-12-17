@@ -1,5 +1,5 @@
 window.IC_BILIBILI = {
-  "updatedAt": "2026-12-17T12:20:46+08:00",
+  "updatedAt": "2026-12-17T12:23:03+08:00",
   "sources": [
     {
       "uid": "3546824314980440",
@@ -140,11 +140,11 @@ window.IC_BILIBILI = {
       "artists": [],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-17T12:18:52+08:00",
+      "checkedAt": "2026-12-17T12:22:56+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-12-17T12:18:34+08:00",
-        "lastSuccessAt": "2026-12-17T05:59:33+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-17T12:22:55+08:00",
+        "lastSuccessAt": "2026-12-17T12:22:56+08:00",
         "headBvids": [
           "BV1CjmDznEEn",
           "BV1Whmmz5EEr",
@@ -178,10 +178,12 @@ window.IC_BILIBILI = {
           "BV1SEsU6DE6S"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 70,
         "total": 2046,
-        "pagesFetched": []
+        "pagesFetched": [
+          1
+        ],
+        "nextPage": 70,
+        "complete": false
       },
       "dynamic": {
         "status": "partial",
@@ -607,11 +609,11 @@ window.IC_BILIBILI = {
       ],
       "platform": "bilibili",
       "status": "partial",
-      "checkedAt": "2026-12-17T12:20:38+08:00",
+      "checkedAt": "2026-12-17T12:23:03+08:00",
       "uploads": {
-        "status": "error",
-        "checkedAt": "2026-12-17T12:20:25+08:00",
-        "lastSuccessAt": "2026-12-17T06:00:44+08:00",
+        "status": "ok",
+        "checkedAt": "2026-12-17T12:22:56+08:00",
+        "lastSuccessAt": "2026-12-17T12:23:03+08:00",
         "headBvids": [
           "BV1bvUTzGEWM",
           "BV1Aukfz8E1k",
@@ -645,10 +647,12 @@ window.IC_BILIBILI = {
           "BV1VzW36UEn6"
         ],
         "pending": [],
-        "error": "HTTP 412",
-        "nextPage": 24,
         "total": 673,
-        "pagesFetched": []
+        "pagesFetched": [
+          1
+        ],
+        "nextPage": 24,
+        "complete": false
       },
       "dynamic": {
         "status": "partial",
