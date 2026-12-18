@@ -359778,17 +359778,31 @@ window.IC_VIDEO_RESOLUTIONS = {
         }
       ],
       "checkedAt": "2026-12-18T02:49:04+08:00"
+    },
+    "BV1PVUezGEZh": {
+      "width": 3840,
+      "height": 2160,
+      "pages": [
+        {
+          "page": 1,
+          "cid": "44559828405",
+          "width": 3840,
+          "height": 2160,
+          "duration": 1552
+        }
+      ],
+      "checkedAt": "2026-12-18T22:05:43+08:00"
     }
   },
   "failures": {},
-  "updatedAt": "2026-12-18T18:34:42+08:00",
+  "updatedAt": "2026-12-18T22:05:43+08:00",
   "status": {
-    "checkedAt": "2026-12-18T18:34:39+08:00",
-    "attempted": 200,
-    "succeeded": 200,
+    "checkedAt": "2026-12-18T22:05:43+08:00",
+    "attempted": 1,
+    "succeeded": 1,
     "blocked": false,
-    "known": 9575,
-    "total": 9575
+    "known": 9576,
+    "total": 9576
   },
   "youtube": {
     "ELLCf9W2vAo": {
@@ -362981,8 +362995,8 @@ window.IC_VIDEO_RESOLUTIONS = {
     }
   },
   "youtubeStatus": {
-    "checkedAt": "2026-12-18T18:34:42+08:00",
-    "attempted": 2,
+    "checkedAt": "2026-12-18T22:05:43+08:00",
+    "attempted": 0,
     "succeeded": 0,
     "blocked": false,
     "known": 529,
