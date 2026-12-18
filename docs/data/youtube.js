@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-18T02:46:36+08:00",
+  "updatedAt": "2026-12-18T12:19:22+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T02:46:28+08:00",
+      "checkedAt": "2026-12-18T12:19:15+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T02:46:28+08:00",
+      "lastSuccessAt": "2026-12-18T12:19:15+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T02:46:29+08:00",
+      "checkedAt": "2026-12-18T12:19:16+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T02:46:29+08:00",
+      "lastSuccessAt": "2026-12-18T12:19:16+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T02:46:30+08:00",
+      "checkedAt": "2026-12-18T12:19:16+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T02:46:30+08:00",
+      "lastSuccessAt": "2026-12-18T12:19:17+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T02:46:31+08:00",
+      "checkedAt": "2026-12-18T12:19:17+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T02:46:31+08:00",
+      "lastSuccessAt": "2026-12-18T12:19:18+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T02:46:32+08:00",
+      "checkedAt": "2026-12-18T12:19:18+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T02:46:32+08:00",
+      "lastSuccessAt": "2026-12-18T12:19:18+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T02:46:33+08:00",
+      "checkedAt": "2026-12-18T12:19:19+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T02:46:33+08:00",
+      "lastSuccessAt": "2026-12-18T12:19:19+08:00",
       "recentCount": 14
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T02:46:34+08:00",
+      "checkedAt": "2026-12-18T12:19:20+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T02:46:34+08:00",
+      "lastSuccessAt": "2026-12-18T12:19:20+08:00",
       "recentCount": 2
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T02:46:35+08:00",
+      "checkedAt": "2026-12-18T12:19:21+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T02:46:35+08:00",
+      "lastSuccessAt": "2026-12-18T12:19:21+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-18T02:46:36+08:00",
+      "checkedAt": "2026-12-18T12:19:22+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T02:46:36+08:00",
+      "lastSuccessAt": "2026-12-18T12:19:22+08:00",
       "recentCount": 15
     }
   ],
@@ -139,6 +139,17 @@ window.IC_YOUTUBE = {
       "description": "#A2O #A2OLITE#NEON",
       "sources": [
         "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "CsaWSRqlrb8",
+      "title": "˚ෆ*₊",
+      "date": "2026-12-18",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=CsaWSRqlrb8",
+      "description": "˚ෆ*₊\n\n#MEOVV #미야오 #ANNA #안나\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
       ]
     },
     {
