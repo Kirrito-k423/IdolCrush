@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-18T22:03:10+08:00",
+  "updatedAt": "2026-12-19T02:33:15+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T22:03:03+08:00",
+      "checkedAt": "2026-12-19T02:33:07+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T22:03:04+08:00",
+      "lastSuccessAt": "2026-12-19T02:33:07+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T22:03:04+08:00",
+      "checkedAt": "2026-12-19T02:33:07+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T22:03:04+08:00",
+      "lastSuccessAt": "2026-12-19T02:33:08+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T22:03:05+08:00",
+      "checkedAt": "2026-12-19T02:33:09+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T22:03:05+08:00",
+      "lastSuccessAt": "2026-12-19T02:33:09+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T22:03:06+08:00",
+      "checkedAt": "2026-12-19T02:33:10+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T22:03:06+08:00",
+      "lastSuccessAt": "2026-12-19T02:33:10+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T22:03:07+08:00",
+      "checkedAt": "2026-12-19T02:33:10+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T22:03:07+08:00",
+      "lastSuccessAt": "2026-12-19T02:33:11+08:00",
       "recentCount": 15
     },
     {
@@ -81,10 +81,10 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T22:03:08+08:00",
+      "checkedAt": "2026-12-19T02:33:11+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T22:03:08+08:00",
-      "recentCount": 14
+      "lastSuccessAt": "2026-12-19T02:33:12+08:00",
+      "recentCount": 15
     },
     {
       "uid": "yt:UCn-SYb1TUz-1itK_uz4imUA",
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T22:03:09+08:00",
+      "checkedAt": "2026-12-19T02:33:13+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T22:03:09+08:00",
+      "lastSuccessAt": "2026-12-19T02:33:13+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-18T22:03:10+08:00",
+      "checkedAt": "2026-12-19T02:33:14+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T22:03:10+08:00",
+      "lastSuccessAt": "2026-12-19T02:33:14+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,24 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-18T22:03:10+08:00",
+      "checkedAt": "2026-12-19T02:33:15+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T22:03:10+08:00",
+      "lastSuccessAt": "2026-12-19T02:33:15+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "zQW-pNAMT74",
+      "title": "[IVE ON] 'Renegade' MV BEHIND",
+      "date": "2026-12-18",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=zQW-pNAMT74",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
     {
       "youtube": "l_433zOtK1E",
       "title": "🖤🍬🦊🎄❤️ #ITZY #MIDZY #YEJI #예지 #RYUJIN #류진 #CHAERYEONG #채령 #shorts",
@@ -148,6 +159,39 @@ window.IC_YOUTUBE = {
       "publisher": "A2O LITE · YouTube",
       "source": "https://www.youtube.com/watch?v=iRR2Kw-p-So",
       "description": "#A2O #A2OLITE#NEON",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "ci1l3oYoT_M",
+      "title": "On repeat 👀🫢 #A2O #A2OLITE #AIJING #XILI #VORA",
+      "date": "2026-12-18",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=ci1l3oYoT_M",
+      "description": "",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "K8iy8_kJRLg",
+      "title": "A+H=😂 #A2O #A2OLITE",
+      "date": "2026-12-18",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=K8iy8_kJRLg",
+      "description": "",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "JFnT6WYRIF4",
+      "title": "LITE가 MAY 언니들 키 가져갔어요? #A2O #A2OMAY #A2OLITE",
+      "date": "2026-12-18",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=JFnT6WYRIF4",
+      "description": "",
       "sources": [
         "yt:UCw98hcIDLRffhOC1_ttd4Zg"
       ]
