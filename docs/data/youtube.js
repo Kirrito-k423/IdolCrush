@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-20T18:04:22+08:00",
+  "updatedAt": "2026-12-21T02:05:33+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T18:04:14+08:00",
+      "checkedAt": "2026-12-21T02:05:25+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T18:04:14+08:00",
+      "lastSuccessAt": "2026-12-21T02:05:26+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T18:04:15+08:00",
+      "checkedAt": "2026-12-21T02:05:26+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T18:04:15+08:00",
+      "lastSuccessAt": "2026-12-21T02:05:26+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T18:04:16+08:00",
+      "checkedAt": "2026-12-21T02:05:27+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T18:04:16+08:00",
+      "lastSuccessAt": "2026-12-21T02:05:27+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T18:04:17+08:00",
+      "checkedAt": "2026-12-21T02:05:28+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T18:04:17+08:00",
+      "lastSuccessAt": "2026-12-21T02:05:28+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T18:04:18+08:00",
+      "checkedAt": "2026-12-21T02:05:29+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T18:04:18+08:00",
+      "lastSuccessAt": "2026-12-21T02:05:29+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T18:04:19+08:00",
+      "checkedAt": "2026-12-21T02:05:30+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T18:04:19+08:00",
+      "lastSuccessAt": "2026-12-21T02:05:30+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T18:04:20+08:00",
+      "checkedAt": "2026-12-21T02:05:31+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T18:04:20+08:00",
+      "lastSuccessAt": "2026-12-21T02:05:31+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T18:04:21+08:00",
+      "checkedAt": "2026-12-21T02:05:32+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T18:04:21+08:00",
+      "lastSuccessAt": "2026-12-21T02:05:32+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-20T18:04:22+08:00",
+      "checkedAt": "2026-12-21T02:05:33+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T18:04:22+08:00",
+      "lastSuccessAt": "2026-12-21T02:05:33+08:00",
       "recentCount": 15
     }
   ],
@@ -153,6 +153,17 @@ window.IC_YOUTUBE = {
       ]
     },
     {
+      "youtube": "NyM00JKQ3W4",
+      "title": "#체포하겠어 🚨 with #장윤정 선배님 🎀#You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-12-20",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=NyM00JKQ3W4",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
       "youtube": "LVYTRk2Ak-0",
       "title": "𝙂𝙊 𝙃𝘼𝙍𝘿𝙀𝙍",
       "date": "2026-12-20",
@@ -161,6 +172,17 @@ window.IC_YOUTUBE = {
       "description": "𝙂𝙊 𝙃𝘼𝙍𝘿𝙀𝙍\n\n#MEOVV #미야오\n#GOHARD #MEOVV_GOHARD\n#THEBLACKLABEL #더블랙레이블",
       "sources": [
         "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "Hi0kFhZi3xE",
+      "title": "RESCENE (리센느) 'PULSE' Album Live",
+      "date": "2026-12-20",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=Hi0kFhZi3xE",
+      "description": "RESCENE (리센느) 'PULSE' Album Live\n4th Mini Album [PULSE]  http://rescene.lnk.to/PULSE\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ\n#PULSE",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
       ]
     },
     {
@@ -184,6 +206,17 @@ window.IC_YOUTUBE = {
       "description": "RESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
       "sources": [
         "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "0RyF2iS_SEI",
+      "title": "ɪ ʀᴇᴀʟʟʏ ᴍɪss ʏᴏᴜ ᰔ",
+      "date": "2026-12-20",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=0RyF2iS_SEI",
+      "description": "ɪ ʀᴇᴀʟʟʏ ᴍɪss ʏᴏᴜ ᰔ\n\n#MEOVV #미야오\n#SOOIN #수인 #ANNA #안나\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
       ]
     },
     {
