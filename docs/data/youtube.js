@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-20T12:21:07+08:00",
+  "updatedAt": "2026-12-20T18:04:22+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T12:20:59+08:00",
+      "checkedAt": "2026-12-20T18:04:14+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T12:20:59+08:00",
+      "lastSuccessAt": "2026-12-20T18:04:14+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T12:21:00+08:00",
+      "checkedAt": "2026-12-20T18:04:15+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T12:21:00+08:00",
+      "lastSuccessAt": "2026-12-20T18:04:15+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T12:21:01+08:00",
+      "checkedAt": "2026-12-20T18:04:16+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T12:21:01+08:00",
+      "lastSuccessAt": "2026-12-20T18:04:16+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T12:21:02+08:00",
+      "checkedAt": "2026-12-20T18:04:17+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T12:21:02+08:00",
+      "lastSuccessAt": "2026-12-20T18:04:17+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T12:21:03+08:00",
+      "checkedAt": "2026-12-20T18:04:18+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T12:21:03+08:00",
+      "lastSuccessAt": "2026-12-20T18:04:18+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T12:21:04+08:00",
+      "checkedAt": "2026-12-20T18:04:19+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T12:21:04+08:00",
+      "lastSuccessAt": "2026-12-20T18:04:19+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T12:21:05+08:00",
+      "checkedAt": "2026-12-20T18:04:20+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T12:21:05+08:00",
+      "lastSuccessAt": "2026-12-20T18:04:20+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-20T12:21:06+08:00",
+      "checkedAt": "2026-12-20T18:04:21+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T12:21:06+08:00",
+      "lastSuccessAt": "2026-12-20T18:04:21+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,69 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-20T12:21:07+08:00",
+      "checkedAt": "2026-12-20T18:04:22+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T12:21:07+08:00",
+      "lastSuccessAt": "2026-12-20T18:04:22+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "nSdaXXABMgg",
+      "title": "글릿들 석방하겠어 l '체포하겠어 (You’re Under Arrest)' 음악방송 비하인드",
+      "date": "2026-12-20",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=nSdaXXABMgg",
+      "description": "#ILLIT #아일릿 \n#체포하겠어 #You_re_Under_Arrest\n#BREAK_EVEN \n\n한국어 자막은 나중에 제공될 예정입니다. 양해 부탁 드립니다.\nEnglish subtitle will be provided later. We ask for your generous understanding.\n日本語の字幕は後日サポートされる予定です。あらかじめご了承ください。\n中文字幕待日后添加。望大家谅解。\nEstarán disponibles más adelante los subtítulos en español.\nTakarir Indonesia akan tersedia segera. Terima kasih atas pengertian dan kesabaran Anda.\nซับไตเติลภาษาไทยจะถูกเพิ่มเข้ามาในภายหลัง\n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "aFNA6XWX8Uo",
+      "title": "#2026Recap of #ILLIT 2️⃣0️⃣2️⃣6️⃣👋 #TheYearonTikTok",
+      "date": "2026-12-20",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=aFNA6XWX8Uo",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "LVYTRk2Ak-0",
+      "title": "𝙂𝙊 𝙃𝘼𝙍𝘿𝙀𝙍",
+      "date": "2026-12-20",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=LVYTRk2Ak-0",
+      "description": "𝙂𝙊 𝙃𝘼𝙍𝘿𝙀𝙍\n\n#MEOVV #미야오\n#GOHARD #MEOVV_GOHARD\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "AGNx3m1KJOQ",
+      "title": "안녕하세요원이입니다잘부탁드립니다",
+      "date": "2026-12-20",
+      "publisher": "WONI 个人频道 · YouTube",
+      "source": "https://www.youtube.com/watch?v=AGNx3m1KJOQ",
+      "description": "솔파스튜디오 제작\nⓒ2026. Solfa Studio All rights reserved.",
+      "sources": [
+        "yt:UCWpY0eSJtyO-qNAPbKFRSSg"
+      ],
+      "category": "solo"
+    },
+    {
+      "youtube": "19-5vVUSgOQ",
+      "title": "1000 🩷",
+      "date": "2026-12-20",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=19-5vVUSgOQ",
+      "description": "RESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
     {
       "youtube": "t3_oIjYY2-c",
       "title": "떠의 하루하루 #IVE #아이브 #LEESEO #이서 #Shorts",
