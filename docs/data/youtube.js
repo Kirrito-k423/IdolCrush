@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-21T02:05:33+08:00",
+  "updatedAt": "2026-12-21T19:43:34+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-21T02:05:25+08:00",
+      "checkedAt": "2026-12-21T19:43:26+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T02:05:26+08:00",
+      "lastSuccessAt": "2026-12-21T19:43:26+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-21T02:05:26+08:00",
+      "checkedAt": "2026-12-21T19:43:27+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T02:05:26+08:00",
+      "lastSuccessAt": "2026-12-21T19:43:27+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-21T02:05:27+08:00",
+      "checkedAt": "2026-12-21T19:43:28+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T02:05:27+08:00",
+      "lastSuccessAt": "2026-12-21T19:43:28+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-21T02:05:28+08:00",
+      "checkedAt": "2026-12-21T19:43:29+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T02:05:28+08:00",
+      "lastSuccessAt": "2026-12-21T19:43:29+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-21T02:05:29+08:00",
+      "checkedAt": "2026-12-21T19:43:30+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T02:05:29+08:00",
+      "lastSuccessAt": "2026-12-21T19:43:30+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-21T02:05:30+08:00",
+      "checkedAt": "2026-12-21T19:43:31+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T02:05:30+08:00",
+      "lastSuccessAt": "2026-12-21T19:43:31+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-21T02:05:31+08:00",
+      "checkedAt": "2026-12-21T19:43:32+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T02:05:31+08:00",
+      "lastSuccessAt": "2026-12-21T19:43:32+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-21T02:05:32+08:00",
+      "checkedAt": "2026-12-21T19:43:32+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T02:05:32+08:00",
+      "lastSuccessAt": "2026-12-21T19:43:33+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,123 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-21T02:05:33+08:00",
+      "checkedAt": "2026-12-21T19:43:33+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T02:05:33+08:00",
+      "lastSuccessAt": "2026-12-21T19:43:34+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "rIwJtDC186g",
+      "title": "그쵸 그쵸 너무 예쁘죠♡ | 예능학개론 EP.3",
+      "date": "2026-12-21",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=rIwJtDC186g",
+      "description": "그쵸 그쵸 너무 예쁘죠♡ | 예능학개론 EP.3\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "ob1t1eWQBMw",
+      "title": "키 조금 크고 물광도 살짝 돌고 | 예능학개론 EP.3",
+      "date": "2026-12-21",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=ob1t1eWQBMw",
+      "description": "키 조금 크고 물광도 살짝 돌고 | 예능학개론 EP.3\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "k9mS2Rm-rUg",
+      "title": "Jingle All the Way 🔔",
+      "date": "2026-12-21",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=k9mS2Rm-rUg",
+      "description": "#A2O #A2OLITE",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "chZQG5Uw4iA",
+      "title": "1001💝",
+      "date": "2026-12-21",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=chZQG5Uw4iA",
+      "description": "#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "ZMolm9SQmNo",
+      "title": "tear drop says.. #Hearts2Hearts #하츠투하츠 #H2H #CARMEN #카르멘",
+      "date": "2026-12-21",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=ZMolm9SQmNo",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "VFkZSFvFwcE",
+      "title": "안녕하세요 Future 혁이에요 😏 | 예능학개론 EP.3",
+      "date": "2026-12-21",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=VFkZSFvFwcE",
+      "description": "안녕하세요 Future 혁이에요 😏 | 예능학개론 EP.3\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "Lp3tb5kAAm4",
+      "title": "Holiday Groove 🎄",
+      "date": "2026-12-21",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=Lp3tb5kAAm4",
+      "description": "#A2O #A2OLITE",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "J8FmjROLVrA",
+      "title": "LITE에게 찾아온 루돌프 드론 🦌🎄",
+      "date": "2026-12-21",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=J8FmjROLVrA",
+      "description": "#A2O #A2OLITE",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "Amd5zq8ZsW4",
+      "title": "#체포하겠어 🚨 with #냉장고를부탁해 #You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2026-12-21",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=Amd5zq8ZsW4",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "6nv5kOTtElw",
+      "title": "L-♡-V-E is you...🫵",
+      "date": "2026-12-21",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=6nv5kOTtElw",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
     {
       "youtube": "nSdaXXABMgg",
       "title": "글릿들 석방하겠어 l '체포하겠어 (You’re Under Arrest)' 음악방송 비하인드",
