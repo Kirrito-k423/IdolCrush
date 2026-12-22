@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-22T19:27:54+08:00",
+  "updatedAt": "2026-12-23T04:06:52+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T19:27:47+08:00",
+      "checkedAt": "2026-12-23T04:06:44+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T19:27:47+08:00",
+      "lastSuccessAt": "2026-12-23T04:06:44+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T19:27:48+08:00",
+      "checkedAt": "2026-12-23T04:06:45+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T19:27:48+08:00",
+      "lastSuccessAt": "2026-12-23T04:06:45+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T19:27:49+08:00",
+      "checkedAt": "2026-12-23T04:06:46+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T19:27:49+08:00",
+      "lastSuccessAt": "2026-12-23T04:06:46+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T19:27:50+08:00",
+      "checkedAt": "2026-12-23T04:06:47+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T19:27:50+08:00",
+      "lastSuccessAt": "2026-12-23T04:06:47+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T19:27:51+08:00",
+      "checkedAt": "2026-12-23T04:06:48+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T19:27:51+08:00",
+      "lastSuccessAt": "2026-12-23T04:06:48+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T19:27:51+08:00",
+      "checkedAt": "2026-12-23T04:06:49+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T19:27:52+08:00",
+      "lastSuccessAt": "2026-12-23T04:06:49+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T19:27:52+08:00",
+      "checkedAt": "2026-12-23T04:06:50+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T19:27:53+08:00",
+      "lastSuccessAt": "2026-12-23T04:06:50+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T19:27:53+08:00",
+      "checkedAt": "2026-12-23T04:06:51+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T19:27:53+08:00",
+      "lastSuccessAt": "2026-12-23T04:06:51+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-22T19:27:54+08:00",
+      "checkedAt": "2026-12-23T04:06:52+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T19:27:54+08:00",
+      "lastSuccessAt": "2026-12-23T04:06:52+08:00",
       "recentCount": 15
     }
   ],
@@ -161,6 +161,17 @@ window.IC_YOUTUBE = {
       "description": "",
       "sources": [
         "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "_a8r3RLl_Ww",
+      "title": "ฅ^._.^ฅ ฅ(‗• ·̫ •‗ฅ)",
+      "date": "2026-12-22",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=_a8r3RLl_Ww",
+      "description": "#A2OMAY #CHENYU #A2OLITE #HIMEKI #MERCI",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
       ]
     },
     {
@@ -227,6 +238,17 @@ window.IC_YOUTUBE = {
       "description": "",
       "sources": [
         "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "DL-rigd7vL8",
+      "title": "[IVE ON] LIZ X H&M BEHIND",
+      "date": "2026-12-22",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=DL-rigd7vL8",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
       ]
     },
     {
