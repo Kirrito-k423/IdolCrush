@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-22T05:54:44+08:00",
+  "updatedAt": "2026-12-22T19:27:54+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T05:54:36+08:00",
+      "checkedAt": "2026-12-22T19:27:47+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T05:54:36+08:00",
+      "lastSuccessAt": "2026-12-22T19:27:47+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T05:54:37+08:00",
+      "checkedAt": "2026-12-22T19:27:48+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T05:54:37+08:00",
+      "lastSuccessAt": "2026-12-22T19:27:48+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T05:54:38+08:00",
+      "checkedAt": "2026-12-22T19:27:49+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T05:54:38+08:00",
+      "lastSuccessAt": "2026-12-22T19:27:49+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T05:54:39+08:00",
+      "checkedAt": "2026-12-22T19:27:50+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T05:54:39+08:00",
+      "lastSuccessAt": "2026-12-22T19:27:50+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T05:54:40+08:00",
+      "checkedAt": "2026-12-22T19:27:51+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T05:54:40+08:00",
+      "lastSuccessAt": "2026-12-22T19:27:51+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T05:54:40+08:00",
+      "checkedAt": "2026-12-22T19:27:51+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T05:54:41+08:00",
+      "lastSuccessAt": "2026-12-22T19:27:52+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T05:54:42+08:00",
+      "checkedAt": "2026-12-22T19:27:52+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T05:54:42+08:00",
+      "lastSuccessAt": "2026-12-22T19:27:53+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-22T05:54:43+08:00",
+      "checkedAt": "2026-12-22T19:27:53+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T05:54:43+08:00",
+      "lastSuccessAt": "2026-12-22T19:27:53+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,134 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-22T05:54:44+08:00",
+      "checkedAt": "2026-12-22T19:27:54+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T05:54:44+08:00",
+      "lastSuccessAt": "2026-12-22T19:27:54+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "zWDnfwSuex4",
+      "title": "INSIDE MEOVV | KPOP PLANET in TAIPEI BEHIND",
+      "date": "2026-12-22",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=zWDnfwSuex4",
+      "description": "INSIDE MEOVV | KPOP PLANET in TAIPEI BEHIND\n\n► https://youtu.be/W4Kur0gmIe8\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "yEqcxsk43mc",
+      "title": "Love You💞",
+      "date": "2026-12-22",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=yEqcxsk43mc",
+      "description": "#A2O #A2OLITE #YOUNG #AYUNE",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "pOl2D_KoyRQ",
+      "title": "Remember that special gift? Guess...🎁",
+      "date": "2026-12-22",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=pOl2D_KoyRQ",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "TsRY-fPPxF0",
+      "title": "INSIDE MEOVV | KPOP PLANET in TAIPEI BEHIND",
+      "date": "2026-12-22",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=TsRY-fPPxF0",
+      "description": "INSIDE MEOVV | KPOP PLANET in TAIPEI BEHIND\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "RwFrZHBOCXU",
+      "title": "𝒹ℴ 𝓎ℴ𝓊 𝓁ℴ𝓋ℯ 𝓂ℯ",
+      "date": "2026-12-22",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=RwFrZHBOCXU",
+      "description": "𝒹ℴ 𝓎ℴ𝓊 𝓁ℴ𝓋ℯ 𝓂ℯ\n\n#MEOVV #미야오 #GAWON #가원\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "NKefqHr8t-I",
+      "title": "𝜗𝜚 ⊹ ࣪ ˖ 𝑀𝑒𝑟𝑟𝑦 𝐶ℎ𝑟𝑖𝑠𝑡𝑚𝑎𝑠  ˖ ࣪ ⊹𝜗𝜚 #IVE #아이브 #ANYUJIN #안유진 #Shorts",
+      "date": "2026-12-22",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=NKefqHr8t-I",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "N2Onh-3q8dQ",
+      "title": "[ITZY? ITZY!] EP 281 | Chaeryeong COSMOPOLITAN X Maison Clover & Ryujin VOGUE Hong Kong",
+      "date": "2026-12-22",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=N2Onh-3q8dQ",
+      "description": "[ITZY? ITZY!] EP 281 | Chaeryeong COSMOPOLITAN X Maison Clover & Ryujin VOGUE Hong Kong\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY #RYUJIN #CHAERYEONG \n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "KahEGbpyY6U",
+      "title": "그런 기니 여기 있잖아",
+      "date": "2026-12-22",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=KahEGbpyY6U",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "GIPZWG_CU4o",
+      "title": "뀨웅? #Hearts2Hearts #H2H #YUHA #A_NA #YE_ON",
+      "date": "2026-12-22",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=GIPZWG_CU4o",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "9yz5vUQmW3E",
+      "title": "어느 계절에든 리즈는 리즈💜｜[IVE ON] LIZ X H&M BEHIND PREVIEW #Shorts",
+      "date": "2026-12-22",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=9yz5vUQmW3E",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "469iHrAp5_I",
+      "title": "저희랑 뉴욕 투어를 한 번 해보실래요? ｡.•*¨✈ | Hearts2Hearts 하츠투하츠 in New York BH2ND #1",
+      "date": "2026-12-22",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=469iHrAp5_I",
+      "description": "Hearts2Hearts' 1st Japan Single \"ICONIC HEART\" is out! \nListen and download on your favorite platform: https://lnk.to/H2H_ICONICHEART\n\n🪄 'ICONIC HEART' MV  https://youtu.be/chl0R8C4NJ8\n✨ 'ICONIC HEART (Korean Ver.)' MV https://youtu.be/DK_dr_n2rM4\n\nSubscribe to Hearts2Hearts Official YouTube Channel!\nhttps://www.youtube.com/@hearts2hearts.official?sub_confirmation=1\n\nHearts2Hearts Official\nhttps://www.youtube.com/@hearts2hearts.official\nhttps://twitter.com/Hearts2Hearts\nhttps://www.instagram.com/hearts2hearts/\nhttps://www.tiktok.com/@hearts2hearts\nhttps://www.facebook.com/hearts2heartsH2H\nhttps://weibo.com/u/7971304015\n\n#Hearts2Hearts #하츠투하츠 #H2H \n#Hearts2Hearts_in_NewYork\n#BH2ND",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
     {
       "youtube": "rIwJtDC186g",
       "title": "그쵸 그쵸 너무 예쁘죠♡ | 예능학개론 EP.3",
@@ -375,11 +496,11 @@ window.IC_YOUTUBE = {
     },
     {
       "youtube": "TqH-ic9VKX8",
-      "title": "Happy Holidays 🎄 #A2O #A2OLITE",
+      "title": "Happy Holidays 🎄",
       "date": "2026-12-19",
       "publisher": "A2O LITE · YouTube",
       "source": "https://www.youtube.com/watch?v=TqH-ic9VKX8",
-      "description": "",
+      "description": "#A2O #A2OLITE",
       "sources": [
         "yt:UCw98hcIDLRffhOC1_ttd4Zg"
       ]
@@ -474,33 +595,33 @@ window.IC_YOUTUBE = {
     },
     {
       "youtube": "ci1l3oYoT_M",
-      "title": "On repeat 👀🫢 #A2O #A2OLITE #AIJING #XILI #VORA",
+      "title": "On repeat 👀🫢",
       "date": "2026-12-18",
       "publisher": "A2O LITE · YouTube",
       "source": "https://www.youtube.com/watch?v=ci1l3oYoT_M",
-      "description": "",
+      "description": "#A2O #A2OLITE #AIJING #XILI #VORA",
       "sources": [
         "yt:UCw98hcIDLRffhOC1_ttd4Zg"
       ]
     },
     {
       "youtube": "K8iy8_kJRLg",
-      "title": "A+H=😂 #A2O #A2OLITE",
+      "title": "A+H=😂",
       "date": "2026-12-18",
       "publisher": "A2O LITE · YouTube",
       "source": "https://www.youtube.com/watch?v=K8iy8_kJRLg",
-      "description": "",
+      "description": "#A2O #A2OLITE",
       "sources": [
         "yt:UCw98hcIDLRffhOC1_ttd4Zg"
       ]
     },
     {
       "youtube": "JFnT6WYRIF4",
-      "title": "LITE가 MAY 언니들 키 가져갔어요? #A2O #A2OMAY #A2OLITE",
+      "title": "LITE가 MAY 언니들 키 가져갔어요?",
       "date": "2026-12-18",
       "publisher": "A2O LITE · YouTube",
       "source": "https://www.youtube.com/watch?v=JFnT6WYRIF4",
-      "description": "",
+      "description": "#A2O #A2OMAY #A2OLITE",
       "sources": [
         "yt:UCw98hcIDLRffhOC1_ttd4Zg"
       ]
@@ -2206,7 +2327,7 @@ window.IC_YOUTUBE = {
     },
     {
       "youtube": "egpOWzNwCOc",
-      "title": "A2O LITE 가을 소풍? 분석중~ 🪁 Ep.2",
+      "title": "[Zal-Life] A2O LITE 가을 소풍? 분석중~ 🪁 Ep.2",
       "date": "2026-12-02",
       "publisher": "A2O LITE · YouTube",
       "source": "https://www.youtube.com/watch?v=egpOWzNwCOc",
@@ -3164,7 +3285,7 @@ window.IC_YOUTUBE = {
     },
     {
       "youtube": "2u9jH92J7uQ",
-      "title": "A2O LITE 가을 소풍? LIKE THAT! 🧺 Ep.1",
+      "title": "[Zal-Life] A2O LITE 가을 소풍? LIKE THAT! 🧺 Ep.1",
       "date": "2026-11-25",
       "publisher": "A2O LITE · YouTube",
       "source": "https://www.youtube.com/watch?v=2u9jH92J7uQ",
