@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-23T19:24:59+08:00",
+  "updatedAt": "2026-12-24T03:45:24+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T19:24:50+08:00",
+      "checkedAt": "2026-12-24T03:45:17+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T19:24:51+08:00",
+      "lastSuccessAt": "2026-12-24T03:45:17+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T19:24:51+08:00",
+      "checkedAt": "2026-12-24T03:45:18+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T19:24:52+08:00",
+      "lastSuccessAt": "2026-12-24T03:45:18+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T19:24:52+08:00",
+      "checkedAt": "2026-12-24T03:45:19+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T19:24:53+08:00",
+      "lastSuccessAt": "2026-12-24T03:45:19+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T19:24:54+08:00",
+      "checkedAt": "2026-12-24T03:45:20+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T19:24:54+08:00",
+      "lastSuccessAt": "2026-12-24T03:45:20+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T19:24:55+08:00",
+      "checkedAt": "2026-12-24T03:45:21+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T19:24:55+08:00",
+      "lastSuccessAt": "2026-12-24T03:45:21+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T19:24:56+08:00",
+      "checkedAt": "2026-12-24T03:45:22+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T19:24:56+08:00",
+      "lastSuccessAt": "2026-12-24T03:45:22+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T19:24:57+08:00",
+      "checkedAt": "2026-12-24T03:45:23+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T19:24:57+08:00",
+      "lastSuccessAt": "2026-12-24T03:45:23+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T19:24:58+08:00",
+      "checkedAt": "2026-12-24T03:45:23+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T19:24:58+08:00",
+      "lastSuccessAt": "2026-12-24T03:45:23+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-23T19:24:59+08:00",
+      "checkedAt": "2026-12-24T03:45:24+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T19:24:59+08:00",
+      "lastSuccessAt": "2026-12-24T03:45:24+08:00",
       "recentCount": 15
     }
   ],
@@ -142,6 +142,28 @@ window.IC_YOUTUBE = {
       ]
     },
     {
+      "youtube": "mXixvmUU9S0",
+      "title": "아 크리스마스 기대 하나도 안 된다🎄❄️",
+      "date": "2026-12-23",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=mXixvmUU9S0",
+      "description": "아 크리스마스 기대 하나도 안 된다🎄❄️\n\n#MEOVV #미야오 \n#SOOIN #수인 #NARIN #나린\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "hTLvJHmlCwA",
+      "title": "no need for ornaments #Hearts2Hearts #하츠투하츠 #H2H",
+      "date": "2026-12-23",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=hTLvJHmlCwA",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
       "youtube": "fb4xQkiElhs",
       "title": "레미니와 함께 기다리는 크리스마스 🔔",
       "date": "2026-12-23",
@@ -150,6 +172,50 @@ window.IC_YOUTUBE = {
       "description": "#WONI #원이 #ウォニ\n#LIV #리브 #リブ\n#RESCENE #리센느 #リセンヌ \n#challenge",
       "sources": [
         "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "eVUeInpsRJI",
+      "title": "이건 우리의 몇 번째 겨울일까 #Hearts2Hearts #하츠투하츠 #H2H #JIWOO #YUHA",
+      "date": "2026-12-23",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=eVUeInpsRJI",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "Z-Or3_HMPZY",
+      "title": "조금 엉뚱해도 좋아 그게 우리 같아 #Hearts2Hearts #하츠투하츠 #H2H",
+      "date": "2026-12-23",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=Z-Or3_HMPZY",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "UxXrPzfOBvA",
+      "title": "체포왔다",
+      "date": "2026-12-23",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=UxXrPzfOBvA",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "Qos-T6G8DKQ",
+      "title": "[IVE ON] JANGWONYOUNG X HONG KONG DISNEYLAND BEHIND",
+      "date": "2026-12-23",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=Qos-T6G8DKQ",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
       ]
     },
     {
