@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-23T04:06:52+08:00",
+  "updatedAt": "2026-12-23T19:24:59+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T04:06:44+08:00",
+      "checkedAt": "2026-12-23T19:24:50+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T04:06:44+08:00",
+      "lastSuccessAt": "2026-12-23T19:24:51+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T04:06:45+08:00",
+      "checkedAt": "2026-12-23T19:24:51+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T04:06:45+08:00",
+      "lastSuccessAt": "2026-12-23T19:24:52+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T04:06:46+08:00",
+      "checkedAt": "2026-12-23T19:24:52+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T04:06:46+08:00",
+      "lastSuccessAt": "2026-12-23T19:24:53+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T04:06:47+08:00",
+      "checkedAt": "2026-12-23T19:24:54+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T04:06:47+08:00",
+      "lastSuccessAt": "2026-12-23T19:24:54+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T04:06:48+08:00",
+      "checkedAt": "2026-12-23T19:24:55+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T04:06:48+08:00",
+      "lastSuccessAt": "2026-12-23T19:24:55+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T04:06:49+08:00",
+      "checkedAt": "2026-12-23T19:24:56+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T04:06:49+08:00",
+      "lastSuccessAt": "2026-12-23T19:24:56+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T04:06:50+08:00",
+      "checkedAt": "2026-12-23T19:24:57+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T04:06:50+08:00",
+      "lastSuccessAt": "2026-12-23T19:24:57+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-23T04:06:51+08:00",
+      "checkedAt": "2026-12-23T19:24:58+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T04:06:51+08:00",
+      "lastSuccessAt": "2026-12-23T19:24:58+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,112 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-23T04:06:52+08:00",
+      "checkedAt": "2026-12-23T19:24:59+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T04:06:52+08:00",
+      "lastSuccessAt": "2026-12-23T19:24:59+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "nGkxCuCRexc",
+      "title": "달콤달콤해🍫",
+      "date": "2026-12-23",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=nGkxCuCRexc",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "fb4xQkiElhs",
+      "title": "레미니와 함께 기다리는 크리스마스 🔔",
+      "date": "2026-12-23",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=fb4xQkiElhs",
+      "description": "#WONI #원이 #ウォニ\n#LIV #리브 #リブ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "PIkl75OIgUU",
+      "title": "[Zal-Life] A2O LITE 힐링캠프: 같이 놀아볼게👩‍🍳🛝✨",
+      "date": "2026-12-23",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=PIkl75OIgUU",
+      "description": "Zalpha Pop by A2O\nProduced by S.M. LEE\nPresented by A2O Entertainment\n\nA2O LITE Official\nYouTube: https://www.youtube.com/@A2OLITE\nX: https://twitter.com/A2O_LITE\nInstagram: https://www.instagram.com/a2o.lite/\nTikTok: https://www.tiktok.com/@a2o.lite\nWeibo: https://weibo.com/u/8428908687\nDouyin: https://v.douyin.com/ZzHgu4mfISQ/\n\nA2O WORLD Official\nWebsite: https://www.a2oentertainment.world/\nYouTube: https://www.youtube.com/@a2oworld\nX: https://twitter.com/A2OWORLD\nInstagram: https://www.instagram.com/a2o.world/\nWeibo: https://weibo.com/u/7448795925\nBilibili: https://space.bilibili.com/670061998\n\n#A2O #A2OLITE #NEON #ZalLife\n\n© 2026 A2O Entertainment. All Rights Reserved.",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "LVesxcZvPI8",
+      "title": "vibes #Hearts2Hearts #H2H #JIWOO #STELLA #IAN",
+      "date": "2026-12-23",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=LVesxcZvPI8",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "KyBqRPw5L7w",
+      "title": "원영공주와 Let's Make A Wish✨🙏🏻｜[IVE ON] JANGWONYOUNG X HONG KONG DISNEYLAND BEHIND PREVIEW #Shorts",
+      "date": "2026-12-23",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=KyBqRPw5L7w",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "Iqaxz0rhmoY",
+      "title": "𝙜𝙤𝙤𝙙 𝙡𝙤𝙤𝙠𝙞𝙣𝙜",
+      "date": "2026-12-23",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=Iqaxz0rhmoY",
+      "description": "𝙜𝙤𝙤𝙙 𝙡𝙤𝙤𝙠𝙞𝙣𝙜\n\n#MEOVV #미야오 \n#GAWON #가원 #ELLA #엘라\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "DoXIBnYtsJs",
+      "title": "RESCENE (리센느) 2026 KGMA Behind",
+      "date": "2026-12-23",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=DoXIBnYtsJs",
+      "description": "RESCENE (리센느) 2026 KGMA Behind\n4th Mini Album [PULSE]  http://rescene.lnk.to/PULSE\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ\n#PULSE",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "4tA-fY4EyNw",
+      "title": "All I want for Christmas is…You 💚",
+      "date": "2026-12-23",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=4tA-fY4EyNw",
+      "description": "#MINAMI #미나미 #ミナミ\n#ZENA #제나 #ゼナ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "1WYw1CKocoM",
+      "title": "D-2 🎄",
+      "date": "2026-12-23",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=1WYw1CKocoM",
+      "description": "#LIV #리브 #リブ\n#MAY #메이 #メイ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
     {
       "youtube": "zWDnfwSuex4",
       "title": "INSIDE MEOVV | KPOP PLANET in TAIPEI BEHIND",
@@ -400,7 +499,7 @@ window.IC_YOUTUBE = {
       "date": "2026-12-20",
       "publisher": "ILLIT · YouTube",
       "source": "https://www.youtube.com/watch?v=nSdaXXABMgg",
-      "description": "#ILLIT #아일릿 \n#체포하겠어 #You_re_Under_Arrest\n#BREAK_EVEN \n\n한국어 자막은 나중에 제공될 예정입니다. 양해 부탁 드립니다.\nEnglish subtitle will be provided later. We ask for your generous understanding.\n日本語の字幕は後日サポートされる予定です。あらかじめご了承ください。\n中文字幕待日后添加。望大家谅解。\nEstarán disponibles más adelante los subtítulos en español.\nTakarir Indonesia akan tersedia segera. Terima kasih atas pengertian dan kesabaran Anda.\nซับไตเติลภาษาไทยจะถูกเพิ่มเข้ามาในภายหลัง\n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "description": "#ILLIT #아일릿 \n#체포하겠어 #You_re_Under_Arrest\n#BREAK_EVEN \n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
       "sources": [
         "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
       ]
