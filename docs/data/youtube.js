@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-24T19:24:56+08:00",
+  "updatedAt": "2026-12-25T03:44:44+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T19:24:47+08:00",
+      "checkedAt": "2026-12-25T03:44:36+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:24:48+08:00",
+      "lastSuccessAt": "2026-12-25T03:44:37+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T19:24:48+08:00",
+      "checkedAt": "2026-12-25T03:44:37+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:24:49+08:00",
+      "lastSuccessAt": "2026-12-25T03:44:38+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T19:24:49+08:00",
+      "checkedAt": "2026-12-25T03:44:38+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:24:50+08:00",
+      "lastSuccessAt": "2026-12-25T03:44:38+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T19:24:51+08:00",
+      "checkedAt": "2026-12-25T03:44:39+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:24:51+08:00",
+      "lastSuccessAt": "2026-12-25T03:44:39+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T19:24:51+08:00",
+      "checkedAt": "2026-12-25T03:44:40+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:24:52+08:00",
+      "lastSuccessAt": "2026-12-25T03:44:40+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T19:24:53+08:00",
+      "checkedAt": "2026-12-25T03:44:41+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:24:53+08:00",
+      "lastSuccessAt": "2026-12-25T03:44:41+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T19:24:54+08:00",
+      "checkedAt": "2026-12-25T03:44:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:24:54+08:00",
+      "lastSuccessAt": "2026-12-25T03:44:42+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T19:24:54+08:00",
+      "checkedAt": "2026-12-25T03:44:43+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:24:55+08:00",
+      "lastSuccessAt": "2026-12-25T03:44:43+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-24T19:24:56+08:00",
+      "checkedAt": "2026-12-25T03:44:44+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:24:56+08:00",
+      "lastSuccessAt": "2026-12-25T03:44:44+08:00",
       "recentCount": 15
     }
   ],
@@ -139,6 +139,28 @@ window.IC_YOUTUBE = {
       "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
       "sources": [
         "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "s1dwWqDNatE",
+      "title": "hush hush hush",
+      "date": "2026-12-24",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=s1dwWqDNatE",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "qg1mSfPyzbo",
+      "title": "𝗠𝗲𝗿𝗿𝘆 𝗖𝗵𝗿𝗶𝘀𝘁𝗺𝗮𝘀 🎅ᴹᵉᵒᵛᵛ··ᴹᵉᵒᵛᵛ··ᴹᵉᵒᵛᵛ··",
+      "date": "2026-12-24",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=qg1mSfPyzbo",
+      "description": "𝗠𝗲𝗿𝗿𝘆 𝗖𝗵𝗿𝗶𝘀𝘁𝗺𝗮𝘀 🎅ᴹᵉᵒᵛᵛ··ᴹᵉᵒᵛᵛ··ᴹᵉᵒᵛᵛ··\n\n#MEOVV #미야오 \n#SOOIN #수인 #GAWON #가원\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
       ]
     },
     {
@@ -227,6 +249,17 @@ window.IC_YOUTUBE = {
       "description": "",
       "sources": [
         "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "FhMe-t0Yo0Q",
+      "title": "너 지금 위험해ㅋ #Hearts2Hearts #하츠투하츠 #H2H",
+      "date": "2026-12-24",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=FhMe-t0Yo0Q",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
       ]
     },
     {
