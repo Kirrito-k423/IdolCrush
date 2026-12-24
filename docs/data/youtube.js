@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-24T03:45:24+08:00",
+  "updatedAt": "2026-12-24T19:24:56+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T03:45:17+08:00",
+      "checkedAt": "2026-12-24T19:24:47+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T03:45:17+08:00",
+      "lastSuccessAt": "2026-12-24T19:24:48+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T03:45:18+08:00",
+      "checkedAt": "2026-12-24T19:24:48+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T03:45:18+08:00",
+      "lastSuccessAt": "2026-12-24T19:24:49+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T03:45:19+08:00",
+      "checkedAt": "2026-12-24T19:24:49+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T03:45:19+08:00",
+      "lastSuccessAt": "2026-12-24T19:24:50+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T03:45:20+08:00",
+      "checkedAt": "2026-12-24T19:24:51+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T03:45:20+08:00",
+      "lastSuccessAt": "2026-12-24T19:24:51+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T03:45:21+08:00",
+      "checkedAt": "2026-12-24T19:24:51+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T03:45:21+08:00",
+      "lastSuccessAt": "2026-12-24T19:24:52+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T03:45:22+08:00",
+      "checkedAt": "2026-12-24T19:24:53+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T03:45:22+08:00",
+      "lastSuccessAt": "2026-12-24T19:24:53+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T03:45:23+08:00",
+      "checkedAt": "2026-12-24T19:24:54+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T03:45:23+08:00",
+      "lastSuccessAt": "2026-12-24T19:24:54+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-24T03:45:23+08:00",
+      "checkedAt": "2026-12-24T19:24:54+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T03:45:23+08:00",
+      "lastSuccessAt": "2026-12-24T19:24:55+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,156 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-24T03:45:24+08:00",
+      "checkedAt": "2026-12-24T19:24:56+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T03:45:24+08:00",
+      "lastSuccessAt": "2026-12-24T19:24:56+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "wIw8CTMPDPw",
+      "title": "IVE's Christmas | 압망진창 대환장 파트체인지🎄🎁",
+      "date": "2026-12-24",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=wIw8CTMPDPw",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "qWO-yzgNjkQ",
+      "title": "Hearts2Hearts 하츠투하츠 '으르렁 (Growl)' Dance Practice (Original Song by EXO)",
+      "date": "2026-12-24",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=qWO-yzgNjkQ",
+      "description": "Subscribe to Hearts2Hearts Official YouTube Channel!\nhttps://www.youtube.com/@hearts2hearts.official?sub_confirmation=1\n\nHearts2Hearts Official\nhttps://www.youtube.com/@hearts2hearts.official\nhttps://twitter.com/Hearts2Hearts\nhttps://www.instagram.com/hearts2hearts/\nhttps://www.tiktok.com/@hearts2hearts\nhttps://www.facebook.com/hearts2heartsH2H\nhttps://weibo.com/u/7971304015\n\nS2U (하츄) Official \nhttps://weverse.io/hearts2hearts/\n\n#Hearts2Hearts #하츠투하츠 \n#으르렁 #Growl #H2H",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "nrbRl9PJmR8",
+      "title": "산타가붕어빵굽고루돌프가배달가는세계관.MOV",
+      "date": "2026-12-24",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=nrbRl9PJmR8",
+      "description": "산타가붕어빵굽고루돌프가배달가는세계관.MOV\n\n► https://youtu.be/h0KY9W1ZgLo\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #MOV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "kPbWv12vVSQ",
+      "title": "ITZY \"IT’ZZZ\" Season 3",
+      "date": "2026-12-24",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=kPbWv12vVSQ",
+      "description": "ITZY \"IT’ZZZ\" Season 3 \n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY #ITZZZ #ITㅋㅋㅋ\n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "h9XklpLrpRs",
+      "title": "겨울철 어린이 위험 요소 체포하겠어🚨 l 아일릿과 디어릿, 행정안전부가 알려주는 어린이 안전 수칙",
+      "date": "2026-12-24",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=h9XklpLrpRs",
+      "description": "#행정안전부 #행안부 #ILLIT #아일릿 #DEARLIT #디어릿\n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "fOebTuSEHT0",
+      "title": "[Zal-Life] Merry Christmas with A2O LITE 🎄🤍",
+      "date": "2026-12-24",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=fOebTuSEHT0",
+      "description": "Zalpha Pop by A2O\nProduced by S.M. LEE\nPresented by A2O Entertainment\n\nA2O LITE Official\nYouTube: https://www.youtube.com/@A2OLITE\nX: https://twitter.com/A2O_LITE\nInstagram: https://www.instagram.com/a2o.lite/\nTikTok: https://www.tiktok.com/@a2o.lite\nWeibo: https://weibo.com/u/8428908687\nDouyin: https://v.douyin.com/ZzHgu4mfISQ/\n\nA2O WORLD Official\nWebsite: https://www.a2oentertainment.world/\nYouTube: https://www.youtube.com/@a2oworld\nX: https://twitter.com/A2OWORLD\nInstagram: https://www.instagram.com/a2o.world/\nWeibo: https://weibo.com/u/7448795925\nBilibili: https://space.bilibili.com/670061998\n\n#A2O #A2OLITE #ZalLife\n\n© 2026 A2O Entertainment. All Rights Reserved.",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "dmSJthxsIX0",
+      "title": "Break it down 🧑‍🎄",
+      "date": "2026-12-24",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=dmSJthxsIX0",
+      "description": "#MAY #메이 #メイ\n#ZENA #제나 #ゼナ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "Y0LGL6lJD1I",
+      "title": "Hearts2Hearts 하츠투하츠 'Intro + RUDE! + Dance Break (2026 SBS 가요대전 Ver.)' Performance Practice",
+      "date": "2026-12-24",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=Y0LGL6lJD1I",
+      "description": "Subscribe to Hearts2Hearts Official YouTube Channel!\nhttps://www.youtube.com/@hearts2hearts.official?sub_confirmation=1\n\nHearts2Hearts Official\nhttps://www.youtube.com/@hearts2hearts.official\nhttps://twitter.com/Hearts2Hearts\nhttps://www.instagram.com/hearts2hearts/\nhttps://www.tiktok.com/@hearts2hearts\nhttps://www.facebook.com/hearts2heartsH2H\nhttps://weibo.com/u/7971304015\n\nS2U (하츄) Official \nhttps://weverse.io/hearts2hearts/\n\n#Hearts2Hearts #하츠투하츠 #RUDE! \n#Hearts2Hearts_RUDE! #H2H #2026SBS가요대전",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "H52OztCcZDI",
+      "title": "환하게 웃는 🖐️👅🖐️ 미모즈",
+      "date": "2026-12-24",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=H52OztCcZDI",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "BMi4dpe_lx4",
+      "title": "오늘은 우리가 팬케이크 요리사 🥞",
+      "date": "2026-12-24",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=BMi4dpe_lx4",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "ArpG96zXuMs",
+      "title": "𝑑𝑜 𝑦𝑜𝑢 𝑟𝑒𝑐𝑜𝑔𝑛𝑖𝑧𝑒 𝑚𝑒?",
+      "date": "2026-12-24",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=ArpG96zXuMs",
+      "description": "𝑑𝑜 𝑦𝑜𝑢 𝑟𝑒𝑐𝑜𝑔𝑛𝑖𝑧𝑒 𝑚𝑒?\n\n#MEOVV #미야오 \n#ANNA #안나 #ELLA #엘라\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "5lHk0c2aJns",
+      "title": "그녀를 넘본다면 우릴 먼저 넘어봐 #Hearts2Hearts #하츠투하츠 #H2H",
+      "date": "2026-12-24",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=5lHk0c2aJns",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "2W1BX4-mDbM",
+      "title": "Merry Christmas with A2O LITE 🎄🤍",
+      "date": "2026-12-24",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=2W1BX4-mDbM",
+      "description": "#A2O #A2OLITE \n#ZalLife",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
     {
       "youtube": "nGkxCuCRexc",
       "title": "달콤달콤해🍫",
@@ -224,7 +367,7 @@ window.IC_YOUTUBE = {
       "date": "2026-12-23",
       "publisher": "A2O LITE · YouTube",
       "source": "https://www.youtube.com/watch?v=PIkl75OIgUU",
-      "description": "Zalpha Pop by A2O\nProduced by S.M. LEE\nPresented by A2O Entertainment\n\nA2O LITE Official\nYouTube: https://www.youtube.com/@A2OLITE\nX: https://twitter.com/A2O_LITE\nInstagram: https://www.instagram.com/a2o.lite/\nTikTok: https://www.tiktok.com/@a2o.lite\nWeibo: https://weibo.com/u/8428908687\nDouyin: https://v.douyin.com/ZzHgu4mfISQ/\n\nA2O WORLD Official\nWebsite: https://www.a2oentertainment.world/\nYouTube: https://www.youtube.com/@a2oworld\nX: https://twitter.com/A2OWORLD\nInstagram: https://www.instagram.com/a2o.world/\nWeibo: https://weibo.com/u/7448795925\nBilibili: https://space.bilibili.com/670061998\n\n#A2O #A2OLITE #NEON #ZalLife\n\n© 2026 A2O Entertainment. All Rights Reserved.",
+      "description": "Zalpha Pop by A2O\nProduced by S.M. LEE\nPresented by A2O Entertainment\n\nA2O LITE Official\nYouTube: https://www.youtube.com/@A2OLITE\nX: https://twitter.com/A2O_LITE\nInstagram: https://www.instagram.com/a2o.lite/\nTikTok: https://www.tiktok.com/@a2o.lite\nWeibo: https://weibo.com/u/8428908687\nDouyin: https://v.douyin.com/ZzHgu4mfISQ/\n\nA2O WORLD Official\nWebsite: https://www.a2oentertainment.world/\nYouTube: https://www.youtube.com/@A2OWORLD\nX: https://twitter.com/A2OWORLD\nInstagram: https://www.instagram.com/a2o.world/\nWeibo: https://weibo.com/u/7448795925\nBilibili: https://space.bilibili.com/670061998\n\n#A2O #A2OLITE #NEON #ZalLife\n\n© 2026 A2O Entertainment. All Rights Reserved.",
       "sources": [
         "yt:UCw98hcIDLRffhOC1_ttd4Zg"
       ]
