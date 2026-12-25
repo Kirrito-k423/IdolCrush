@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-25T03:44:44+08:00",
+  "updatedAt": "2026-12-25T19:28:30+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T03:44:36+08:00",
+      "checkedAt": "2026-12-25T19:28:21+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T03:44:37+08:00",
+      "lastSuccessAt": "2026-12-25T19:28:21+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T03:44:37+08:00",
+      "checkedAt": "2026-12-25T19:28:22+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T03:44:38+08:00",
+      "lastSuccessAt": "2026-12-25T19:28:23+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T03:44:38+08:00",
+      "checkedAt": "2026-12-25T19:28:23+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T03:44:38+08:00",
+      "lastSuccessAt": "2026-12-25T19:28:24+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T03:44:39+08:00",
+      "checkedAt": "2026-12-25T19:28:25+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T03:44:39+08:00",
+      "lastSuccessAt": "2026-12-25T19:28:25+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T03:44:40+08:00",
+      "checkedAt": "2026-12-25T19:28:26+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T03:44:40+08:00",
+      "lastSuccessAt": "2026-12-25T19:28:26+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T03:44:41+08:00",
+      "checkedAt": "2026-12-25T19:28:27+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T03:44:41+08:00",
+      "lastSuccessAt": "2026-12-25T19:28:27+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T03:44:42+08:00",
+      "checkedAt": "2026-12-25T19:28:28+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T03:44:42+08:00",
+      "lastSuccessAt": "2026-12-25T19:28:28+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T03:44:43+08:00",
+      "checkedAt": "2026-12-25T19:28:29+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T03:44:43+08:00",
+      "lastSuccessAt": "2026-12-25T19:28:29+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,123 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-25T03:44:44+08:00",
+      "checkedAt": "2026-12-25T19:28:30+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T03:44:44+08:00",
+      "lastSuccessAt": "2026-12-25T19:28:30+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "sGYurBmIHLw",
+      "title": "Happy Holiday💗🎁",
+      "date": "2026-12-25",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=sGYurBmIHLw",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "kIgkmCKHPn0",
+      "title": "Perfect 리센느 등장 🖤",
+      "date": "2026-12-25",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=kIgkmCKHPn0",
+      "description": "#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "JqEkWQxSuUs",
+      "title": "｡ﾟ❄ﾟ🐿️🐹❄ﾟ｡ #IVE #GAEUL #가을 #REI #레이",
+      "date": "2026-12-25",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=JqEkWQxSuUs",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "JnHSnAiNnFM",
+      "title": "Holiday ASMR 🎁🎄 | 조용히 선물만 두고 갈게요... | ILLIT (아일릿)",
+      "date": "2026-12-25",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=JnHSnAiNnFM",
+      "description": "#ILLIT #아일릿 \n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "IcwoSyhBrLg",
+      "title": "호호호! 메리 크리스마스🎅 여긴 어디~? 유니버셜 스튜디오 재팬!🎢 | Advent Hearts Map🎄🎁",
+      "date": "2026-12-25",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=IcwoSyhBrLg",
+      "description": "촬영 협조: 유니버설 스튜디오 재팬\n※ 영상에 등장하는 음식 및 굿즈의 판매 상황은 촬영 당시 기준이며, 품절되었을 수 있습니다.\n\nHearts2Hearts' 1st Japan Single \"ICONIC HEART\" is out! \nListen and download on your favorite platform: https://lnk.to/H2H_ICONICHEART\n\n🪄 'ICONIC HEART' MV  https://youtu.be/chl0R8C4NJ8\n\nSubscribe to Hearts2Hearts Official YouTube Channel!\nhttps://www.youtube.com/@hearts2hearts.official?sub_confirmation=1\n\nHearts2Hearts Official\nhttps://www.youtube.com/@hearts2hearts.official\nhttps://twitter.com/Hearts2Hearts\nhttps://www.instagram.com/hearts2hearts/\nhttps://www.tiktok.com/@hearts2hearts\nhttps://www.facebook.com/hearts2heartsH2H\nhttps://weibo.com/u/7971304015\n\n#Hearts2Hearts #하츠투하츠 #H2H \n#Advent_Hearts_Map",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "HS3Cz7-RZkg",
+      "title": "All I want for christmas is...💥🌀#IVE #아이브 #BANGBANG #Shorts",
+      "date": "2026-12-25",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=HS3Cz7-RZkg",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "FFm42-H4PNk",
+      "title": "𝙲𝚑𝚛𝚒𝚜𝚝𝚖𝚊𝚜 𝚝𝚛𝚎𝚎🎄🤍 #IVE #JANGWONYOUNG #장원영 #LIZ #리즈",
+      "date": "2026-12-25",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=FFm42-H4PNk",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "ByvEqpObShk",
+      "title": "산타 할아버지 안 오시면 흥입니다 😤",
+      "date": "2026-12-25",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=ByvEqpObShk",
+      "description": "#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "8DjkVZpNeNw",
+      "title": "ᴍᴀᴋᴇ ᴍʏ ᴡɪsʜ ᴄᴏᴍᴇ ᴛʀᴜᴇ⋰˚☆",
+      "date": "2026-12-25",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=8DjkVZpNeNw",
+      "description": "ᴍᴀᴋᴇ ᴍʏ ᴡɪsʜ ᴄᴏᴍᴇ ᴛʀᴜᴇ⋰˚☆\n\n#MEOVV #미야오\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "1lplrn-CZW4",
+      "title": "[Special Clip] RESCENE (리센느) 2026 크리스마스 인사ㅣChristmas Message 💌",
+      "date": "2026-12-25",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=1lplrn-CZW4",
+      "description": "[Special Clip] RESCENE (리센느) 2026 크리스마스 인사ㅣChristmas Message 💌\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
     {
       "youtube": "wIw8CTMPDPw",
       "title": "IVE's Christmas | 압망진창 대환장 파트체인지🎄🎁",
