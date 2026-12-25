@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-25T19:28:30+08:00",
+  "updatedAt": "2026-12-26T03:30:30+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T19:28:21+08:00",
+      "checkedAt": "2026-12-26T03:30:23+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T19:28:21+08:00",
+      "lastSuccessAt": "2026-12-26T03:30:23+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T19:28:22+08:00",
+      "checkedAt": "2026-12-26T03:30:24+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T19:28:23+08:00",
+      "lastSuccessAt": "2026-12-26T03:30:24+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T19:28:23+08:00",
+      "checkedAt": "2026-12-26T03:30:25+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T19:28:24+08:00",
+      "lastSuccessAt": "2026-12-26T03:30:25+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T19:28:25+08:00",
+      "checkedAt": "2026-12-26T03:30:26+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T19:28:25+08:00",
+      "lastSuccessAt": "2026-12-26T03:30:26+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T19:28:26+08:00",
+      "checkedAt": "2026-12-26T03:30:27+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T19:28:26+08:00",
+      "lastSuccessAt": "2026-12-26T03:30:27+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T19:28:27+08:00",
+      "checkedAt": "2026-12-26T03:30:27+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T19:28:27+08:00",
+      "lastSuccessAt": "2026-12-26T03:30:27+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T19:28:28+08:00",
+      "checkedAt": "2026-12-26T03:30:28+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T19:28:28+08:00",
+      "lastSuccessAt": "2026-12-26T03:30:28+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-25T19:28:29+08:00",
+      "checkedAt": "2026-12-26T03:30:29+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T19:28:29+08:00",
+      "lastSuccessAt": "2026-12-26T03:30:29+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,35 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-25T19:28:30+08:00",
+      "checkedAt": "2026-12-26T03:30:30+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T19:28:30+08:00",
+      "lastSuccessAt": "2026-12-26T03:30:30+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "vRJkHtD78ow",
+      "title": "물러서지 않으면 다쳐도 몰라 #Hearts2Hearts #하츠투하츠 #H2H #EXO #KAI @weareoneEXO",
+      "date": "2026-12-25",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=vRJkHtD78ow",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "t-UlJMJJxVw",
+      "title": "👉👈🎅❤️‍🔥 #ITZY #LIA #YUNA #MERRYCHRISTMAS",
+      "date": "2026-12-25",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=t-UlJMJJxVw",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
     {
       "youtube": "sGYurBmIHLw",
       "title": "Happy Holiday💗🎁",
@@ -150,6 +172,50 @@ window.IC_YOUTUBE = {
       "description": "#RESCENE #리센느 #リセンヌ \n#challenge",
       "sources": [
         "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "cGXQDYZmlYQ",
+      "title": "Jingle Cats😽🎄💗 #ITZY #YEJI #RYUJIN #CHAERYEONG #MERRYCHRISTMAS",
+      "date": "2026-12-25",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=cGXQDYZmlYQ",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "_Mn-LZbz9X8",
+      "title": "Merry Christmas REMINE🎄☃️",
+      "date": "2026-12-25",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=_Mn-LZbz9X8",
+      "description": "#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "KNarKUMdQVA",
+      "title": "year 3 💪",
+      "date": "2026-12-25",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=KNarKUMdQVA",
+      "description": "year 3 💪\n\n#MEOVV #미야오\n#GAWON #가원 #ELLA #엘라\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "KCMGufOe4_U",
+      "title": "산타 모자의 깜짝 마술🪄",
+      "date": "2026-12-25",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=KCMGufOe4_U",
+      "description": "#A2O #A2OLITE",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
       ]
     },
     {
@@ -230,6 +296,39 @@ window.IC_YOUTUBE = {
       ]
     },
     {
+      "youtube": "6wUF18R2KJI",
+      "title": "MEOVV(미야오) - ‘Indestructible’ | SPECIAL LIVE CLIP",
+      "date": "2026-12-25",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=6wUF18R2KJI",
+      "description": "MEOVV(미야오) - ‘Indestructible’ | SPECIAL LIVE CLIP\n\nMerry Christmas PAWMPAWM🎄❄️\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오\n#GOHARD #Indestructible\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "6ImbYx5Six4",
+      "title": "IVE 아이브 'Looks Can Kill' Christmas ver.",
+      "date": "2026-12-25",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=6ImbYx5Six4",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "31v1YSWYDPE",
+      "title": "How can 🐈‍⬛ #IVE #아이브 #LIZ #리즈",
+      "date": "2026-12-25",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=31v1YSWYDPE",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
       "youtube": "1lplrn-CZW4",
       "title": "[Special Clip] RESCENE (리센느) 2026 크리스마스 인사ㅣChristmas Message 💌",
       "date": "2026-12-25",
@@ -238,6 +337,28 @@ window.IC_YOUTUBE = {
       "description": "[Special Clip] RESCENE (리센느) 2026 크리스마스 인사ㅣChristmas Message 💌\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
       "sources": [
         "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "0FiAyKOfb10",
+      "title": "𝗜'𝗺 𝗻𝗼𝘁 𝘀𝗼𝗿𝗿𝘆 𝗶𝗳 𝗜 𝗴𝗼 𝘁𝗼𝗼 𝗵𝗮𝗿𝗱❄️",
+      "date": "2026-12-25",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=0FiAyKOfb10",
+      "description": "𝗜'𝗺 𝗻𝗼𝘁 𝘀𝗼𝗿𝗿𝘆 𝗶𝗳 𝗜 𝗴𝗼 𝘁𝗼𝗼 𝗵𝗮𝗿𝗱❄️\n\n#MEOVV #미야오\n#GOHARD #MEOVV_GOHARD\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "-VhYMDzn9zg",
+      "title": "all we got for christmas is....⁉️ #ITZY #SecretSanta #MerryChristmas",
+      "date": "2026-12-25",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=-VhYMDzn9zg",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
       ]
     },
     {
