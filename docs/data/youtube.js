@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-27T02:34:47+08:00",
+  "updatedAt": "2026-12-27T19:07:03+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T02:34:39+08:00",
+      "checkedAt": "2026-12-27T19:06:55+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T02:34:39+08:00",
+      "lastSuccessAt": "2026-12-27T19:06:55+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T02:34:40+08:00",
+      "checkedAt": "2026-12-27T19:06:56+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T02:34:40+08:00",
+      "lastSuccessAt": "2026-12-27T19:06:56+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T02:34:41+08:00",
+      "checkedAt": "2026-12-27T19:06:57+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T02:34:41+08:00",
+      "lastSuccessAt": "2026-12-27T19:06:57+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T02:34:42+08:00",
+      "checkedAt": "2026-12-27T19:06:58+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T02:34:42+08:00",
+      "lastSuccessAt": "2026-12-27T19:06:58+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T02:34:43+08:00",
+      "checkedAt": "2026-12-27T19:06:59+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T02:34:43+08:00",
+      "lastSuccessAt": "2026-12-27T19:06:59+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T02:34:44+08:00",
+      "checkedAt": "2026-12-27T19:07:00+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T02:34:44+08:00",
+      "lastSuccessAt": "2026-12-27T19:07:00+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T02:34:45+08:00",
+      "checkedAt": "2026-12-27T19:07:01+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T02:34:45+08:00",
+      "lastSuccessAt": "2026-12-27T19:07:01+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T02:34:46+08:00",
+      "checkedAt": "2026-12-27T19:07:02+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T02:34:46+08:00",
+      "lastSuccessAt": "2026-12-27T19:07:02+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,79 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-27T02:34:47+08:00",
+      "checkedAt": "2026-12-27T19:07:03+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T02:34:47+08:00",
+      "lastSuccessAt": "2026-12-27T19:07:03+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "wOuw818KBDo",
+      "title": "only one? #Hearts2Hearts #하츠투하츠 #H2H",
+      "date": "2026-12-27",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=wOuw818KBDo",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "kQfjUblzIYA",
+      "title": "tell me why",
+      "date": "2026-12-27",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=kQfjUblzIYA",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "c9Geg8pDhSA",
+      "title": "#마키 선배님에게 빠져들지 Do you? @andTEAM_official",
+      "date": "2026-12-27",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=c9Geg8pDhSA",
+      "description": "#LIV #리브 \n#RESCENE #리센느\n#andTEAM #앤팀 \n#백화요란",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "PVujo5NZ7Zk",
+      "title": "𝗢𝗛,,𝗼𝗵,,𝗼𝗛,,𝗢𝗵!",
+      "date": "2026-12-27",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=PVujo5NZ7Zk",
+      "description": "𝗢𝗛,,𝗼𝗵,,𝗼𝗛,,𝗢𝗵!\n\n#MEOVV #미야오\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "M_1Qd2sozoE",
+      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #마이 님@izna_offcl",
+      "date": "2026-12-27",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=M_1Qd2sozoE",
+      "description": "#WONI #원이 \n#RESCENE #리센느\n#izna #이즈나 \n#With #With_challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "1OQfez7j8ds",
+      "title": "김모카도 체포하겠어",
+      "date": "2026-12-27",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=1OQfez7j8ds",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
     {
       "youtube": "r28tB9urfNo",
       "title": "뾱뾱뾱",
