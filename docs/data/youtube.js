@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-27T19:07:03+08:00",
+  "updatedAt": "2026-12-28T02:39:57+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T19:06:55+08:00",
+      "checkedAt": "2026-12-28T02:39:48+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T19:06:55+08:00",
+      "lastSuccessAt": "2026-12-28T02:39:49+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T19:06:56+08:00",
+      "checkedAt": "2026-12-28T02:39:50+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T19:06:56+08:00",
+      "lastSuccessAt": "2026-12-28T02:39:50+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T19:06:57+08:00",
+      "checkedAt": "2026-12-28T02:39:51+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T19:06:57+08:00",
+      "lastSuccessAt": "2026-12-28T02:39:51+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T19:06:58+08:00",
+      "checkedAt": "2026-12-28T02:39:52+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T19:06:58+08:00",
+      "lastSuccessAt": "2026-12-28T02:39:52+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T19:06:59+08:00",
+      "checkedAt": "2026-12-28T02:39:53+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T19:06:59+08:00",
+      "lastSuccessAt": "2026-12-28T02:39:53+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T19:07:00+08:00",
+      "checkedAt": "2026-12-28T02:39:54+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T19:07:00+08:00",
+      "lastSuccessAt": "2026-12-28T02:39:54+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T19:07:01+08:00",
+      "checkedAt": "2026-12-28T02:39:55+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T19:07:01+08:00",
+      "lastSuccessAt": "2026-12-28T02:39:55+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-27T19:07:02+08:00",
+      "checkedAt": "2026-12-28T02:39:56+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T19:07:02+08:00",
+      "lastSuccessAt": "2026-12-28T02:39:56+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-27T19:07:03+08:00",
+      "checkedAt": "2026-12-28T02:39:57+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-27T19:07:03+08:00",
+      "lastSuccessAt": "2026-12-28T02:39:57+08:00",
       "recentCount": 15
     }
   ],
@@ -164,6 +164,17 @@ window.IC_YOUTUBE = {
       ]
     },
     {
+      "youtube": "ToDtSuYZQzo",
+      "title": "Be my baby🦊💗 #ITZY #CHAERYEONG #채령 #Bemybaby",
+      "date": "2026-12-27",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=ToDtSuYZQzo",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
       "youtube": "PVujo5NZ7Zk",
       "title": "𝗢𝗛,,𝗼𝗵,,𝗼𝗛,,𝗢𝗵!",
       "date": "2026-12-27",
@@ -183,6 +194,28 @@ window.IC_YOUTUBE = {
       "description": "#WONI #원이 \n#RESCENE #리센느\n#izna #이즈나 \n#With #With_challenge",
       "sources": [
         "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "CSEHvwb6AwE",
+      "title": "2026 아일릿 화이팅🩷#PRESS_START #PRESS_START_ENCORE_JAPAN",
+      "date": "2026-12-27",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=CSEHvwb6AwE",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "BACYGuQjvNQ",
+      "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN",
+      "date": "2026-12-27",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=BACYGuQjvNQ",
+      "description": "#ILLIT #아일릿 \n#PRESS_START #PRESS_START_ENCORE_IN_JAPAN\n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
       ]
     },
     {
