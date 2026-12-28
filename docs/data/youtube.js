@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-28T02:39:57+08:00",
+  "updatedAt": "2026-12-28T20:58:42+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T02:39:48+08:00",
+      "checkedAt": "2026-12-28T20:58:36+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T02:39:49+08:00",
+      "lastSuccessAt": "2026-12-28T20:58:36+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T02:39:50+08:00",
+      "checkedAt": "2026-12-28T20:58:36+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T02:39:50+08:00",
+      "lastSuccessAt": "2026-12-28T20:58:37+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T02:39:51+08:00",
+      "checkedAt": "2026-12-28T20:58:37+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T02:39:51+08:00",
+      "lastSuccessAt": "2026-12-28T20:58:37+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T02:39:52+08:00",
+      "checkedAt": "2026-12-28T20:58:38+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T02:39:52+08:00",
+      "lastSuccessAt": "2026-12-28T20:58:38+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T02:39:53+08:00",
+      "checkedAt": "2026-12-28T20:58:39+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T02:39:53+08:00",
+      "lastSuccessAt": "2026-12-28T20:58:39+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T02:39:54+08:00",
+      "checkedAt": "2026-12-28T20:58:40+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T02:39:54+08:00",
+      "lastSuccessAt": "2026-12-28T20:58:40+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T02:39:55+08:00",
+      "checkedAt": "2026-12-28T20:58:41+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T02:39:55+08:00",
+      "lastSuccessAt": "2026-12-28T20:58:41+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T02:39:56+08:00",
+      "checkedAt": "2026-12-28T20:58:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T02:39:56+08:00",
+      "lastSuccessAt": "2026-12-28T20:58:42+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,145 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-28T02:39:57+08:00",
+      "checkedAt": "2026-12-28T20:58:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T02:39:57+08:00",
+      "lastSuccessAt": "2026-12-28T20:58:42+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "vUqbTqmreOg",
+      "title": "[Cover] 'silent' by MOKA of ILLIT (원곡 : SEKAI NO OWARI)",
+      "date": "2026-12-28",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=vUqbTqmreOg",
+      "description": "'silent' by MOKA (원곡 : SEKAI NO OWARI)\n#MOKA #모카 #ILLIT #아일릿\n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "uUBJ9vhXElA",
+      "title": "🗣️: 가만 안 두겠어 | 예능학개론 EP.4",
+      "date": "2026-12-28",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=uUBJ9vhXElA",
+      "description": "🗣️: 가만 안 두겠어 | 예능학개론 EP.4\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "q6frHOayb2I",
+      "title": "🎅 𝓈𝒶𝓃𝓉𝒶 𝓉ℯ𝓁𝓁 𝓂ℯ ﾟ・*:｡.+・ﾟﾟ・* #ITZY #YUNA #유나 #santatellme #santatellmechallenge #shorts",
+      "date": "2026-12-28",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=q6frHOayb2I",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "mNCvoHPFa_A",
+      "title": "경실아‼️ | 예능학개론 EP.4",
+      "date": "2026-12-28",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=mNCvoHPFa_A",
+      "description": "경실아‼️ | 예능학개론 EP.4\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "m-Gv1UJ-BJA",
+      "title": "웃음 교수님들이 펼치는 자컨 평론! 통편집 썰부터 감사패 수여식까지! 최초 수상 거부(?) 사태 일어난 🏆연말 결산 포럼 : 자컨의 밤🏆 | 둘셋하투하 EP.10",
+      "date": "2026-12-28",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=m-Gv1UJ-BJA",
+      "description": "🩷올해도 정말 RICH했다!👏👏👏  내년에도 둘셋하투하와 함께 과즙은 투머치 맛은 리치! 칠성사이다 RICH💚\n\nhttps://brand.naver.com/lottechilsung/shoppingstory/detail?id=5003105489&page=1\n\nHearts2Hearts' 1st Japan Single \"ICONIC HEART\" is out! \nListen and download on your favorite platform: https://lnk.to/H2H_ICONICHEART\n\n🪄 'ICONIC HEART' MV  https://youtu.be/chl0R8C4NJ8\n✨ 'ICONIC HEART (Korean Ver.)' MV https://youtu.be/DK_dr_n2rM4\n\nSubscribe to Hearts2Hearts Official YouTube Channel!\nhttps://www.youtube.com/@hearts2hearts.official?sub_confirmation=1\n\nHearts2Hearts Official\nhttps://www.youtube.com/@hearts2hearts.official\nhttps://twitter.com/Hearts2Hearts\nhttps://www.instagram.com/hearts2hearts/\nhttps://www.tiktok.com/@hearts2hearts\nhttps://www.facebook.com/hearts2heartsH2H\nhttps://weibo.com/u/7971304015\n\n#Hearts2Hearts #하츠투하츠 #둘셋하투하 \n#TwoThreeH2H #H2H",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "loYfqKjxjSM",
+      "title": "no need to flex #Hearts2Hearts #하츠투하츠 #H2H",
+      "date": "2026-12-28",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=loYfqKjxjSM",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "c4fkX-laAZU",
+      "title": "ITZY 3RD WORLD TOUR 'TUNNEL VISION' in SEOUL DVD & BLU-RAY PREVIEW",
+      "date": "2026-12-28",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=c4fkX-laAZU",
+      "description": "ITZY 3RD WORLD TOUR 'TUNNEL VISION' in SEOUL DVD & BLU-RAY PREVIEW\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY #WORLDTOUR\n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "SEPuy_-M-Ww",
+      "title": "To me, my MEOVV..",
+      "date": "2026-12-28",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=SEPuy_-M-Ww",
+      "description": "To me, my MEOVV..\n\n#MEOVV #미야오\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "RXgOQAHKSKY",
+      "title": "Love me",
+      "date": "2026-12-28",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=RXgOQAHKSKY",
+      "description": "#MINAMI #미나미 #ミナミ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "OiQckoMhS9E",
+      "title": "My Precious…💎 | 예능학개론 EP.4",
+      "date": "2026-12-28",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=OiQckoMhS9E",
+      "description": "My Precious…💎 | 예능학개론 EP.4\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "I4zOc05UpOM",
+      "title": "‘silent’ Covered by MOKA (full ver ➡️ ILLIT Youtube)",
+      "date": "2026-12-28",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=I4zOc05UpOM",
+      "description": "#ILLIT #아일릿 \n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "Fc0t8Hx8vf4",
+      "title": "𝑨𝒍𝒍 𝑰 𝒔𝒆𝒆 𝒊𝒔 🖤💚 #ITZY #YEJI #예지 #LIA #리아",
+      "date": "2026-12-28",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=Fc0t8Hx8vf4",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
     {
       "youtube": "wOuw818KBDo",
       "title": "only one? #Hearts2Hearts #하츠투하츠 #H2H",
