@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-28T20:58:42+08:00",
+  "updatedAt": "2026-12-29T07:36:31+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T20:58:36+08:00",
+      "checkedAt": "2026-12-29T07:36:23+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T20:58:36+08:00",
+      "lastSuccessAt": "2026-12-29T07:36:23+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T20:58:36+08:00",
+      "checkedAt": "2026-12-29T07:36:23+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T20:58:37+08:00",
+      "lastSuccessAt": "2026-12-29T07:36:24+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T20:58:37+08:00",
+      "checkedAt": "2026-12-29T07:36:25+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T20:58:37+08:00",
+      "lastSuccessAt": "2026-12-29T07:36:25+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T20:58:38+08:00",
+      "checkedAt": "2026-12-29T07:36:26+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T20:58:38+08:00",
+      "lastSuccessAt": "2026-12-29T07:36:26+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T20:58:39+08:00",
+      "checkedAt": "2026-12-29T07:36:27+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T20:58:39+08:00",
+      "lastSuccessAt": "2026-12-29T07:36:27+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T20:58:40+08:00",
+      "checkedAt": "2026-12-29T07:36:28+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T20:58:40+08:00",
+      "lastSuccessAt": "2026-12-29T07:36:28+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T20:58:41+08:00",
+      "checkedAt": "2026-12-29T07:36:29+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T20:58:41+08:00",
+      "lastSuccessAt": "2026-12-29T07:36:29+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-28T20:58:42+08:00",
+      "checkedAt": "2026-12-29T07:36:30+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T20:58:42+08:00",
+      "lastSuccessAt": "2026-12-29T07:36:30+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-28T20:58:42+08:00",
+      "checkedAt": "2026-12-29T07:36:31+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T20:58:42+08:00",
+      "lastSuccessAt": "2026-12-29T07:36:31+08:00",
       "recentCount": 15
     }
   ],
@@ -260,6 +260,17 @@ window.IC_YOUTUBE = {
       "description": "",
       "sources": [
         "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "1goep62WBv0",
+      "title": "clean sweep #Hearts2Hearts #하츠투하츠 #H2H",
+      "date": "2026-12-28",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=1goep62WBv0",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
       ]
     },
     {
