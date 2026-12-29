@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-29T07:36:31+08:00",
+  "updatedAt": "2026-12-29T20:25:06+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T07:36:23+08:00",
+      "checkedAt": "2026-12-29T20:24:59+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T07:36:23+08:00",
+      "lastSuccessAt": "2026-12-29T20:24:59+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T07:36:23+08:00",
+      "checkedAt": "2026-12-29T20:25:00+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T07:36:24+08:00",
+      "lastSuccessAt": "2026-12-29T20:25:00+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T07:36:25+08:00",
+      "checkedAt": "2026-12-29T20:25:01+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T07:36:25+08:00",
+      "lastSuccessAt": "2026-12-29T20:25:01+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T07:36:26+08:00",
+      "checkedAt": "2026-12-29T20:25:02+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T07:36:26+08:00",
+      "lastSuccessAt": "2026-12-29T20:25:02+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T07:36:27+08:00",
+      "checkedAt": "2026-12-29T20:25:03+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T07:36:27+08:00",
+      "lastSuccessAt": "2026-12-29T20:25:03+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T07:36:28+08:00",
+      "checkedAt": "2026-12-29T20:25:04+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T07:36:28+08:00",
+      "lastSuccessAt": "2026-12-29T20:25:04+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T07:36:29+08:00",
+      "checkedAt": "2026-12-29T20:25:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T07:36:29+08:00",
+      "lastSuccessAt": "2026-12-29T20:25:05+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T07:36:30+08:00",
+      "checkedAt": "2026-12-29T20:25:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T07:36:30+08:00",
+      "lastSuccessAt": "2026-12-29T20:25:06+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,145 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-29T07:36:31+08:00",
+      "checkedAt": "2026-12-29T20:25:06+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T07:36:31+08:00",
+      "lastSuccessAt": "2026-12-29T20:25:06+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "yxK3LOZzhTs",
+      "title": "#2027iscoming #Hearts2Hearts #H2H #JIWOO #지우",
+      "date": "2026-12-29",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=yxK3LOZzhTs",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "vk7zLtcOe2A",
+      "title": "look. at. her. #Hearts2Hearts #하츠투하츠 #H2H #JUUN #주은",
+      "date": "2026-12-29",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=vk7zLtcOe2A",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "tZcwR1jzPSw",
+      "title": "아무튼 환장의 호흡 “옞트와 랴트” #ITZY #YEJI #예지 #LIA #리아 #MIDZY #shorts",
+      "date": "2026-12-29",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=tZcwR1jzPSw",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "tYh8jCwt5eI",
+      "title": "𝗉𝖺𝗐🐾 𝗉𝖺𝗐💗",
+      "date": "2026-12-29",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=tYh8jCwt5eI",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "sU52Z1qf0Xs",
+      "title": "INSIDE MEOVV | AAA 2026 BEHIND",
+      "date": "2026-12-29",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=sU52Z1qf0Xs",
+      "description": "INSIDE MEOVV | AAA 2026 BEHIND\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "s3pQZ-eElkM",
+      "title": "본편보다 더 환장하는 있지네 NG컷 모음.zip #ITZY #MIDZY #shorts",
+      "date": "2026-12-29",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=s3pQZ-eElkM",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "rtYj6cZE6ww",
+      "title": "[ITZY? ITZY!] EP 282 | 2027 Season’s Greetings",
+      "date": "2026-12-29",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=rtYj6cZE6ww",
+      "description": "[ITZY? ITZY!] EP 282 | 2027 Season’s Greetings\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY \n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "i1HG2zHaG5A",
+      "title": "다시 한 번 It's Me치러 가 볼까요❗️🤟 | ILLIT (아일릿) 'PRESS START♥' ENCORE in KOREA Behind",
+      "date": "2026-12-29",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=i1HG2zHaG5A",
+      "description": "#ILLIT #아일릿 #PRESS_START #PRESS_START_ENCORE_IN_KOREA\n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "BGq1L5KwKjA",
+      "title": "연말에도 N★T CUTE",
+      "date": "2026-12-29",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=BGq1L5KwKjA",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "6tFbj7OxbEM",
+      "title": "INSIDE MEOVV | AAA 2026 BEHIND",
+      "date": "2026-12-29",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=6tFbj7OxbEM",
+      "description": "INSIDE MEOVV | AAA 2026 BEHIND\n\n► https://youtu.be/zWDnfwSuex4\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "3sCObQfwcTg",
+      "title": "글릿을 만나게 된 기적에 감사해 °. ♡ .° #PRESS_START_ENCORE_JAPAN #ILLIT #아일릿",
+      "date": "2026-12-29",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=3sCObQfwcTg",
+      "description": "#ILLIT #아일릿 \n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "0h1gZNWRb1U",
+      "title": "영🩷 졸업 축하해🎓💐",
+      "date": "2026-12-29",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=0h1gZNWRb1U",
+      "description": "#A2O #A2OLITE #YOUNG",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
     {
       "youtube": "vUqbTqmreOg",
       "title": "[Cover] 'silent' by MOKA of ILLIT (원곡 : SEKAI NO OWARI)",
