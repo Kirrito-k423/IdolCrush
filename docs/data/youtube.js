@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-29T20:25:06+08:00",
+  "updatedAt": "2026-12-30T05:00:57+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T20:24:59+08:00",
+      "checkedAt": "2026-12-30T05:00:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:24:59+08:00",
+      "lastSuccessAt": "2026-12-30T05:00:43+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T20:25:00+08:00",
+      "checkedAt": "2026-12-30T05:00:43+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:25:00+08:00",
+      "lastSuccessAt": "2026-12-30T05:00:44+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T20:25:01+08:00",
+      "checkedAt": "2026-12-30T05:00:45+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:25:01+08:00",
+      "lastSuccessAt": "2026-12-30T05:00:46+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T20:25:02+08:00",
+      "checkedAt": "2026-12-30T05:00:47+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:25:02+08:00",
+      "lastSuccessAt": "2026-12-30T05:00:48+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T20:25:03+08:00",
+      "checkedAt": "2026-12-30T05:00:49+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:25:03+08:00",
+      "lastSuccessAt": "2026-12-30T05:00:50+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T20:25:04+08:00",
+      "checkedAt": "2026-12-30T05:00:50+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:25:04+08:00",
+      "lastSuccessAt": "2026-12-30T05:00:51+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T20:25:05+08:00",
+      "checkedAt": "2026-12-30T05:00:52+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:25:05+08:00",
+      "lastSuccessAt": "2026-12-30T05:00:53+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-29T20:25:05+08:00",
+      "checkedAt": "2026-12-30T05:00:54+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:25:06+08:00",
+      "lastSuccessAt": "2026-12-30T05:00:55+08:00",
       "recentCount": 15
     },
     {
@@ -123,9 +123,9 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-29T20:25:06+08:00",
+      "checkedAt": "2026-12-30T05:00:56+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:25:06+08:00",
+      "lastSuccessAt": "2026-12-30T05:00:57+08:00",
       "recentCount": 15
     }
   ],
@@ -208,6 +208,28 @@ window.IC_YOUTUBE = {
       ]
     },
     {
+      "youtube": "ksHuxBWxpWQ",
+      "title": "let the parade begin #Hearts2Hearts #하츠투하츠 #H2H #LemonTang #Hearts2Hearts_LemonTang",
+      "date": "2026-12-29",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=ksHuxBWxpWQ",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "kOTRUUK5GH8",
+      "title": "라이트 기차놀이😜",
+      "date": "2026-12-29",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=kOTRUUK5GH8",
+      "description": "#A2O #A2OLITE",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
       "youtube": "i1HG2zHaG5A",
       "title": "다시 한 번 It's Me치러 가 볼까요❗️🤟 | ILLIT (아일릿) 'PRESS START♥' ENCORE in KOREA Behind",
       "date": "2026-12-29",
@@ -238,6 +260,17 @@ window.IC_YOUTUBE = {
       "description": "INSIDE MEOVV | AAA 2026 BEHIND\n\n► https://youtu.be/zWDnfwSuex4\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #INSIDEMEOVV\n#THEBLACKLABEL #더블랙레이블",
       "sources": [
         "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "4981ioxpgA0",
+      "title": "빙글빙글 돌아가는😵‍💫",
+      "date": "2026-12-29",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=4981ioxpgA0",
+      "description": "#A2O #A2OLITE #AYUNE #RADA #VORA",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
       ]
     },
     {
