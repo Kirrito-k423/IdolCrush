@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-31T20:13:22+08:00",
+  "updatedAt": "2027-01-01T04:45:11+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T20:13:12+08:00",
+      "checkedAt": "2027-01-01T04:45:04+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:13:13+08:00",
+      "lastSuccessAt": "2027-01-01T04:45:04+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T20:13:14+08:00",
+      "checkedAt": "2027-01-01T04:45:05+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:13:14+08:00",
+      "lastSuccessAt": "2027-01-01T04:45:05+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T20:13:15+08:00",
+      "checkedAt": "2027-01-01T04:45:06+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:13:15+08:00",
+      "lastSuccessAt": "2027-01-01T04:45:06+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T20:13:16+08:00",
+      "checkedAt": "2027-01-01T04:45:07+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:13:16+08:00",
+      "lastSuccessAt": "2027-01-01T04:45:07+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T20:13:17+08:00",
+      "checkedAt": "2027-01-01T04:45:07+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:13:18+08:00",
+      "lastSuccessAt": "2027-01-01T04:45:07+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T20:13:18+08:00",
+      "checkedAt": "2027-01-01T04:45:08+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:13:19+08:00",
+      "lastSuccessAt": "2027-01-01T04:45:08+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T20:13:20+08:00",
+      "checkedAt": "2027-01-01T04:45:09+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:13:20+08:00",
+      "lastSuccessAt": "2027-01-01T04:45:09+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T20:13:21+08:00",
+      "checkedAt": "2027-01-01T04:45:10+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:13:21+08:00",
+      "lastSuccessAt": "2027-01-01T04:45:10+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,35 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-31T20:13:22+08:00",
+      "checkedAt": "2027-01-01T04:45:11+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:13:22+08:00",
+      "lastSuccessAt": "2027-01-01T04:45:11+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "YWtH0wzhuqU",
+      "title": "2027 모든 소원 이루리 이루리라🍀💗 #ITZY #YEJI #CHAERYEONG #2027 #이루리",
+      "date": "2027-01-01",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=YWtH0wzhuqU",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "Ma58pw3YHEk",
+      "title": "𝘽𝘼𝘿 𝘽𝙊𝙔",
+      "date": "2027-01-01",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=Ma58pw3YHEk",
+      "description": "𝘽𝘼𝘿 𝘽𝙊𝙔\n\n#RESCENE #MEOVV #izna #ALLDAYPROJECT",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
     {
       "youtube": "z7g_CiHwFTg",
       "title": "🫣 | 예능학개론 EP.5",
@@ -150,6 +172,17 @@ window.IC_YOUTUBE = {
       "description": "",
       "sources": [
         "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "x-Sg965VKcg",
+      "title": "20살 등장 🤭✨",
+      "date": "2026-12-31",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=x-Sg965VKcg",
+      "description": "#MAY #메이 #メイ\n#ZENA #제나 #ゼナ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
       ]
     },
     {
@@ -194,6 +227,17 @@ window.IC_YOUTUBE = {
       "description": "",
       "sources": [
         "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "fa-rGDrpm7g",
+      "title": "붉은 양의 해, 올해도 행복할 거양 🐑 | 2027 Greetings from ITZY",
+      "date": "2026-12-31",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=fa-rGDrpm7g",
+      "description": "붉은 양의 해, 올해도 행복할 거양 🐑 | 2027 Greetings from ITZY\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY #ITZZZ #ITㅋㅋㅋ\n\nCopyrights 2027 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
       ]
     },
     {
@@ -252,6 +296,17 @@ window.IC_YOUTUBE = {
       ]
     },
     {
+      "youtube": "8mrrBBE4o3w",
+      "title": "Welcome 2027 🎉 새해 복 많이 받으세요 🫶🏻",
+      "date": "2026-12-31",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=8mrrBBE4o3w",
+      "description": "#A2O #A2OLITE",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
       "youtube": "7aXcZZRebrQ",
       "title": "콕콕 👈👈",
       "date": "2026-12-31",
@@ -260,6 +315,17 @@ window.IC_YOUTUBE = {
       "description": "",
       "sources": [
         "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "3UFevECk2jg",
+      "title": "2026 ➡️ 7 💖",
+      "date": "2026-12-31",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=3UFevECk2jg",
+      "description": "2026 ➡️ 7 💖\n\n#MEOVV #미야오 #ANNA #안나\n#THEBLACKLABEL",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
       ]
     },
     {
