@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2026-12-31T07:33:23+08:00",
+  "updatedAt": "2026-12-31T20:13:22+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T07:33:16+08:00",
+      "checkedAt": "2026-12-31T20:13:12+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T07:33:16+08:00",
+      "lastSuccessAt": "2026-12-31T20:13:13+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T07:33:17+08:00",
+      "checkedAt": "2026-12-31T20:13:14+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T07:33:17+08:00",
+      "lastSuccessAt": "2026-12-31T20:13:14+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T07:33:18+08:00",
+      "checkedAt": "2026-12-31T20:13:15+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T07:33:18+08:00",
+      "lastSuccessAt": "2026-12-31T20:13:15+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T07:33:19+08:00",
+      "checkedAt": "2026-12-31T20:13:16+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T07:33:19+08:00",
+      "lastSuccessAt": "2026-12-31T20:13:16+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T07:33:20+08:00",
+      "checkedAt": "2026-12-31T20:13:17+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T07:33:20+08:00",
+      "lastSuccessAt": "2026-12-31T20:13:18+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T07:33:21+08:00",
+      "checkedAt": "2026-12-31T20:13:18+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T07:33:21+08:00",
+      "lastSuccessAt": "2026-12-31T20:13:19+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T07:33:22+08:00",
+      "checkedAt": "2026-12-31T20:13:20+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T07:33:22+08:00",
+      "lastSuccessAt": "2026-12-31T20:13:20+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2026-12-31T07:33:22+08:00",
+      "checkedAt": "2026-12-31T20:13:21+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T07:33:22+08:00",
+      "lastSuccessAt": "2026-12-31T20:13:21+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,145 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2026-12-31T07:33:23+08:00",
+      "checkedAt": "2026-12-31T20:13:22+08:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T07:33:23+08:00",
+      "lastSuccessAt": "2026-12-31T20:13:22+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "z7g_CiHwFTg",
+      "title": "🫣 | 예능학개론 EP.5",
+      "date": "2026-12-31",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=z7g_CiHwFTg",
+      "description": "🫣 | 예능학개론 EP.5\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "yDzJPG6fc3I",
+      "title": "🔔₊˚⊹♡ #ITZY #YEJI #예지 #shorts",
+      "date": "2026-12-31",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=yDzJPG6fc3I",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "vJ8vixatcyk",
+      "title": "Happy New Year🎉",
+      "date": "2026-12-31",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=vJ8vixatcyk",
+      "description": "#A2O #A2OLITE",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "qYGqvz7GjNQ",
+      "title": "#핑클 선배님과 함께한 화이트 🤍@Official.FIN.K.L",
+      "date": "2026-12-31",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=qYGqvz7GjNQ",
+      "description": "#LIV #리브\n#MAY #메이\n#ZENA #제나 \n#RESCENE #리센느\n#FINKL",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "lRBcTTV4kQ0",
+      "title": "✮——— 이심전심  ———✮ iŧZy으l 텔레ㅍrんı 챌린ズl⚡ #ITZY #ITZZZ #ITㅋㅋㅋ",
+      "date": "2026-12-31",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=lRBcTTV4kQ0",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "jqpnYZLRhh8",
+      "title": "나의 스물에게 #Hearts2Hearts #하츠투하츠 #H2H #YUHA #유하",
+      "date": "2026-12-31",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=jqpnYZLRhh8",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "YuxkJ7UuH-o",
+      "title": "Lucky 2027 is all yours 🍀#LuckyGirlSyndrome #ILLIT #아일릿",
+      "date": "2026-12-31",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=YuxkJ7UuH-o",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "VjGe7Dd2O3A",
+      "title": "IT’ZZZ S3 EP.01 | I Can Hear Your Voice ⚡ITZY Telepathy⚡",
+      "date": "2026-12-31",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=VjGe7Dd2O3A",
+      "description": "IT’ZZZ S3 EP.01 | I Can Hear Your Voice ⚡ITZY Telepathy⚡ \n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https://www.weibo.com/u/7462077750?is\n▶ http://ITZY.jype.com\n\n#ITZY #ITZZZ #ITㅋㅋㅋ\n\nCopyrights 2026 ⓒ JYP Entertainment. All Rights Reserved",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "QT06HpSaylU",
+      "title": "미야오 마을로 놀러 오세요 | 예능학개론 EP.5",
+      "date": "2026-12-31",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=QT06HpSaylU",
+      "description": "미야오 마을로 놀러 오세요 | 예능학개론 EP.5\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "QSNdnVm1oUg",
+      "title": "사랑이 내려 ⋆꙳꒰ঌ( ՞ ᴗ ̫ ᴗ՞)໒꒱·̩͙⋆☃️🤍 #ITZY #YEJI #예지 #RYUJIN #류진 #CHAERYEONG #채령 #White #shorts",
+      "date": "2026-12-31",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=QSNdnVm1oUg",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "9wN7mSin1dw",
+      "title": "예능은 핑계고 놀면 뭐 할지 몰라서 떠나는 0박 1일 | 예능학개론 EP.5",
+      "date": "2026-12-31",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=9wN7mSin1dw",
+      "description": "예능은 핑계고 놀면 뭐 할지 몰라서 떠나는 0박 1일 | 예능학개론 EP.5\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오 #예능학개론\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "7aXcZZRebrQ",
+      "title": "콕콕 👈👈",
+      "date": "2026-12-31",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=7aXcZZRebrQ",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
     {
       "youtube": "zAhsKslvdQA",
       "title": "🫶",
