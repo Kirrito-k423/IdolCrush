@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2027-01-01T04:45:11+08:00",
+  "updatedAt": "2027-01-01T20:42:46+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-01T04:45:04+08:00",
+      "checkedAt": "2027-01-01T20:42:39+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T04:45:04+08:00",
+      "lastSuccessAt": "2027-01-01T20:42:39+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-01T04:45:05+08:00",
+      "checkedAt": "2027-01-01T20:42:40+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T04:45:05+08:00",
+      "lastSuccessAt": "2027-01-01T20:42:40+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-01T04:45:06+08:00",
+      "checkedAt": "2027-01-01T20:42:40+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T04:45:06+08:00",
+      "lastSuccessAt": "2027-01-01T20:42:41+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-01T04:45:07+08:00",
+      "checkedAt": "2027-01-01T20:42:41+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T04:45:07+08:00",
+      "lastSuccessAt": "2027-01-01T20:42:41+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-01T04:45:07+08:00",
+      "checkedAt": "2027-01-01T20:42:42+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T04:45:07+08:00",
+      "lastSuccessAt": "2027-01-01T20:42:42+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-01T04:45:08+08:00",
+      "checkedAt": "2027-01-01T20:42:43+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T04:45:08+08:00",
+      "lastSuccessAt": "2027-01-01T20:42:43+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-01T04:45:09+08:00",
+      "checkedAt": "2027-01-01T20:42:44+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T04:45:09+08:00",
+      "lastSuccessAt": "2027-01-01T20:42:44+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-01T04:45:10+08:00",
+      "checkedAt": "2027-01-01T20:42:45+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T04:45:10+08:00",
+      "lastSuccessAt": "2027-01-01T20:42:45+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,57 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2027-01-01T04:45:11+08:00",
+      "checkedAt": "2027-01-01T20:42:46+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T04:45:11+08:00",
+      "lastSuccessAt": "2027-01-01T20:42:46+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "xRJx8hF-knQ",
+      "title": "IVE ANYUJIN X ALLDAY PROJECT WOOCHAN - 'Only One' Performance Video",
+      "date": "2027-01-01",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=xRJx8hF-knQ",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "oCeFyNq-nps",
+      "title": "MSG (feat. SZA) Covered by IVE REI",
+      "date": "2027-01-01",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=oCeFyNq-nps",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "lnEniLxQaEM",
+      "title": "Lucky Girl 아일릿이 2027년 행운의 주문을 걸어드려요 🍀🪄",
+      "date": "2027-01-01",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=lnEniLxQaEM",
+      "description": "#ILLIT #아일릿 \n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "lEq6pw1FzMI",
+      "title": "𝑂𝑛𝑙𝑦 𝑂𝑛𝑒 •¨•.¸¸♪ #IVE #아이브 #ANYUJIN #안유진 #Shorts",
+      "date": "2027-01-01",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=lEq6pw1FzMI",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
     {
       "youtube": "YWtH0wzhuqU",
       "title": "2027 모든 소원 이루리 이루리라🍀💗 #ITZY #YEJI #CHAERYEONG #2027 #이루리",
@@ -142,6 +186,28 @@ window.IC_YOUTUBE = {
       ]
     },
     {
+      "youtube": "XXCaBzmj2Rc",
+      "title": "우리 다컸나봐 #Hearts2Hearts #하츠투하츠 #H2H #JUUN #A_NA",
+      "date": "2027-01-01",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=XXCaBzmj2Rc",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "NuShb1wNpCg",
+      "title": "and mine too #Hearts2Hearts #하츠투하츠 #H2H",
+      "date": "2027-01-01",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=NuShb1wNpCg",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
       "youtube": "Ma58pw3YHEk",
       "title": "𝘽𝘼𝘿 𝘽𝙊𝙔",
       "date": "2027-01-01",
@@ -150,6 +216,149 @@ window.IC_YOUTUBE = {
       "description": "𝘽𝘼𝘿 𝘽𝙊𝙔\n\n#RESCENE #MEOVV #izna #ALLDAYPROJECT",
       "sources": [
         "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "KxktE2aAMl8",
+      "title": "𝐻𝑢𝑠ℎ 𝐻𝑢𝑠ℎ 𝐻𝑢𝑠ℎ 𝑏𝑎𝑏𝑦 °. ♡ .° #ITZY #MIDZY #YUNA #유나 #missA #Hush #shorts",
+      "date": "2027-01-01",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=KxktE2aAMl8",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "K9CAaHu_piw",
+      "title": "입맞추는 순간 잠에서 깬 그녀처럼 💙@MEOVV_OFFICIAL  @TUIDE_official",
+      "date": "2027-01-01",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=K9CAaHu_piw",
+      "description": "#RESCENE #리센느 \n#MEOVV #미야오 \n#TUIDE #튜이드",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "IATrXE1r0hk",
+      "title": "𝙂𝙤𝙤𝙙 𝙗𝙮𝙚, 𝟮𝟬𝟮𝟲 𝙜𝙤𝙤𝙙 𝙗𝙮𝙚 🐈‍⬛🖤 #ITZY #YEJI #예지 #missA #GoodbyeBaby #shorts",
+      "date": "2027-01-01",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=IATrXE1r0hk",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "H7_7cZGzD9U",
+      "title": "Do it Chu~♡@MEOVV_OFFICIAL @TUIDE_official",
+      "date": "2027-01-01",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=H7_7cZGzD9U",
+      "description": "#RESCENE #리센느 \n#MEOVV #미야오 \n#TUIDE #튜이드",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "EFev1X6lF2o",
+      "title": "2027 길을 터 태도는 𝖑𝖔𝖚𝖉 🏛️",
+      "date": "2027-01-01",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=EFev1X6lF2o",
+      "description": "2027 길을 터 태도는 𝖑𝖔𝖚𝖉 🏛️\n\n#MEOVV #미야오\n#MEOVV_DDIRORI\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "BXzF33Ul7sI",
+      "title": "𝑩𝑨𝑵𝑮 𝑩𝑨𝑵𝑮 🤠🌀#IVE #아이브 #BANGBANG #Shorts",
+      "date": "2027-01-01",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=BXzF33Ul7sI",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "ASTrmEYp7Os",
+      "title": "다섯 파티시에의 깜짝 선물🎁 | ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film Behind",
+      "date": "2027-01-01",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=ASTrmEYp7Os",
+      "description": "#ILLIT #아일릿 \n\n한국어 자막은 나중에 제공될 예정입니다. 양해 부탁 드립니다.\nEnglish subtitle will be provided later. We ask for your generous understanding.\n日本語の字幕は後日サポートされる予定です。あらかじめご了承ください。\n中文字幕待日后添加。望大家谅解。\nEstarán disponibles más adelante los subtítulos en español.\nTakarir Indonesia akan tersedia segera. Terima kasih atas pengertian dan kesabaran Anda.\nซับไตเติลภาษาไทยจะถูกเพิ่มเข้ามาในภายหลัง\n\nConnect with ILLIT\n\nILLIT Weverse: https://weverse.io/illit\nOfficial YouTube: https://www.youtube.com/@ILLIT_official\nOfficial X (Twitter): https://x.com/ILLIT_official\nMember X (Twitter): https://x.com/ILLIT_twt\nTikTok: https://www.tiktok.com/@illit_official\nInstagram: https://www.instagram.com/ILLIT_official\nFacebook: https://www.facebook.com/ILLIT.beliftlab\nWeibo: https://www.weibo.com/n/ILLIT_BELIFTLAB\nBILIBILI: https://space.bilibili.com/3546608109095338\nDouyin: https://v.douyin.com/ikgST6Sw/\nJapan X (Twitter): https://x.com/ILLITjpofficial",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "8bQ0fLKYfqc",
+      "title": "나를 사랑한다고 𝒯ℯ𝓁𝓁 ℳℯ 💘 #ITZY #MIDZY #LIA #리아 #WonderGirls #TellMe #shorts",
+      "date": "2027-01-01",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=8bQ0fLKYfqc",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "6gAYNUrr5Vo",
+      "title": "[Special Clip] RESCENE (리센느) 2027 새해 인사 영상",
+      "date": "2027-01-01",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=6gAYNUrr5Vo",
+      "description": "[Special Clip] RESCENE (리센느) 2027 새해 인사 영상\n\nRESCENE Plus Chat: https://artist.mnetplus.world/main/stg/rescene-official\nRESCENE Instagram: https://www.instagram.com/rescene_official\nRESCENE X: https://twitter.com/RESCENEofficial\nRESCENE Facebook: https://www.facebook.com/RESCENE.official\nRESCENE TikTok: https://www.tiktok.com/@rescene_official\nRESCENE Weibo: https://weibo.com/rescene\n\n#RESCENE #리센느 #リセンヌ",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "4lcZDVsIi8A",
+      "title": "𝓐𝓵𝓬𝓸𝓱𝓸𝓵 𝓯𝓻𝓮𝓮 🥂𓂃 ⋆˚ #ITZY #CHAERYEONG #채령 #TWICE #AlcoholFree #shorts",
+      "date": "2027-01-01",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=4lcZDVsIi8A",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "4QH0lOBj8nY",
+      "title": "하지하지마✋ #ITZY #MIDZY #RYUJIN #류진 #GOT7 #하지하지마 #shorts",
+      "date": "2027-01-01",
+      "publisher": "ITZY · YouTube",
+      "source": "https://www.youtube.com/watch?v=4QH0lOBj8nY",
+      "description": "",
+      "sources": [
+        "yt:UCDhM2k2Cua-JdobAh5moMFg"
+      ]
+    },
+    {
+      "youtube": "3uDPElPeE2Q",
+      "title": "MEOVV(미야오) - '띠로리 (DDI RO RI)' DANCE PRACTICE VIDEO | 2026 MBC 가요대제전 ver.",
+      "date": "2027-01-01",
+      "publisher": "MEOVV · YouTube",
+      "source": "https://www.youtube.com/watch?v=3uDPElPeE2Q",
+      "description": "MEOVV(미야오) - '띠로리 (DDI RO RI)' DANCE PRACTICE VIDEO | 2026 MBC 가요대제전 ver.\n\nMore about MEOVV @\nhttps://www.youtube.com/@MEOVV_OFFICIAL\nhttps://www.instagram.com/meovv\nhttps://www.facebook.com/MEOVV.OFFICIAL/\nhttps://www.tiktok.com/@meovv_official\nhttps://x.com/OFFICIAL_MEOVV\nhttps://weibo.com/u/7941496139\nhttps://download.churrrrr.io/\n\n#MEOVV #미야오\n#DDIRORI #띠로리 #MEOVV_DDIRORI\n#THEBLACKLABEL #더블랙레이블",
+      "sources": [
+        "yt:UCowiwt93gqGlNG4k5VDxO-w"
+      ]
+    },
+    {
+      "youtube": "-8hyeH3ei08",
+      "title": "2027년도 원하면 뭐든 이뤄지리라 𖤐*̩̩͙⸝⋆✮꙳⊹ #IVE #아이브 #BLACKHOLE #Shorts",
+      "date": "2027-01-01",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=-8hyeH3ei08",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
       ]
     },
     {
