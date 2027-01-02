@@ -1,5 +1,5 @@
 window.IC_YOUTUBE = {
-  "updatedAt": "2027-01-02T05:06:38+08:00",
+  "updatedAt": "2027-01-02T19:23:27+08:00",
   "sources": [
     {
       "uid": "yt:UC-Fnix71vRP64WXeo0ikd0Q",
@@ -11,9 +11,9 @@ window.IC_YOUTUBE = {
         "liz"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-02T05:06:31+08:00",
+      "checkedAt": "2027-01-02T19:23:20+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T05:06:31+08:00",
+      "lastSuccessAt": "2027-01-02T19:23:20+08:00",
       "recentCount": 15
     },
     {
@@ -25,9 +25,9 @@ window.IC_YOUTUBE = {
         "wonhee"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-02T05:06:31+08:00",
+      "checkedAt": "2027-01-02T19:23:21+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T05:06:32+08:00",
+      "lastSuccessAt": "2027-01-02T19:23:21+08:00",
       "recentCount": 15
     },
     {
@@ -39,9 +39,9 @@ window.IC_YOUTUBE = {
         "anna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-02T05:06:32+08:00",
+      "checkedAt": "2027-01-02T19:23:21+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T05:06:33+08:00",
+      "lastSuccessAt": "2027-01-02T19:23:22+08:00",
       "recentCount": 15
     },
     {
@@ -53,9 +53,9 @@ window.IC_YOUTUBE = {
         "woni"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-02T05:06:33+08:00",
+      "checkedAt": "2027-01-02T19:23:22+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T05:06:33+08:00",
+      "lastSuccessAt": "2027-01-02T19:23:22+08:00",
       "recentCount": 15
     },
     {
@@ -67,9 +67,9 @@ window.IC_YOUTUBE = {
         "yuna"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-02T05:06:34+08:00",
+      "checkedAt": "2027-01-02T19:23:23+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T05:06:34+08:00",
+      "lastSuccessAt": "2027-01-02T19:23:23+08:00",
       "recentCount": 15
     },
     {
@@ -81,9 +81,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-02T05:06:35+08:00",
+      "checkedAt": "2027-01-02T19:23:24+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T05:06:35+08:00",
+      "lastSuccessAt": "2027-01-02T19:23:25+08:00",
       "recentCount": 15
     },
     {
@@ -95,9 +95,9 @@ window.IC_YOUTUBE = {
         "oa"
       ],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-02T05:06:36+08:00",
+      "checkedAt": "2027-01-02T19:23:25+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T05:06:36+08:00",
+      "lastSuccessAt": "2027-01-02T19:23:26+08:00",
       "recentCount": 1
     },
     {
@@ -107,9 +107,9 @@ window.IC_YOUTUBE = {
       "url": "https://www.youtube.com/@hearts2hearts.official",
       "artists": [],
       "alwaysArtists": [],
-      "checkedAt": "2027-01-02T05:06:37+08:00",
+      "checkedAt": "2027-01-02T19:23:26+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T05:06:37+08:00",
+      "lastSuccessAt": "2027-01-02T19:23:26+08:00",
       "recentCount": 15
     },
     {
@@ -123,13 +123,101 @@ window.IC_YOUTUBE = {
       "alwaysArtists": [
         "woni"
       ],
-      "checkedAt": "2027-01-02T05:06:38+08:00",
+      "checkedAt": "2027-01-02T19:23:27+08:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T05:06:38+08:00",
+      "lastSuccessAt": "2027-01-02T19:23:27+08:00",
       "recentCount": 15
     }
   ],
   "videos": [
+    {
+      "youtube": "xiP9iZPEz6Q",
+      "title": "귀여움 VS 섹시 아이브 네 컷 조합.zip｜[IVE ON] MMA 2026 BEHIND PREVIEW #Shorts",
+      "date": "2027-01-02",
+      "publisher": "IVE · YouTube",
+      "source": "https://www.youtube.com/watch?v=xiP9iZPEz6Q",
+      "description": "STARSHIP SQUARE (Domestic) : https://www.starship-square.com\nSTARSHIP SQUARE (Global) : https://bit.ly/4i5Dl1g\nIVE US EXCLUSIVE STORE : https://shop.ive-starship.com\n\nIVE X (Twitter)\n: https://twitter.com/IVEstarship\n: https://twitter.com/IVE_twt\n: https://twitter.com/IVEstarship_JP\nIVE Instagram : https://instagram.com/IVEstarship\nIVE Berriz: https://berriz.in/ko/IVE\nIVE TikTok: https://www.tiktok.com/@ive.official\nIVE Weibo: https://weibo.com/ivestarship\nIVE Discord: https://discord.com/invite/ivestarship\n\n#IVE #아이브 #アイヴ",
+      "sources": [
+        "yt:UC-Fnix71vRP64WXeo0ikd0Q"
+      ]
+    },
+    {
+      "youtube": "vGX6Wo2VhZo",
+      "title": "Eye, Knee, Yawn",
+      "date": "2027-01-02",
+      "publisher": "A2O LITE · YouTube",
+      "source": "https://www.youtube.com/watch?v=vGX6Wo2VhZo",
+      "description": "#A2O #A2OLITE #OA #XILI",
+      "sources": [
+        "yt:UCw98hcIDLRffhOC1_ttd4Zg"
+      ]
+    },
+    {
+      "youtube": "q5c-EMcHs9M",
+      "title": "#체포하겠어 🚨 with #이정현 선배님💓#You_re_Under_Arrest #ILLIT #아일릿",
+      "date": "2027-01-02",
+      "publisher": "ILLIT · YouTube",
+      "source": "https://www.youtube.com/watch?v=q5c-EMcHs9M",
+      "description": "",
+      "sources": [
+        "yt:UCEpFoWeCMCo5z3EvWaz6hQQ"
+      ]
+    },
+    {
+      "youtube": "m02oZi6d3lM",
+      "title": "Standing Next to You 💜",
+      "date": "2027-01-02",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=m02oZi6d3lM",
+      "description": "#LIV #리브 #リブ\n#MINAMI #미나미 #ミナミ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "jWgSjEPU-aI",
+      "title": "look who we got here #Hearts2Hearts #하츠투하츠 #H2H #LemonTang #BESTie",
+      "date": "2027-01-02",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=jWgSjEPU-aI",
+      "description": "",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "gpXY-7dB3B8",
+      "title": "2026 아니고 이제 2027",
+      "date": "2027-01-02",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=gpXY-7dB3B8",
+      "description": "#WONI #원이 #ウォニ\n#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
+    {
+      "youtube": "E_2t0R3SzuY",
+      "title": "[vlog] 고베 여행 다녀왔지우🥣 | 먹고 또 먹기 ・ 절망적 소식(?) ・ 관람차 ・ 카페 투어 ・ 교토 당일치기 ・ 편의점 | Berry Very Me🍓 in KOBE",
+      "date": "2027-01-02",
+      "publisher": "Hearts2Hearts · YouTube",
+      "source": "https://www.youtube.com/watch?v=E_2t0R3SzuY",
+      "description": "Subscribe to Hearts2Hearts Official YouTube Channel!\nhttps://www.youtube.com/@hearts2hearts.official?sub_confirmation=1\n\nHearts2Hearts Official\nhttps://www.youtube.com/@hearts2hearts.official\nhttps://twitter.com/Hearts2Hearts\nhttps://www.instagram.com/hearts2hearts/\nhttps://www.tiktok.com/@hearts2hearts\nhttps://www.facebook.com/hearts2heartsH2H\nhttps://weibo.com/u/7971304015\n\nS2U (하츄) Official \nhttps://weverse.io/hearts2hearts/\n\n#Hearts2Hearts #하츠투하츠 #H2H \n#JIWOO #지우 #VLOG \n#Berry_Very_Me",
+      "sources": [
+        "yt:UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
+    {
+      "youtube": "0GEAgUgAuXA",
+      "title": "되고파 2027년 네 최애",
+      "date": "2027-01-02",
+      "publisher": "RESCENE · YouTube",
+      "source": "https://www.youtube.com/watch?v=0GEAgUgAuXA",
+      "description": "#RESCENE #리센느 #リセンヌ \n#challenge",
+      "sources": [
+        "yt:UCtKtCiaWRz-d3EZn2xd1mdA"
+      ]
+    },
     {
       "youtube": "xRJx8hF-knQ",
       "title": "IVE ANYUJIN X ALLDAY PROJECT WOOCHAN - 'Only One' Performance Video",
